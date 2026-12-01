@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 3: Số đếm, tuổi & giá tiền</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 3,
+  title: { vi: "Số đếm, tuổi & giá tiền", de: "Die Zahlen, das Alter und die Preise", en: "Numbers, age & prices" },
+  goals: [
+    "Đếm từ <b>0 đến 100</b>",
+    "Hiểu quy tắc \"đọc ngược\" đặc biệt: <b>21 = einundzwanzig</b> (một-và-hai mươi)",
+    "Hỏi và nói tuổi, số điện thoại, giá tiền",
+    "Học động từ quan trọng nhất: <b>sein</b> (là, thì)"
+  ],
+  sections: [
+    { type: "vocab", title: "Số 0–12 · Die Zahlen 0–12", short: "0–12",
+      intro: "12 số này phải <b>học thuộc</b> vì không có quy tắc, giống <i>one…twelve</i> trong tiếng Anh. Để ý chúng giống tiếng Anh thế nào!",
+      items: [
+        ["null","nul","zero","0 – không"],["eins","ai-ns","one","1 – một"],["zwei","tsvai","two","2 – hai","Z = ts, ei = ai"],
+        ["drei","đrai","three","3 – ba"],["vier","phi-a","four","4 – bốn","V = f"],["fünf","phuynf","five","5 – năm"],
+        ["sechs","zéks","six","6 – sáu","chs đọc là ks"],["sieben","zi-bần","seven","7 – bảy"],["acht","akht","eight","8 – tám"],
+        ["neun","noin","nine","9 – chín","eu = oi"],["zehn","tsên","ten","10 – mười"],["elf","elf","eleven","11 – mười một"],
+        ["zwölf","tsvơlf","twelve","12 – mười hai"]
+      ] },
+    { type: "vocab", title: "Số 13–19 · …zehn", short: "13–19",
+      intro: "Công thức: <b>số đơn vị + zehn</b>, giống hệt 🇬🇧 <i>-teen</i>. Ví dụ <i>vier + zehn = vierzehn</i> (four + teen = fourteen).",
+      items: [
+        ["dreizehn","đrai-tsên","thirteen","13 – mười ba"],["vierzehn","phia-tsên","fourteen","14 – mười bốn"],
+        ["fünfzehn","phuynf-tsên","fifteen","15 – mười lăm"],
+        ["sechzehn","zéch-tsên","sixteen","16 – mười sáu","⚠️ Bỏ chữ s: sech-zehn"],
+        ["siebzehn","zíp-tsên","seventeen","17 – mười bảy","⚠️ Bỏ \"en\": sieb-zehn"],
+        ["achtzehn","akht-tsên","eighteen","18 – mười tám"],["neunzehn","noin-tsên","nineteen","19 – mười chín"]
+      ] },
+    { type: "vocab", title: "Số tròn chục · …zig", short: "Chục",
+      intro: "Công thức: <b>số + zig</b>, giống 🇬🇧 <i>-ty</i>. Riêng <b>30 dùng -ßig</b>.",
+      items: [
+        ["zwanzig","tsvan-tsích","twenty","20 – hai mươi","⚠️ Không phải \"zweizig\""],["dreißig","đrai-sích","thirty","30 – ba mươi","⚠️ Dùng ß thay vì z"],
+        ["vierzig","phia-tsích","forty","40 – bốn mươi"],["fünfzig","phuynf-tsích","fifty","50 – năm mươi"],
+        ["sechzig","zéch-tsích","sixty","60 – sáu mươi","Bỏ s như 16"],["siebzig","zíp-tsích","seventy","70 – bảy mươi","Bỏ en như 17"],
+        ["achtzig","akht-tsích","eighty","80 – tám mươi"],["neunzig","noin-tsích","ninety","90 – chín mươi"],
+        ["hundert","hun-đớt","hundred","100 – một trăm"]
+      ] },
+    { type: "grammar", title: "Quy tắc \"đọc ngược\" từ 21–99", short: "21–99",
+      html: `<p>Đây là điểm <b>đặc biệt nhất</b> của số tiếng Đức: đọc <b>hàng đơn vị trước</b>, rồi <b>und</b> (và), rồi mới đến hàng chục. Cả số viết liền thành một từ.</p>
+      <table class="tbl"><tr><th>Số</th><th>🇩🇪 Đức (nghĩa đen)</th><th class="col-en">🇬🇧 English</th><th class="col-vi">🇻🇳 Việt</th></tr>
+        <tr><td>21</td><td class="say" data-say="einundzwanzig">ein·und·zwanzig <small>(một-và-hai mươi)</small></td><td class="col-en">twenty-one</td><td class="col-vi">hai mươi mốt</td></tr>
+        <tr><td>35</td><td class="say" data-say="fünfunddreißig">fünf·und·dreißig <small>(năm-và-ba mươi)</small></td><td class="col-en">thirty-five</td><td class="col-vi">ba mươi lăm</td></tr>
+        <tr><td>47</td><td class="say" data-say="siebenundvierzig">sieben·und·vierzig</td><td class="col-en">forty-seven</td><td class="col-vi">bốn mươi bảy</td></tr>
+        <tr><td>68</td><td class="say" data-say="achtundsechzig">acht·und·sechzig</td><td class="col-en">sixty-eight</td><td class="col-vi">sáu mươi tám</td></tr>
+        <tr><td>99</td><td class="say" data-say="neunundneunzig">neun·und·neunzig</td><td class="col-en">ninety-nine</td><td class="col-vi">chín mươi chín</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Hàng chục trước: <b>twenty-one</b>. Ngược với tiếng Đức!</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Cũng hàng chục trước: <b>hai mươi mốt</b>. Người Việt cần luyện \"nghe ngược\" thật nhiều.</div>
+      </div>
+      <div class="box">⚠️ Số 1 khi đứng trước <i>und</i> thì bỏ chữ s: <b>ein</b>undzwanzig (không phải \"eins\"undzwanzig).<br>
+      💡 Mẹo khi nghe: số bạn nghe <b>trước</b> là chữ số viết <b>sau</b>. Nghe \"<i>vier</i>-und-<i>zwanzig</i>\" thì viết <b>2</b> rồi <b>4</b> = 24.</div>` },
+    { type: "grammar", title: "Động từ sein (là / thì)", short: "sein",
+      html: `<p><b>sein</b> = 🇬🇧 <i>to be</i> (am/is/are). Đây là động từ <b>bất quy tắc</b>, phải học thuộc. Nó dùng để nói tuổi, nghề nghiệp, trạng thái…</p>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="ich bin">ich bin</td><td class="col-en">I am</td><td class="col-vi">tôi là</td></tr>
+        <tr><td class="say" data-say="du bist">du bist</td><td class="col-en">you are</td><td class="col-vi">bạn là</td></tr>
+        <tr><td class="say" data-say="er ist, sie ist, es ist">er / sie / es ist</td><td class="col-en">he / she / it is</td><td class="col-vi">anh ấy / cô ấy / nó là</td></tr>
+        <tr><td class="say" data-say="wir sind">wir sind</td><td class="col-en">we are</td><td class="col-vi">chúng tôi là</td></tr>
+        <tr><td class="say" data-say="ihr seid">ihr seid</td><td class="col-en">you (all) are</td><td class="col-vi">các bạn là</td></tr>
+        <tr><td class="say" data-say="sie sind, Sie sind">sie / Sie sind</td><td class="col-en">they are / you are (formal)</td><td class="col-vi">họ là / ông bà là</td></tr></table>
+      <div class="box">💡 Mẹo nhớ: <b>ist</b> ≈ <i>is</i>, cả hai đều có \"is\". Còn <b>bin</b> nghe giống <i>been</i>.</div>
+      <div class="cmp">
+        <div><h4>🇬🇧 Nói tuổi</h4>I <b>am</b> 25 years old.</div>
+        <div><h4>🇩🇪 Nói tuổi</h4>Ich <b>bin</b> 25 Jahre alt. Cấu trúc giống hệt tiếng Anh!</div>
+        <div><h4>🇻🇳 Nói tuổi</h4>Tôi 25 tuổi. Tiếng Việt không cần động từ \"là\".</div>
+      </div>` },
+    { type: "vocab", title: "Mẫu câu với số · Sätze mit Zahlen", short: "Mẫu câu",
+      items: [
+        ["Wie alt bist du?","vi alt bist đu","How old are you?","Bạn bao nhiêu tuổi?"],
+        ["Ich bin 25 Jahre alt.","ích bin phuynf-unt-tsvan-tsích da-rờ alt","I am 25 years old.","Tôi 25 tuổi.","Jahre = năm, alt = già/tuổi"],
+        ["Wie alt sind Sie?","vi alt zint zi","How old are you? (formal)","Ông/bà bao nhiêu tuổi?"],
+        ["Wie ist deine Telefonnummer?","vi ist đai-nờ tê-lê-phôn-nu-mơ","What is your phone number?","Số điện thoại của bạn là gì?"],
+        ["Meine Nummer ist 0 1 7 6 …","mai-nờ nu-mơ ist nul ains ziep-tsên…","My number is 0 1 7 6 …","Số của tôi là 0 1 7 6 …","Người Đức hay đọc số điện thoại theo cặp: 17, 63…"],
+        ["Was kostet das?","vas cós-tớt đas","How much is that?","Cái này giá bao nhiêu?"],
+        ["Das kostet fünf Euro.","đas cós-tớt phuynf oi-rô","That costs five euros.","Cái này giá năm euro.","Euro đọc là \"oi-rô\" (eu = oi)"],
+        ["Das kostet 2,50 Euro.","đas cós-tớt tsvai oi-rô phuynf-tsích","That costs 2.50 euros.","Cái này giá 2,50 euro.","Đọc: zwei Euro fünfzig. Người Đức dùng dấu phẩy cho số thập phân, giống Việt Nam!"]
+      ] },
+    { type: "dialog", title: "Hội thoại · Im Café", short: "Hội thoại",
+      intro: "Nam gọi đồ uống ở quán cà phê.",
+      lines: [
+        ["Kellnerin","Guten Tag! Was möchten Sie?","Hello! What would you like?","Xin chào! Anh muốn dùng gì ạ?"],
+        ["Nam","Einen Kaffee, bitte. Was kostet der Kaffee?","A coffee, please. How much is the coffee?","Cho tôi một cà phê. Cà phê giá bao nhiêu?"],
+        ["Kellnerin","Der Kaffee kostet drei Euro zwanzig.","The coffee costs three euros twenty.","Cà phê giá ba euro hai mươi."],
+        ["Nam","Und ein Wasser, bitte.","And a water, please.","Và một chai nước nữa."],
+        ["Kellnerin","Das macht fünf Euro vierzig, bitte.","That makes five euros forty, please.","Tổng cộng năm euro bốn mươi ạ."],
+        ["Nam","Hier, bitte. Danke schön!","Here you are. Thank you!","Gửi chị. Cảm ơn nhiều!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { ask: "Nghe/đọc số này là bao nhiêu?", q: "vierundzwanzig", opts: ["24","42","14","40"], a: "24", say: "vierundzwanzig", why: "vier (4) + und + zwanzig (20) = 24" },
+      { ask: "Nghe/đọc số này là bao nhiêu?", q: "siebenunddreißig", opts: ["37","73","17","307"], a: "37", say: "siebenunddreißig", why: "sieben (7) + dreißig (30)" },
+      { ask: "Nghe/đọc số này là bao nhiêu?", q: "achtundfünfzig", opts: ["58","85","18","80"], a: "58", say: "achtundfünfzig" },
+      { ask: "Nghe/đọc số này là bao nhiêu?", q: "einundneunzig", opts: ["91","19","11","90"], a: "91", say: "einundneunzig" },
+      { ask: "Viết số 16 bằng tiếng Đức:", q: "16", opts: ["sechzehn","sechszehn","sixzehn","zehnsechs"], a: "sechzehn", why: "16 bỏ chữ s: sechzehn" },
+      { ask: "Viết số 30 bằng tiếng Đức:", q: "30", opts: ["dreißig","dreizig","dreizehn","dreizwanzig"], a: "dreißig", why: "30 là ngoại lệ, dùng ß" },
+      { ask: "Viết số 21 bằng tiếng Đức:", q: "21", opts: ["einundzwanzig","einsundzwanzig","zwanzigeins","zwanzigundein"], a: "einundzwanzig", why: "đơn vị trước, eins → ein" },
+      { q: "Ich ___ 25 Jahre alt.", opts: ["bin","bist","ist","sind"], a: "bin", en: "I am 25 years old.", vi: "Tôi 25 tuổi.", why: "ich → bin" },
+      { q: "Wie alt ___ du?", opts: ["bist","bin","ist","seid"], a: "bist", en: "How old are you?", vi: "Bạn bao nhiêu tuổi?", why: "du → bist" },
+      { q: "Was ___ das?", opts: ["kostet","kosten","koste","ist kostet"], a: "kostet", en: "How much is that?", vi: "Cái này giá bao nhiêu?" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 1: Bảng chữ cái & phát âm</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 1,
+  title: { vi: "Bảng chữ cái & phát âm", de: "Das Alphabet und die Aussprache", en: "The alphabet & pronunciation" },
+  goals: [
+    "Đọc được tên 26 chữ cái và 4 chữ đặc biệt <b>Ä Ö Ü ß</b>",
+    "Nắm các quy tắc đọc quan trọng: <b>ei, ie, eu, sch, sp/st, ch</b>",
+    "Không còn đọc nhầm <b>W, V, J, Z</b>",
+    "Đánh vần được tên mình bằng tiếng Đức"
+  ],
+  sections: [
+    { type: "alphabet", title: "Bảng chữ cái · Das Alphabet", short: "Chữ cái",
+      intro: "Chạm vào một chữ để nghe <b>tên chữ cái</b>, sau đó là <b>từ ví dụ</b>. Chữ có nhãn <span class='attn'>chú ý</span> là chữ đọc khác hẳn tiếng Anh.",
+      letters: [
+        ["A","a","Apfel","áp-phần","apple","quả táo"],["B","bê","Buch","bu-khờ","book","quyển sách"],
+        ["C","tsê","Café","ca-phê","café","quán cà phê",1],["D","đê","danke","đan-kờ","thanks","cảm ơn"],
+        ["E","ê","Essen","é-sần","food","đồ ăn"],["F","éf","Fisch","phít-sh","fish","con cá"],
+        ["G","ghê","gut","gút","good","tốt"],["H","ha","Haus","hau-s","house","ngôi nhà"],
+        ["I","i","Igel","i-gần","hedgehog","con nhím"],["J","giốt","ja","ya","yes","vâng, có",1],
+        ["K","ka","Katze","cát-tsờ","cat","con mèo"],["L","el","Liebe","li-bờ","love","tình yêu"],
+        ["M","em","Mutter","mu-tơ","mother","mẹ"],["N","en","nein","nai-n","no","không"],
+        ["O","ô","Oma","ô-ma","grandma","bà"],["P","pê","Papa","pa-pa","dad","bố"],
+        ["Q","ku","Quark","kvác","quark (fresh cheese)","phô mai tươi",1],["R","er","rot","rốt","red","màu đỏ",1],
+        ["S","es","Sonne","dzô-nờ","sun","mặt trời",1],["T","tê","Tee","tê","tea","trà"],
+        ["U","u","Uhr","u-a","clock","đồng hồ"],["V","phao","Vater","pha-tơ","father","bố",1],
+        ["W","vê","Wasser","va-sơ","water","nước",1],["X","iks","Xylofon","xy-lô-phôn","xylophone","đàn mộc cầm"],
+        ["Y","üp-xi-lon","Yoga","yô-ga","yoga","yoga"],["Z","tsét","Zoo","tsô","zoo","sở thú",1]
+      ] },
+    { type: "alphabet", title: "Chữ đặc biệt · Umlaute und ß", short: "Ä Ö Ü ß",
+      intro: "Dấu hai chấm trên đầu gọi là <b>Umlaut</b>. Nó làm nguyên âm đổi cách đọc. 🇬🇧 Tiếng Anh không có, nhưng 🇻🇳 tiếng Việt có âm <b>e</b> và <b>ơ</b> gần giống!",
+      letters: [
+        ["Ä","e","Äpfel","ép-phần","apples","những quả táo",1],
+        ["Ö","ơ (môi tròn)","Öl","ơl","oil","dầu",1],
+        ["Ü","uy (môi tròn)","Tür","tuya","door","cái cửa",1],
+        ["ß","es-tsét","Fuß","phu-s","foot","bàn chân",1]
+      ] },
+    { type: "grammar", title: "Mẹo phát âm Ö và Ü", short: "Mẹo Ö Ü",
+      html: `<div class="cmp">
+        <div><h4>Ö = "ê" + môi tròn</h4>Nói <b>"ê"</b> thật dài, rồi giữ nguyên lưỡi và <b>chu môi tròn</b> như khi nói "ô". Bạn sẽ ra âm gần "ơ".<br>
+          Thử: <b data-say="schön" style="cursor:pointer">schön 🔊</b> (đẹp) · <b data-say="Öl" style="cursor:pointer">Öl 🔊</b></div>
+        <div><h4>Ü = "i" + môi tròn</h4>Nói <b>"i"</b> thật dài, rồi giữ lưỡi và <b>chu môi</b> như khi huýt sáo.<br>
+          Thử: <b data-say="über" style="cursor:pointer">über 🔊</b> (phía trên) · <b data-say="müde" style="cursor:pointer">müde 🔊</b> (mệt)</div>
+      </div>
+      <div class="box">💡 Bàn phím không có Umlaut? Có thể viết <b>ae, oe, ue, ss</b> thay thế: <i>Äpfel → Aepfel</i>, <i>Fuß → Fuss</i>.</div>` },
+    { type: "vocab", title: "Nguyên âm đôi: ei · ie · eu/äu", short: "ei ie eu",
+      intro: "<b>ei → \"ai\"</b> · <b>ie → \"i\" dài</b> · <b>eu/äu → \"oi\"</b>. Mẹo nhớ: <i>ei</i> đọc giống chữ <b>I</b> trong tiếng Anh (\"ai\"), còn <i>ie</i> đọc như chữ <b>i</b> tiếng Việt kéo dài.",
+      items: [
+        ["drei","đrai","three","số 3","ei = ai"],["Wein","vain","wine","rượu vang","ei = ai, W = v"],
+        ["Bier","bi-a","beer","bia","ie = i dài"],["vier","phi-a","four","số 4","ie = i dài, V = f"],
+        ["neu","noi","new","mới","eu = oi"],["Häuser","hoi-dơ","houses","những ngôi nhà","äu = oi"]
+      ] },
+    { type: "vocab", title: "Phụ âm ghép: sch · sp · st", short: "sch sp st",
+      intro: "<b>sch</b> = 🇬🇧 <i>sh</i> (như <i>she</i>). <b>sp / st</b> ở <b>đầu từ</b> đọc là <b>shp / sht</b>.",
+      items: [
+        ["Schule","su-lờ","school","trường học","sch = sh"],["schön","sơn","beautiful","đẹp"],
+        ["Sport","shpo-t","sport","thể thao","sp đầu từ = shp"],["Stadt","shtat","city","thành phố","st đầu từ = sht"],
+        ["Fenster","phen-xtơ","window","cửa sổ","st ở giữa từ → đọc bình thường"]
+      ] },
+    { type: "vocab", title: "Âm ch — hai cách đọc", short: "ch",
+      intro: "Sau <b>a, o, u, au</b>: âm <b>\"kh\"</b> khàn trong họng (như \"khờ\" tiếng Việt). Sau <b>e, i, ä, ö, ü</b> và phụ âm: âm <b>\"ích\" thì thầm</b>, nhẹ như mèo kêu \"khè\".",
+      items: [
+        ["Buch","bu-khờ","book","quyển sách","sau u → kh"],["acht","akht","eight","số 8","sau a → kh"],
+        ["ich","ích","I","tôi","sau i → nhẹ"],["Milch","mil-ích","milk","sữa","sau l → nhẹ"]
+      ] },
+    { type: "vocab", title: "4 chữ hay đọc sai: W · V · J · Z", short: "W V J Z",
+      intro: "🇬🇧 Người học tiếng Anh hay nhầm nhất ở đây! <b>W = v</b>, <b>V = f</b>, <b>J = y</b>, <b>Z = ts</b>.",
+      items: [
+        ["Wasser","va-sơ","water","nước","W đọc là v"],["Vogel","phô-gần","bird","con chim","V đọc là f"],
+        ["Junge","yung-ờ","boy","cậu bé","J đọc là y"],["Zeit","tsai-t","time","thời gian","Z đọc là ts"],
+        ["Sonne","dzô-nờ","sun","mặt trời","S trước nguyên âm đọc như z"]
+      ] },
+    { type: "vocab", title: "Từ \"họ hàng\" với tiếng Anh", short: "Giống tiếng Anh",
+      intro: "Tiếng Đức và tiếng Anh cùng một gốc (nhóm ngôn ngữ German), nên có rất nhiều từ giống nhau. Đây là \"món quà\" cho người biết tiếng Anh!",
+      items: [
+        ["Haus","hau-s","house","ngôi nhà"],["Maus","mau-s","mouse","con chuột"],["Hand","hant","hand","bàn tay"],
+        ["Finger","phing-ơ","finger","ngón tay"],["Name","na-mờ","name","tên"],["Bruder","bru-đơ","brother","anh/em trai"],
+        ["Garten","gác-tần","garden","khu vườn"],["kalt","calt","cold","lạnh"]
+      ] },
+    { type: "vocab", title: "Đánh vần · Buchstabieren", short: "Đánh vần",
+      intro: "Những câu dùng khi cần đánh vần (ví dụ khi đọc tên ở quầy lễ tân).",
+      items: [
+        ["Wie schreibt man das?","vi srai-pt man đas","How do you spell that?","Cái đó viết thế nào?"],
+        ["Können Sie das buchstabieren?","cơ-nần zi đas bu-khờ-shta-bi-rần","Can you spell that?","Ông/bà đánh vần được không?"],
+        ["N – A – M","en – a – em","N – A – M","N – A – M","Ví dụ đánh vần tên \"Nam\""],
+        ["Doppel-S","đóp-pần es","double S","hai chữ S","Dùng khi có \"ss\", ví dụ Wasser"]
+      ] }
+  ],
+  quiz: {
+    count: 14,
+    kinds: ["letter", "listen", "meaning"],
+    custom: [
+      { ask: "Từ này đọc gần giống cách nào nhất?", q: "Wein", opts: ["vain","wein","phai-n","uyn"], a: "vain", say: "Wein", why: "W = v, ei = ai" },
+      { ask: "Từ này đọc gần giống cách nào nhất?", q: "vier", opts: ["vi-ơ","phi-a","vai-ơ","uy-a"], a: "phi-a", say: "vier", why: "V = f, ie = i dài" },
+      { ask: "Từ này đọc gần giống cách nào nhất?", q: "Zeit", opts: ["dai-t","tsai-t","zét","tsê-ít"], a: "tsai-t", say: "Zeit", why: "Z = ts, ei = ai" },
+      { ask: "Từ này đọc gần giống cách nào nhất?", q: "Stadt", opts: ["stát","shtat","xtat","tát"], a: "shtat", say: "Stadt", why: "st ở đầu từ = sht" },
+      { ask: "Từ này đọc gần giống cách nào nhất?", q: "heute", opts: ["hê-u-tê","hoi-tờ","hiu-tơ","hau-tơ"], a: "hoi-tờ", say: "heute", why: "eu = oi" },
+      { ask: "Từ này đọc gần giống cách nào nhất?", q: "Schule", opts: ["sơ-cu-lê","su-lờ","sku-lơ","chu-lê"], a: "su-lờ", say: "Schule", why: "sch = sh" },
+      { ask: "Từ này đọc gần giống cách nào nhất?", q: "ja", opts: ["ya","dja","gi-a","za"], a: "ya", say: "ja", why: "J = y" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 5: der, die, das – đồ vật quanh ta</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 5,
+  title: { vi: "der, die, das – đồ vật quanh ta", de: "Der, die, das – Gegenstände", en: "der, die, das – everyday objects" },
+  goals: [
+    "Hiểu <b>3 giống</b> của danh từ: der (đực), die (cái), das (trung)",
+    "Dùng mạo từ không xác định <b>ein / eine</b> và phủ định <b>kein / keine</b>",
+    "Hỏi và trả lời: <i>Was ist das? – Das ist ein…</i>",
+    "Học 18 đồ vật quen thuộc trong nhà, trong cặp"
+  ],
+  sections: [
+    { type: "grammar", title: "3 giống của danh từ", short: "3 giống",
+      html: `<p>Mỗi danh từ tiếng Đức có một <b>giống</b> ngữ pháp, thể hiện qua mạo từ đứng trước:</p>
+      <table class="tbl"><tr><th>Giống</th><th>Mạo từ xác định</th><th>Ví dụ</th><th>Màu trong sổ</th></tr>
+        <tr><td>Giống đực (maskulin)</td><td class="say g-der" data-say="der">der</td><td class="say" data-say="der Tisch">der Tisch</td><td><b class="g-der">● xanh dương</b></td></tr>
+        <tr><td>Giống cái (feminin)</td><td class="say g-die" data-say="die">die</td><td class="say" data-say="die Lampe">die Lampe</td><td><b class="g-die">● đỏ</b></td></tr>
+        <tr><td>Giống trung (neutral)</td><td class="say g-das" data-say="das">das</td><td class="say" data-say="das Buch">das Buch</td><td><b class="g-das">● xanh lá</b></td></tr>
+        <tr><td>Số nhiều (Plural)</td><td class="say" data-say="die">die</td><td class="say" data-say="die Bücher">die Bücher</td><td>(luôn là die)</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Chỉ một từ <b>the</b> cho tất cả: <i>the table, the lamp, the book</i>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Không có giống, nhưng có <b>loại từ</b>: <i>cái</i> bàn, <i>cây</i> đèn, <i>quyển</i> sách. Cũng phải học thuộc từng từ, giống tiếng Đức!</div>
+      </div>
+      <div class="box">⚠️ Giống <b>không theo nghĩa thật</b>. Ví dụ <i>das Mädchen</i> (cô gái) lại là giống trung! Vì vậy <b>luôn học danh từ kèm mạo từ</b>: đừng học \"Tisch\", hãy học \"<b class="g-der">der</b> Tisch\".</div>
+      <div class="box">💡 Mẹo đoán giống:<br>
+        • Đuôi <b>-e</b> thường là <b class="g-die">die</b>: die Lampe, die Tasche, die Flasche<br>
+        • Đuôi <b>-ung, -heit, -keit</b> luôn là <b class="g-die">die</b>: die Zeitung (tờ báo)<br>
+        • Đuôi <b>-chen</b> (nhỏ bé) luôn là <b class="g-das">das</b>: das Mädchen, das Brötchen (bánh mì nhỏ)<br>
+        • Đuôi <b>-er</b> (người/vật làm việc gì đó) thường là <b class="g-der">der</b>: der Computer, der Lehrer</div>` },
+    { type: "vocab", title: "Giống đực · der", short: "der",
+      intro: "Chạm để nghe. Hãy đọc to <b>cả mạo từ</b> mỗi lần.",
+      items: [
+        ["der Tisch","đe-a tít-sh","the table","cái bàn"],["der Stuhl","đe-a shtu-l","the chair","cái ghế"],
+        ["der Stift","đe-a shtíp-t","the pen","cây bút"],["der Computer","đe-a com-piu-tơ","the computer","máy tính"],
+        ["der Schlüssel","đe-a sluy-sần","the key","chìa khóa"],["der Kaffee","đe-a ca-phê","the coffee","cà phê"]
+      ] },
+    { type: "vocab", title: "Giống cái · die", short: "die",
+      items: [
+        ["die Tür","đi tuya","the door","cánh cửa"],["die Lampe","đi lam-pờ","the lamp","cây đèn"],
+        ["die Tasche","đi ta-sờ","the bag","cái túi"],["die Uhr","đi u-a","the clock / watch","đồng hồ"],
+        ["die Flasche","đi phla-sờ","the bottle","cái chai"],["die Brille","đi bri-lờ","the glasses","cặp kính","Tiếng Đức là số ít, tiếng Anh là số nhiều!"]
+      ] },
+    { type: "vocab", title: "Giống trung · das", short: "das",
+      items: [
+        ["das Buch","đas bu-khờ","the book","quyển sách"],["das Handy","đas hen-đi","the mobile phone","điện thoại di động","Người Đức gọi điện thoại là \"Handy\""],
+        ["das Fenster","đas phen-xtơ","the window","cửa sổ"],["das Bett","đas bét","the bed","cái giường"],
+        ["das Heft","đas hép-t","the notebook","quyển vở"],["das Auto","đas au-tô","the car","xe hơi"]
+      ] },
+    { type: "grammar", title: "ein / eine & kein / keine", short: "ein / kein",
+      html: `<p>Mạo từ <b>không xác định</b> (một cái nào đó), giống 🇬🇧 <i>a / an</i>, cũng đổi theo giống:</p>
+      <table class="tbl"><tr><th></th><th class="g-der">der</th><th class="g-die">die</th><th class="g-das">das</th></tr>
+        <tr><td><b>ein</b> (một) <span class="en noflag">a / an</span></td><td class="say" data-say="ein Tisch">ein Tisch</td><td class="say" data-say="eine Lampe">ein<b>e</b> Lampe</td><td class="say" data-say="ein Buch">ein Buch</td></tr>
+        <tr><td><b>kein</b> (không phải) <span class="en noflag">not a / no</span></td><td class="say" data-say="kein Tisch">kein Tisch</td><td class="say" data-say="keine Lampe">kein<b>e</b> Lampe</td><td class="say" data-say="kein Buch">kein Buch</td></tr></table>
+      <div class="box">💡 Dễ nhớ: chỉ giống cái <b class="g-die">die</b> mới thêm <b>-e</b>. der và das dùng chung <i>ein / kein</i>.</div>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>That is <b>not a</b> book. Cần 2 từ.</div>
+        <div><h4>🇩🇪 Deutsch</h4>Das ist <b>kein</b> Buch. Chỉ cần 1 từ <b>kein</b>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Đó <b>không phải là</b> quyển sách.</div>
+      </div>
+      <div class="box">💡 Đại từ thay thế: <b class="g-der">der</b> → <b>er</b> · <b class="g-die">die</b> → <b>sie</b> · <b class="g-das">das</b> → <b>es</b>.<br>
+      <i data-say="Wo ist der Schlüssel? Er ist hier." style="cursor:pointer">Wo ist der Schlüssel? – <b>Er</b> ist hier. 🔊</i><br>
+      <span class="en">Where is the key? – <b>It</b> is here.</span> (Tiếng Anh dùng <i>it</i> cho mọi đồ vật.)</div>` },
+    { type: "vocab", title: "Mẫu câu · Was ist das?", short: "Mẫu câu",
+      quiz: false,
+      items: [
+        ["Was ist das?","vas ist đas","What is that?","Đó là cái gì?"],
+        ["Das ist ein Tisch.","đas ist ain tít-sh","That is a table.","Đó là một cái bàn."],
+        ["Das ist eine Lampe.","đas ist ai-nờ lam-pờ","That is a lamp.","Đó là một cây đèn."],
+        ["Ist das ein Buch?","ist đas ain bu-khờ","Is that a book?","Đó có phải quyển sách không?"],
+        ["Nein, das ist kein Buch. Das ist ein Heft.","nai-n, đas ist cai-n bu-khờ. đas ist ain hép-t","No, that's not a book. That's a notebook.","Không, đó không phải sách. Đó là quyển vở."],
+        ["Wo ist mein Handy?","vô ist main hen-đi","Where is my phone?","Điện thoại của tôi đâu?"],
+        ["Es ist dort.","es ist đo-t","It is over there.","Nó ở đằng kia."],
+        ["Die Tasche ist hier.","đi ta-sờ ist hia","The bag is here.","Cái túi ở đây."]
+      ] },
+    { type: "dialog", title: "Hội thoại · Wo ist mein Schlüssel?", short: "Hội thoại",
+      intro: "Nam sắp đi học nhưng không tìm thấy chìa khóa. Bạn cùng phòng Lisa giúp tìm.",
+      lines: [
+        ["Nam","Lisa, wo ist mein Schlüssel?","Lisa, where is my key?","Lisa ơi, chìa khóa của mình đâu?"],
+        ["Lisa","Ist er auf dem Tisch?","Is it on the table?","Nó có ở trên bàn không?"],
+        ["Nam","Nein, da ist nur ein Buch und eine Lampe.","No, there's only a book and a lamp.","Không, chỉ có một quyển sách và một cây đèn."],
+        ["Lisa","Und was ist das? Ist das dein Schlüssel?","And what is that? Is that your key?","Thế cái gì đây? Đây là chìa khóa của cậu à?"],
+        ["Nam","Nein, das ist kein Schlüssel. Das ist ein Stift!","No, that's not a key. That's a pen!","Không, đó không phải chìa khóa. Đó là cây bút!"],
+        ["Lisa","Hmm… Ist er in der Tasche?","Hmm… Is it in the bag?","Hmm… Nó có trong túi không?"],
+        ["Nam","Ja! Er ist hier! Danke, Lisa!","Yes! It's here! Thanks, Lisa!","Có! Nó đây rồi! Cảm ơn Lisa!"],
+        ["Lisa","Bitte! Tschüss!","You're welcome! Bye!","Không có gì! Tạm biệt!"]
+      ] }
+  ],
+  quiz: {
+    count: 16,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "Das ist ___ Lampe.", opts: ["eine","ein","einen","der"], a: "eine", en: "That is a lamp.", vi: "Đó là một cây đèn.", why: "die Lampe → eine" },
+      { q: "Das ist ___ Buch.", opts: ["ein","eine","einen","die"], a: "ein", en: "That is a book.", vi: "Đó là một quyển sách.", why: "das Buch → ein" },
+      { q: "Das ist ___ Schlüssel. Das ist ein Stift.", opts: ["kein","keine","nicht","nein"], a: "kein", en: "That's not a key. That's a pen.", vi: "Đó không phải chìa khóa. Đó là cây bút.", why: "der Schlüssel → kein" },
+      { q: "Das ist ___ Tasche.", opts: ["keine","kein","nicht","nein"], a: "keine", en: "That is not a bag.", vi: "Đó không phải cái túi.", why: "die Tasche → keine" },
+      { q: "Wo ist das Handy? – ___ ist dort.", opts: ["Es","Er","Sie","Das ist"], a: "Es", en: "Where is the phone? – It is over there.", vi: "Điện thoại đâu? – Nó ở đằng kia.", why: "das → es" },
+      { q: "Wo ist die Brille? – ___ ist hier.", opts: ["Sie","Er","Es","Die ist"], a: "Sie", en: "Where are the glasses? – They are here.", vi: "Kính đâu? – Nó ở đây.", why: "die → sie" },
+      { ask: "Đuôi -chen luôn có mạo từ nào?", q: "___ Mädchen", opts: ["das","die","der"], a: "das", say: "das Mädchen", why: "-chen → luôn là das, kể cả \"cô gái\"" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

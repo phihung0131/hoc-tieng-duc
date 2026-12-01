@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 2: Chào hỏi & giới thiệu bản thân</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 2,
+  title: { vi: "Chào hỏi & giới thiệu bản thân", de: "Begrüßung und Vorstellung", en: "Greetings & introducing yourself" },
+  goals: [
+    "Chào hỏi và tạm biệt đúng thời điểm trong ngày",
+    "Nói tên, quê quán và nơi ở của mình",
+    "Phân biệt <b>du</b> (thân mật) và <b>Sie</b> (lịch sự)",
+    "Chia 3 động từ đầu tiên: <b>heißen, kommen, wohnen</b>"
+  ],
+  sections: [
+    { type: "vocab", title: "Chào hỏi · Begrüßung", short: "Chào hỏi",
+      intro: "Chạm vào dòng tiếng Đức để nghe. Chạm vào dòng 🇬🇧 để nghe tiếng Anh và so sánh.",
+      items: [
+        ["Hallo!","ha-lô","Hello! / Hi!","Xin chào!","Dùng được mọi lúc, thân mật"],
+        ["Guten Morgen!","gu-tần mo-gần","Good morning!","Chào buổi sáng!","Đến khoảng 10–11 giờ sáng"],
+        ["Guten Tag!","gu-tần tác","Good day! / Hello!","Xin chào! (ban ngày)","Lịch sự, dùng ban ngày"],
+        ["Guten Abend!","gu-tần a-bần","Good evening!","Chào buổi tối!","Từ khoảng 6 giờ chiều"],
+        ["Gute Nacht!","gu-tờ nakht","Good night!","Chúc ngủ ngon!","Chỉ dùng khi đi ngủ"],
+        ["Tschüss!","chüs","Bye!","Tạm biệt! (thân mật)"],
+        ["Auf Wiedersehen!","auf vi-đơ-dê-ần","Goodbye!","Tạm biệt! (lịch sự)","Nghĩa đen: hẹn gặp lại"],
+        ["Bis morgen!","bít mo-gần","See you tomorrow!","Mai gặp nhé!"]
+      ] },
+    { type: "vocab", title: "Từ lịch sự · Höflichkeit", short: "Lịch sự",
+      items: [
+        ["Danke!","đan-kờ","Thanks!","Cảm ơn!"],
+        ["Danke schön!","đan-kờ sơn","Thank you very much!","Cảm ơn nhiều!"],
+        ["Bitte!","bi-tờ","Please! / You're welcome!","Làm ơn! / Không có gì!","Một từ, hai nghĩa: \"làm ơn\" và \"không có gì\""],
+        ["Entschuldigung!","ent-sun-đi-gung","Excuse me! / Sorry!","Xin lỗi!"],
+        ["Ja","ya","yes","vâng, có"],
+        ["Nein","nai-n","no","không"]
+      ] },
+    { type: "vocab", title: "Giới thiệu bản thân · Sich vorstellen", short: "Giới thiệu",
+      intro: "Mỗi câu hỏi đi kèm câu trả lời. Hãy thay phần <span class='hl'>tô vàng</span> bằng thông tin của bạn khi luyện nói.",
+      items: [
+        ["Wie heißt du?","vi hai-st đu","What's your name?","Bạn tên là gì?"],
+        ["Ich heiße Nam.","ích hai-sờ nam","My name is Nam.","Tôi tên là Nam."],
+        ["Ich bin Linh.","ích bin linh","I am Linh.","Tôi là Linh.","Cách nói khác, đơn giản hơn"],
+        ["Woher kommst du?","vô-he-a comst đu","Where are you from?","Bạn đến từ đâu?"],
+        ["Ich komme aus Vietnam.","ích co-mờ aus vi-ệt-nam","I come from Vietnam.","Tôi đến từ Việt Nam."],
+        ["Wo wohnst du?","vô vônst đu","Where do you live?","Bạn sống ở đâu?"],
+        ["Ich wohne in Hanoi.","ích vô-nờ in ha-noi","I live in Hanoi.","Tôi sống ở Hà Nội."],
+        ["Freut mich!","phroi-t mích","Nice to meet you!","Rất vui được gặp bạn!"],
+        ["Und du?","unt đu","And you?","Còn bạn?"]
+      ] },
+    { type: "grammar", title: "du hay Sie? · Thân mật và lịch sự", short: "du / Sie",
+      html: `<p>Tiếng Đức có <b>hai cách nói \"bạn\"</b>. Chọn sai sẽ bị coi là thiếu lịch sự (hoặc quá xa cách).</p>
+      <table class="tbl"><tr><th>🇩🇪 Đức</th><th>Khi nào dùng</th><th class="col-en">🇬🇧 English</th><th class="col-vi">🇻🇳 Việt</th></tr>
+        <tr><td class="say" data-say="du">du</td><td>bạn bè, gia đình, trẻ em, người trẻ với nhau</td><td class="col-en">you</td><td class="col-vi">bạn, cậu, em…</td></tr>
+        <tr><td class="say" data-say="Sie">Sie</td><td>người lạ, đồng nghiệp mới, sếp, người lớn tuổi, nơi công sở</td><td class="col-en">you</td><td class="col-vi">ông, bà, anh, chị (lịch sự)</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Chỉ có một từ <b>you</b> cho mọi người, nên không phải chọn.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Có rất nhiều đại từ (anh, chị, ông, bà, em…). Tiếng Đức <b>đơn giản hơn nhiều</b>: chỉ có 2 cách.</div>
+      </div>
+      <div class="box">💡 <b>Sie</b> (lịch sự) luôn <b>viết hoa</b>. Không chắc thì cứ dùng <b>Sie</b>. Nếu người kia muốn thân mật hơn, họ sẽ nói: <i data-say="Wir können uns duzen." style="cursor:pointer">„Wir können uns duzen." 🔊</i> (Mình xưng \"du\" với nhau nhé.)</div>` },
+    { type: "grammar", title: "Chia động từ · heißen, kommen, wohnen", short: "Chia động từ",
+      html: `<p>Động từ tiếng Đức <b>đổi đuôi</b> theo chủ ngữ. Phần gốc giữ nguyên (<b>komm</b>-en → <b>komm</b>-e), chỉ thay đuôi.</p>
+      <table class="tbl"><tr><th>Chủ ngữ</th><th>Đuôi</th><th>kommen</th><th>wohnen</th><th>heißen</th></tr>
+        <tr><td>ich <span class="col-en en noflag">(I)</span></td><td><b>-e</b></td><td class="say" data-say="ich komme">komm<b>e</b></td><td class="say" data-say="ich wohne">wohn<b>e</b></td><td class="say" data-say="ich heiße">heiß<b>e</b></td></tr>
+        <tr><td>du <span class="col-en en noflag">(you)</span></td><td><b>-st</b></td><td class="say" data-say="du kommst">komm<b>st</b></td><td class="say" data-say="du wohnst">wohn<b>st</b></td><td class="say" data-say="du heißt">heiß<b>t</b> ⚠️</td></tr>
+        <tr><td>Sie <span class="col-en en noflag">(you, formal)</span></td><td><b>-en</b></td><td class="say" data-say="Sie kommen">komm<b>en</b></td><td class="say" data-say="Sie wohnen">wohn<b>en</b></td><td class="say" data-say="Sie heißen">heiß<b>en</b></td></tr></table>
+      <div class="box">⚠️ <b>du heißt</b> (không phải \"heißst\"): gốc đã kết thúc bằng <b>ß</b> nên chỉ thêm <b>-t</b>.</div>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Hầu như không đổi: <i>I come, you come</i>. Chỉ ngôi thứ 3 thêm -s: <i>he comes</i>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Động từ <b>không bao giờ đổi</b>: tôi đến, bạn đến. Vì vậy đây là phần người Việt cần luyện nhiều nhất.</div>
+      </div>
+      <div class="box">💡 <b>aus</b> = from (đến từ, quê ở) · <b>in</b> = in (sống ở). Ví dụ: <i>Ich komme <b>aus</b> Vietnam, ich wohne <b>in</b> Berlin.</i></div>` },
+    { type: "dialog", title: "Hội thoại · Dialog", short: "Hội thoại",
+      intro: "Nam gặp Anna ở một quán cà phê tại Berlin. Chạm từng câu để nghe, hoặc bấm nghe cả đoạn.",
+      lines: [
+        ["Anna","Hallo! Ich heiße Anna. Wie heißt du?","Hi! My name is Anna. What's your name?","Chào! Mình tên là Anna. Bạn tên gì?"],
+        ["Nam","Hallo Anna! Ich heiße Nam.","Hi Anna! My name is Nam.","Chào Anna! Mình tên là Nam."],
+        ["Anna","Freut mich, Nam! Woher kommst du?","Nice to meet you, Nam! Where are you from?","Rất vui được gặp bạn, Nam! Bạn đến từ đâu?"],
+        ["Nam","Ich komme aus Vietnam. Und du?","I come from Vietnam. And you?","Mình đến từ Việt Nam. Còn bạn?"],
+        ["Anna","Ich komme aus Deutschland. Wo wohnst du?","I come from Germany. Where do you live?","Mình đến từ Đức. Bạn sống ở đâu?"],
+        ["Nam","Ich wohne in Berlin.","I live in Berlin.","Mình sống ở Berlin."],
+        ["Anna","Super! Tschüss, Nam!","Great! Bye, Nam!","Tuyệt! Tạm biệt Nam!"],
+        ["Nam","Tschüss, Anna! Bis morgen!","Bye, Anna! See you tomorrow!","Tạm biệt Anna! Mai gặp nhé!"]
+      ] },
+    { type: "dialog", title: "Hội thoại lịch sự · mit „Sie“", short: "Hội thoại Sie",
+      intro: "Cùng nội dung, nhưng ở văn phòng với người lạ. Để ý động từ đổi đuôi thành <b>-en</b>.",
+      lines: [
+        ["Frau Müller","Guten Tag! Wie heißen Sie?","Good afternoon! What is your name?","Xin chào! Anh tên là gì ạ?"],
+        ["Nam","Guten Tag! Ich heiße Nam Nguyen.","Good afternoon! My name is Nam Nguyen.","Xin chào! Tôi tên là Nguyễn Nam."],
+        ["Frau Müller","Woher kommen Sie, Herr Nguyen?","Where are you from, Mr. Nguyen?","Anh Nguyễn đến từ đâu ạ?"],
+        ["Nam","Ich komme aus Vietnam, aus Da Nang.","I come from Vietnam, from Da Nang.","Tôi đến từ Việt Nam, từ Đà Nẵng."],
+        ["Frau Müller","Freut mich! Auf Wiedersehen!","Nice to meet you! Goodbye!","Rất vui được gặp anh! Tạm biệt!"],
+        ["Nam","Auf Wiedersehen, Frau Müller!","Goodbye, Mrs. Müller!","Chào tạm biệt bà Müller!"]
+      ] },
+    { type: "grammar", title: "Đến lượt bạn! · Jetzt du!", short: "Luyện nói",
+      html: `<p>Đọc to đoạn giới thiệu này 3 lần, thay phần tô vàng bằng thông tin của bạn:</p>
+      <div class="box" style="font-size:16px;line-height:1.9">
+        <b data-say="Hallo! Ich heiße Nam. Ich komme aus Vietnam. Ich wohne in Hanoi. Freut mich!" style="cursor:pointer">🔊 Nghe mẫu</b><br>
+        Hallo! Ich heiße <span class="hl">Nam</span>. Ich komme aus <span class="hl">Vietnam</span>. Ich wohne in <span class="hl">Hanoi</span>. Freut mich!<br>
+        <span class="en">Hello! My name is Nam. I come from Vietnam. I live in Hanoi. Nice to meet you!</span><br>
+        <span class="vi">Xin chào! Tôi tên là Nam. Tôi đến từ Việt Nam. Tôi sống ở Hà Nội. Rất vui được gặp bạn!</span></div>
+      <p>📝 Gợi ý tên nước: <b data-say="Deutschland" style="cursor:pointer">Deutschland</b> (Đức) · <b data-say="England" style="cursor:pointer">England</b> (Anh) · <b data-say="Amerika" style="cursor:pointer">Amerika</b> (Mỹ) · <b data-say="Frankreich" style="cursor:pointer">Frankreich</b> (Pháp) · <b data-say="Japan" style="cursor:pointer">Japan</b> (Nhật)</p>` }
+  ],
+  quiz: {
+    count: 14,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { q: "Ich ___ Nam.", opts: ["heiße","heißt","heißen","bin heiße"], a: "heiße", en: "My name is Nam.", vi: "Tôi tên là Nam.", why: "ich → đuôi -e" },
+      { q: "Woher ___ du?", opts: ["kommst","komme","kommen","kommt"], a: "kommst", en: "Where are you from?", vi: "Bạn đến từ đâu?", why: "du → đuôi -st" },
+      { q: "Wie ___ Sie?", opts: ["heißen","heißt","heiße","heißst"], a: "heißen", en: "What is your name? (formal)", vi: "Ông/bà tên là gì?", why: "Sie → đuôi -en" },
+      { q: "Ich komme ___ Vietnam.", opts: ["aus","in","von","zu"], a: "aus", en: "I come from Vietnam.", vi: "Tôi đến từ Việt Nam.", why: "đến từ đâu → aus" },
+      { q: "Ich wohne ___ Hanoi.", opts: ["in","aus","an","bei"], a: "in", en: "I live in Hanoi.", vi: "Tôi sống ở Hà Nội.", why: "sống ở đâu → in" },
+      { q: "Wo ___ du?", opts: ["wohnst","wohne","wohnen","wohnt"], a: "wohnst", en: "Where do you live?", vi: "Bạn sống ở đâu?" },
+      { ask: "Bạn gặp giám đốc lúc 9 giờ sáng. Bạn nói gì?", q: "👔 9:00", opts: ["Guten Morgen!","Gute Nacht!","Tschüss!","Hallo, du!"], a: "Guten Morgen!", why: "Buổi sáng + lịch sự → Guten Morgen" },
+      { ask: "Chào bạn thân lúc ra về:", q: "👋", opts: ["Tschüss!","Guten Tag!","Gute Nacht!","Entschuldigung!"], a: "Tschüss!" },
+      { ask: "Người lạ hỏi tên bạn. Họ sẽ dùng câu nào?", q: "🤝", opts: ["Wie heißen Sie?","Wie heißt du?","Wo wohnst du?","Und du?"], a: "Wie heißen Sie?", why: "Người lạ → dùng Sie" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

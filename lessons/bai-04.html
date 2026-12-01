@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 4: Hỏi thăm & đặt câu hỏi</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 4,
+  title: { vi: "Hỏi thăm & đặt câu hỏi", de: "Wie geht's? – Fragen stellen", en: "How are you? – Asking questions" },
+  goals: [
+    "Hỏi thăm sức khoẻ và trả lời tự nhiên",
+    "Dùng 7 từ để hỏi <b>W-Fragen</b>: wer, was, wo, woher, wie, wann, warum",
+    "Đặt câu hỏi Có/Không bằng cách <b>đưa động từ lên đầu</b>",
+    "Xử lý khi không hiểu: nhờ nói chậm, nhắc lại"
+  ],
+  sections: [
+    { type: "vocab", title: "Hỏi thăm · Wie geht's?", short: "Hỏi thăm",
+      items: [
+        ["Wie geht's?","vi ghết-s","How's it going?","Khỏe không?","Dạng nói tắt, thân mật"],
+        ["Wie geht es dir?","vi ghết es đia","How are you?","Bạn khỏe không?","Thân mật (du → dir)"],
+        ["Wie geht es Ihnen?","vi ghết es i-nần","How are you? (formal)","Ông/bà khỏe không?","Lịch sự (Sie → Ihnen)"],
+        ["Mir geht es gut, danke.","mia ghết es gút, đan-kờ","I'm fine, thanks.","Tôi khỏe, cảm ơn.","Nghĩa đen: \"Với tôi mọi việc đều tốt\""],
+        ["Und dir?","unt đia","And you?","Còn bạn?"],
+        ["Und Ihnen?","unt i-nần","And you? (formal)","Còn ông/bà?"]
+      ] },
+    { type: "vocab", title: "Các mức độ trả lời", short: "Trả lời",
+      intro: "Từ vui nhất đến buồn nhất 😄 → 😞",
+      items: [
+        ["Super!","du-pơ","Great!","Tuyệt vời!"],["Sehr gut!","dê-a gút","Very good!","Rất tốt!"],
+        ["Gut.","gút","Good.","Tốt."],["Es geht.","es ghết","So-so.","Bình thường.","Nghĩa đen: \"Nó đi được\""],
+        ["Nicht so gut.","nícht dô gút","Not so good.","Không khỏe lắm."],["Schlecht.","slécht","Bad.","Tệ."],
+        ["Ich bin müde.","ích bin muy-đờ","I'm tired.","Tôi mệt."],["Ich bin krank.","ích bin cranck","I'm sick.","Tôi bị ốm."]
+      ] },
+    { type: "vocab", title: "Từ để hỏi · W-Fragen", short: "W-Fragen",
+      intro: "Hầu hết từ để hỏi bắt đầu bằng <b>W</b>, giống 🇬🇧 <i>Wh-</i> trong tiếng Anh. Nhớ: <b>W đọc là v</b>!",
+      items: [
+        ["wer?","ve-a","who?","ai?","⚠️ Bẫy: wer = who, không phải where!"],
+        ["was?","vas","what?","cái gì?"],
+        ["wo?","vô","where?","ở đâu?","⚠️ Bẫy: wo = where"],
+        ["woher?","vô-he-a","where from?","từ đâu?"],
+        ["wie?","vi","how?","như thế nào?"],
+        ["wann?","van","when?","khi nào?"],
+        ["warum?","va-rum","why?","tại sao?"]
+      ] },
+    { type: "grammar", title: "Trật tự câu hỏi", short: "Trật tự câu",
+      html: `<h3 style="margin:6px 0">① Câu hỏi có từ để hỏi (W-Frage)</h3>
+      <p>Công thức: <span class="hl">W-Wort + Động từ + Chủ ngữ</span></p>
+      <table class="tbl"><tr><th>W-Wort</th><th>Động từ</th><th>Chủ ngữ</th><th>…</th></tr>
+        <tr><td>Wo</td><td><b>wohnst</b></td><td>du</td><td>?</td></tr>
+        <tr><td>Was</td><td><b>machst</b></td><td>du</td><td>?</td></tr>
+        <tr><td>Wann</td><td><b>kommst</b></td><td>du</td><td>nach Hause?</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Where <b>do</b> you live? Cần trợ động từ <b>do</b>.</div>
+        <div><h4>🇩🇪 Deutsch</h4>Wo <b>wohnst</b> du? <b>Không cần \"do\"</b>, động từ chính đứng ngay sau từ để hỏi. Dễ hơn tiếng Anh!</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Bạn sống <b>ở đâu</b>? Từ để hỏi thường đứng <b>cuối</b> câu, ngược với tiếng Đức.</div>
+      </div>
+      <h3 style="margin:16px 0 6px">② Câu hỏi Có/Không (Ja/Nein-Frage)</h3>
+      <p>Công thức: <span class="hl">Động từ + Chủ ngữ + …?</span> Chỉ cần đảo động từ lên đầu câu.</p>
+      <table class="tbl"><tr><th>Câu kể</th><th>Câu hỏi</th></tr>
+        <tr><td class="say" data-say="Du kommst aus Vietnam.">Du <b>kommst</b> aus Vietnam.</td><td class="say" data-say="Kommst du aus Vietnam?"><b>Kommst</b> du aus Vietnam?</td></tr>
+        <tr><td class="say" data-say="Du bist müde.">Du <b>bist</b> müde.</td><td class="say" data-say="Bist du müde?"><b>Bist</b> du müde?</td></tr>
+        <tr><td class="say" data-say="Sie sprechen Englisch.">Sie <b>sprechen</b> Englisch.</td><td class="say" data-say="Sprechen Sie Englisch?"><b>Sprechen</b> Sie Englisch?</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><b>Do</b> you come from Vietnam? / <b>Are</b> you tired?</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Bạn đến từ Việt Nam <b>phải không</b>? / Bạn mệt <b>không</b>? Thêm từ hỏi ở cuối câu.</div>
+      </div>
+      <div class="box">💡 Trả lời phủ định: thêm <b>nicht</b> (không) sau động từ. <i data-say="Nein, ich bin nicht müde." style="cursor:pointer">Nein, ich bin <b>nicht</b> müde. 🔊</i> (Không, tôi không mệt.)</div>` },
+    { type: "vocab", title: "Câu \"cứu cánh\" khi không hiểu", short: "Cứu cánh",
+      intro: "Học thuộc nhóm này, bạn sẽ không bao giờ bị \"đứng hình\" khi nói chuyện với người Đức.",
+      items: [
+        ["Sprichst du Englisch?","shpríchst đu eng-lish","Do you speak English?","Bạn nói tiếng Anh không?"],
+        ["Ich spreche ein bisschen Deutsch.","ích shpre-khờ ain bít-sần đoi-ch","I speak a little German.","Tôi nói được một chút tiếng Đức."],
+        ["Ich verstehe nicht.","ích phe-shtê-ờ nícht","I don't understand.","Tôi không hiểu."],
+        ["Noch einmal, bitte.","nokh ain-mal bi-tờ","Once more, please.","Làm ơn nói lại lần nữa."],
+        ["Langsam, bitte.","lang-zam bi-tờ","Slowly, please.","Làm ơn nói chậm."],
+        ["Was bedeutet das?","vas bê-đoi-tớt đas","What does that mean?","Cái đó nghĩa là gì?"],
+        ["Wie sagt man … auf Deutsch?","vi zact man … auf đoi-ch","How do you say … in German?","… nói bằng tiếng Đức thế nào?"]
+      ] },
+    { type: "dialog", title: "Hội thoại · Im Deutschkurs", short: "Hội thoại",
+      intro: "Nam gặp bạn cùng lớp tiếng Đức, Tom (người Anh), trước giờ học.",
+      lines: [
+        ["Tom","Hallo Nam! Wie geht's?","Hi Nam! How's it going?","Chào Nam! Khỏe không?"],
+        ["Nam","Hallo Tom! Es geht. Ich bin ein bisschen müde. Und dir?","Hi Tom! So-so. I'm a bit tired. And you?","Chào Tom! Bình thường. Mình hơi mệt. Còn cậu?"],
+        ["Tom","Mir geht es super, danke! Warum bist du müde?","I'm great, thanks! Why are you tired?","Mình khỏe lắm, cảm ơn! Sao cậu mệt?"],
+        ["Nam","Ich lerne viel Deutsch!","I'm studying a lot of German!","Mình học tiếng Đức nhiều quá!"],
+        ["Tom","Haha! Sprichst du Englisch?","Haha! Do you speak English?","Haha! Cậu nói tiếng Anh không?"],
+        ["Nam","Ja, ein bisschen. Aber hier sprechen wir Deutsch!","Yes, a little. But here we speak German!","Có, một chút. Nhưng ở đây mình nói tiếng Đức!"],
+        ["Tom","Okay! Wann beginnt der Kurs?","Okay! When does the course start?","Ừ! Khi nào lớp bắt đầu?"],
+        ["Nam","Langsam, bitte. Noch einmal?","Slowly, please. Once more?","Nói chậm thôi. Nhắc lại được không?"],
+        ["Tom","Wann – beginnt – der Kurs?","When – does – the course – start?","Khi nào – lớp – bắt đầu?"],
+        ["Nam","Ah! Um neun Uhr.","Ah! At nine o'clock.","À! Lúc chín giờ."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { ask: "Chọn từ để hỏi đúng", q: "___ wohnst du?", opts: ["Wo","Wer","Was","Wann"], a: "Wo", en: "Where do you live?", vi: "Bạn sống ở đâu?", why: "wo = where = ở đâu" },
+      { ask: "Chọn từ để hỏi đúng", q: "___ ist das? – Das ist Anna.", opts: ["Wer","Wo","Wie","Warum"], a: "Wer", en: "Who is that? – That is Anna.", vi: "Đó là ai? – Đó là Anna.", why: "wer = who = ai (bẫy: không phải where!)" },
+      { ask: "Chọn từ để hỏi đúng", q: "___ kommst du? – Aus Vietnam.", opts: ["Woher","Wo","Wann","Was"], a: "Woher", en: "Where are you from?", vi: "Bạn đến từ đâu?" },
+      { ask: "Chọn từ để hỏi đúng", q: "___ bist du müde?", opts: ["Warum","Wer","Woher","Was"], a: "Warum", en: "Why are you tired?", vi: "Tại sao bạn mệt?" },
+      { ask: "Chọn từ để hỏi đúng", q: "___ beginnt der Kurs?", opts: ["Wann","Wer","Woher","Wo ist"], a: "Wann", en: "When does the course start?", vi: "Khi nào lớp bắt đầu?" },
+      { q: "Wie geht es ___? (thân mật)", opts: ["dir","du","Ihnen","dich"], a: "dir", en: "How are you?", vi: "Bạn khỏe không?", why: "du → dir trong câu này" },
+      { q: "Wie geht es ___? (lịch sự)", opts: ["Ihnen","Sie","dir","ihr"], a: "Ihnen", en: "How are you? (formal)", vi: "Ông/bà khỏe không?" },
+      { ask: "Biến thành câu hỏi Có/Không: \"Du bist müde.\"", q: "→ ?", opts: ["Bist du müde?","Du bist müde?","Müde du bist?","Bist müde du?"], a: "Bist du müde?", say: "Bist du müde?", why: "Đưa động từ lên đầu câu" },
+      { ask: "Biến thành câu hỏi Có/Không: \"Sie sprechen Englisch.\"", q: "→ ?", opts: ["Sprechen Sie Englisch?","Sie sprechen Englisch?","Englisch Sie sprechen?","Sprechen Englisch Sie?"], a: "Sprechen Sie Englisch?", say: "Sprechen Sie Englisch?" },
+      { ask: "Người Đức nói quá nhanh, bạn nói gì?", q: "😵‍💫", opts: ["Langsam, bitte.","Gute Nacht!","Ich bin krank.","Super!"], a: "Langsam, bitte." }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
