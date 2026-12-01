@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 8: Nghề nghiệp & chia động từ đầy đủ</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 8,
+  title: { vi: "Nghề nghiệp & chia động từ đầy đủ", de: "Beruf und Sprachen", en: "Jobs & full verb conjugation" },
+  goals: [
+    "Nói nghề nghiệp và nơi làm việc của mình",
+    "Nói được bạn biết những ngôn ngữ nào",
+    "Chia động từ ở <b>đủ 6 ngôi</b>: ich, du, er/sie/es, wir, ihr, sie/Sie",
+    "Biết các động từ đổi nguyên âm: <b>sprechen → du sprichst</b>"
+  ],
+  sections: [
+    { type: "vocab", title: "Nghề nghiệp · Berufe", short: "Nghề nghiệp",
+      intro: "Nghề cho nữ thường thêm đuôi <b>-in</b>, mạo từ đổi thành <b class='g-die'>die</b>. Một số nghề còn thêm Umlaut: <i>Arzt → Ärztin</i>.",
+      items: [
+        ["Student / Studentin","stu-đen-t / stu-đen-tin","student","sinh viên"],
+        ["Lehrer / Lehrerin","lê-rơ / lê-rơ-rin","teacher","giáo viên"],
+        ["Arzt / Ärztin","a-tst / e-tstin","doctor","bác sĩ"],
+        ["Ingenieur / Ingenieurin","in-giê-ni-ơa / in-giê-ni-ơ-rin","engineer","kỹ sư"],
+        ["Programmierer / Programmiererin","prô-gra-mi-rơ / …-rin","programmer","lập trình viên"],
+        ["Koch / Köchin","cokh / cơ-khin","cook / chef","đầu bếp"],
+        ["Verkäufer / Verkäuferin","phe-koi-phơ / …-rin","salesperson","người bán hàng"],
+        ["Kellner / Kellnerin","ken-nơ / ken-nơ-rin","waiter / waitress","bồi bàn"],
+        ["Krankenpfleger / Krankenpflegerin","cranh-cần-pflê-gơ / …-rin","nurse","y tá"],
+        ["Hausmann / Hausfrau","hau-s-man / hau-s-phrau","homemaker","nội trợ"]
+      ] },
+    { type: "vocab", title: "Ngôn ngữ & đất nước · Sprachen und Länder", short: "Ngôn ngữ",
+      items: [
+        ["Deutsch","đoi-ch","German","tiếng Đức","Đất nước: Deutschland"],
+        ["Englisch","eng-lish","English","tiếng Anh","Đất nước: England"],
+        ["Vietnamesisch","vi-ệt-na-mê-zish","Vietnamese","tiếng Việt","Đất nước: Vietnam"],
+        ["Chinesisch","khi-nê-zish","Chinese","tiếng Trung","Đất nước: China"],
+        ["Japanisch","ya-pa-nish","Japanese","tiếng Nhật","Đất nước: Japan"],
+        ["Französisch","phran-tsơ-zish","French","tiếng Pháp","Đất nước: Frankreich"],
+        ["Spanisch","shpa-nish","Spanish","tiếng Tây Ban Nha","Đất nước: Spanien"],
+        ["Koreanisch","cô-rê-a-nish","Korean","tiếng Hàn","Đất nước: Korea"]
+      ] },
+    { type: "vocab", title: "Mẫu câu · Arbeit und Sprachen", short: "Mẫu câu",
+      items: [
+        ["Was machst du beruflich?","vas makhst đu bờ-ruf-lích","What do you do (for work)?","Bạn làm nghề gì?"],
+        ["Was sind Sie von Beruf?","vas zint zi phon bờ-ruf","What is your profession?","Ông/bà làm nghề gì?","Lịch sự"],
+        ["Ich bin Ingenieur.","ích bin in-giê-ni-ơa","I'm an engineer.","Tôi là kỹ sư.","⚠️ Không có mạo từ ein!"],
+        ["Ich arbeite bei Bosch.","ích a-bai-tờ bai bosh","I work at Bosch.","Tôi làm ở Bosch.","bei + tên công ty"],
+        ["Ich arbeite im Krankenhaus.","ích a-bai-tờ im cranh-cần-hau-s","I work in the hospital.","Tôi làm ở bệnh viện."],
+        ["Ich studiere Informatik.","ích shtu-đi-rờ in-pho-ma-tík","I study computer science.","Tôi học ngành công nghệ thông tin."],
+        ["Welche Sprachen sprichst du?","ven-khờ shpra-khần shpríchst đu","Which languages do you speak?","Bạn nói những thứ tiếng nào?"],
+        ["Ich spreche Vietnamesisch und Englisch.","ích shpre-khờ vi-ệt-na-mê-zish unt eng-lish","I speak Vietnamese and English.","Tôi nói tiếng Việt và tiếng Anh."],
+        ["Ich lerne Deutsch.","ích ler-nờ đoi-ch","I'm learning German.","Tôi đang học tiếng Đức."]
+      ] },
+    { type: "grammar", title: "Chia động từ ở thì hiện tại · đủ 6 ngôi", short: "Chia động từ",
+      html: `<p>Bài 2 bạn đã học ich, du, Sie. Đây là bảng <b>đầy đủ</b>: thay đuôi <b>-en</b> của động từ nguyên mẫu bằng các đuôi sau.</p>
+      <table class="tbl"><tr><th>Ngôi</th><th>Đuôi</th><th>lernen</th><th>arbeiten ⚠️</th><th class="col-en">🇬🇧</th></tr>
+        <tr><td>ich</td><td><b>-e</b></td><td class="say" data-say="ich lerne">lern<b>e</b></td><td class="say" data-say="ich arbeite">arbeit<b>e</b></td><td class="col-en">I learn</td></tr>
+        <tr><td>du</td><td><b>-st</b></td><td class="say" data-say="du lernst">lern<b>st</b></td><td class="say" data-say="du arbeitest">arbeit<b>est</b></td><td class="col-en">you learn</td></tr>
+        <tr><td>er / sie / es</td><td><b>-t</b></td><td class="say" data-say="er lernt">lern<b>t</b></td><td class="say" data-say="sie arbeitet">arbeit<b>et</b></td><td class="col-en">he/she learns</td></tr>
+        <tr><td>wir</td><td><b>-en</b></td><td class="say" data-say="wir lernen">lern<b>en</b></td><td class="say" data-say="wir arbeiten">arbeit<b>en</b></td><td class="col-en">we learn</td></tr>
+        <tr><td>ihr</td><td><b>-t</b></td><td class="say" data-say="ihr lernt">lern<b>t</b></td><td class="say" data-say="ihr arbeitet">arbeit<b>et</b></td><td class="col-en">you (all) learn</td></tr>
+        <tr><td>sie / Sie</td><td><b>-en</b></td><td class="say" data-say="sie lernen">lern<b>en</b></td><td class="say" data-say="Sie arbeiten">arbeit<b>en</b></td><td class="col-en">they learn</td></tr></table>
+      <div class="box">⚠️ Gốc động từ kết thúc bằng <b>-t</b> hoặc <b>-d</b> (arbeit-, find-) thì thêm <b>-e-</b> cho dễ đọc: <i>du arbeit<b>e</b>st, er arbeit<b>e</b>t</i>.</div>
+      <div class="box">💡 Mẹo nhớ: <b>wir</b> và <b>sie/Sie</b> luôn giống động từ nguyên mẫu. <b>er</b> và <b>ihr</b> đều thêm <b>-t</b>.</div>
+      <h3 style="margin:16px 0 6px">Động từ đổi nguyên âm (chỉ ở du và er/sie/es)</h3>
+      <table class="tbl"><tr><th></th><th>sprechen (e → i)</th><th>lesen (e → ie)</th><th>fahren (a → ä)</th></tr>
+        <tr><td>ich</td><td>spreche</td><td>lese</td><td>fahre</td></tr>
+        <tr><td>du</td><td class="say" data-say="du sprichst">spr<b>i</b>chst</td><td class="say" data-say="du liest">l<b>ie</b>st</td><td class="say" data-say="du fährst">f<b>ä</b>hrst</td></tr>
+        <tr><td>er/sie/es</td><td class="say" data-say="er spricht">spr<b>i</b>cht</td><td class="say" data-say="er liest">l<b>ie</b>st</td><td class="say" data-say="er fährt">f<b>ä</b>hrt</td></tr>
+        <tr><td>wir</td><td>sprechen</td><td>lesen</td><td>fahren</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Chỉ thêm -s ở he/she: <i>he speaks</i>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Không đổi gì. Vì vậy hãy luyện đọc to bảng chia mỗi ngày cho đến khi thuộc như bảng cửu chương.</div>
+      </div>
+      <div class="box">💡 Nói nghề <b>không dùng mạo từ</b>: <i>Ich bin Lehrer</i>. Tiếng Anh phải có \"a\": <i>I am <b>a</b> teacher</i>. Tiếng Việt thì giống tiếng Đức: \"Tôi là giáo viên\".</div>` },
+    { type: "dialog", title: "Hội thoại · Auf der Party", short: "Hội thoại",
+      intro: "Nam gặp Tom (người Anh) và Julia (người Đức) ở một bữa tiệc.",
+      lines: [
+        ["Julia","Hallo, ich bin Julia. Und ihr?","Hi, I'm Julia. And you two?","Chào, mình là Julia. Còn hai bạn?"],
+        ["Nam","Ich bin Nam und das ist Tom. Wir lernen zusammen Deutsch.","I'm Nam and this is Tom. We learn German together.","Mình là Nam, còn đây là Tom. Bọn mình học tiếng Đức cùng nhau."],
+        ["Julia","Super! Was macht ihr beruflich?","Great! What do you do for work?","Tuyệt! Các bạn làm nghề gì?"],
+        ["Tom","Ich bin Lehrer. Ich arbeite in einer Sprachschule.","I'm a teacher. I work at a language school.","Mình là giáo viên. Mình làm ở một trường ngoại ngữ."],
+        ["Nam","Und ich bin Programmierer. Und du, Julia?","And I'm a programmer. And you, Julia?","Còn mình là lập trình viên. Còn bạn, Julia?"],
+        ["Julia","Ich bin Ärztin. Nam, welche Sprachen sprichst du?","I'm a doctor. Nam, which languages do you speak?","Mình là bác sĩ. Nam, bạn nói những thứ tiếng nào?"],
+        ["Nam","Ich spreche Vietnamesisch, Englisch und ein bisschen Deutsch.","I speak Vietnamese, English and a little German.","Mình nói tiếng Việt, tiếng Anh và một chút tiếng Đức."],
+        ["Julia","Dein Deutsch ist schon sehr gut!","Your German is already very good!","Tiếng Đức của bạn đã rất tốt rồi đấy!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { q: "Er ___ in Berlin.", opts: ["arbeitet","arbeitt","arbeitest","arbeiten"], a: "arbeitet", en: "He works in Berlin.", vi: "Anh ấy làm việc ở Berlin.", why: "Gốc kết thúc bằng -t → thêm -et" },
+      { q: "Wir ___ Deutsch.", opts: ["lernen","lernt","lerne","lernst"], a: "lernen", en: "We're learning German.", vi: "Chúng tôi học tiếng Đức." },
+      { q: "Ihr ___ Englisch.", opts: ["sprecht","sprichst","sprechen","spricht"], a: "sprecht", en: "You (all) speak English.", vi: "Các bạn nói tiếng Anh.", why: "ihr → -t, không đổi nguyên âm" },
+      { q: "___ du Englisch?", opts: ["Sprichst","Sprechst","Spricht","Sprechen"], a: "Sprichst", en: "Do you speak English?", vi: "Bạn nói tiếng Anh không?", why: "sprechen: e → i ở du" },
+      { q: "Sie ___ ein Buch. (cô ấy)", opts: ["liest","lest","lesen","lese"], a: "liest", en: "She is reading a book.", vi: "Cô ấy đang đọc một quyển sách.", why: "lesen: e → ie ở er/sie/es" },
+      { ask: "Câu nào đúng?", q: "I am a doctor.", opts: ["Ich bin Arzt.","Ich bin ein Arzt.","Ich habe Arzt.","Ich bin der Arzt."], a: "Ich bin Arzt.", say: "Ich bin Arzt.", why: "Nói nghề không dùng mạo từ" },
+      { ask: "Bác sĩ nữ là?", q: "Arzt → ?", opts: ["Ärztin","Arztin","Ärzte","Arztfrau"], a: "Ärztin", say: "die Ärztin" },
+      { q: "Was ___ du beruflich?", opts: ["machst","macht","machen","mache"], a: "machst", en: "What do you do for work?", vi: "Bạn làm nghề gì?" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 7: Gia đình & động từ haben</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 7,
+  title: { vi: "Gia đình & động từ haben", de: "Meine Familie", en: "Family & the verb haben" },
+  goals: [
+    "Gọi tên các thành viên trong gia đình kèm <b>der/die</b>",
+    "Chia động từ <b>haben</b> (có), động từ quan trọng thứ hai sau <i>sein</i>",
+    "Dùng từ sở hữu <b>mein/meine, dein/deine</b> (của tôi, của bạn)",
+    "Giới thiệu gia đình qua một tấm ảnh"
+  ],
+  sections: [
+    { type: "vocab", title: "Gia đình · Die Familie", short: "Gia đình",
+      intro: "Rất nhiều từ giống tiếng Anh: <i>Vater – father, Mutter – mother, Bruder – brother, Sohn – son, Tochter – daughter</i>.",
+      items: [
+        ["die Familie","đi pha-mi-li-ờ","the family","gia đình"],
+        ["der Vater","đe-a pha-tơ","the father","bố"],["die Mutter","đi mu-tơ","the mother","mẹ"],
+        ["die Eltern","đi el-tơn","the parents","bố mẹ","Luôn là số nhiều"],
+        ["der Bruder","đe-a bru-đơ","the brother","anh/em trai"],["die Schwester","đi sve-xtơ","the sister","chị/em gái"],
+        ["die Geschwister","đi gờ-svi-xtơ","the siblings","anh chị em","Luôn là số nhiều"],
+        ["der Sohn","đe-a zôn","the son","con trai"],["die Tochter","đi tokh-tơ","the daughter","con gái"],
+        ["das Kind","đas kint","the child","đứa trẻ, đứa con","Số nhiều: die Kinder"],
+        ["der Opa","đe-a ô-pa","the grandpa","ông"],["die Oma","đi ô-ma","the grandma","bà"],
+        ["der Mann","đe-a man","the man / husband","người đàn ông / chồng"],
+        ["die Frau","đi phrau","the woman / wife","người phụ nữ / vợ","Cũng dùng như \"bà\": Frau Weber"],
+        ["der Onkel","đe-a ông-kần","the uncle","chú, bác, cậu"],["die Tante","đi tan-tờ","the aunt","cô, dì, bác gái"]
+      ] },
+    { type: "vocab", title: "Mẫu câu · Über die Familie sprechen", short: "Mẫu câu",
+      items: [
+        ["Hast du Geschwister?","hast đu gờ-svi-xtơ","Do you have siblings?","Bạn có anh chị em không?"],
+        ["Ja, ich habe einen Bruder.","ya, ích ha-bờ ai-nần bru-đơ","Yes, I have a brother.","Có, tôi có một anh/em trai.","der → einen sau haben (Bài 11 giải thích)"],
+        ["Ich habe eine Schwester.","ích ha-bờ ai-nờ sve-xtơ","I have a sister.","Tôi có một chị/em gái."],
+        ["Nein, ich habe keine Geschwister.","nai-n, ích ha-bờ cai-nờ gờ-svi-xtơ","No, I don't have any siblings.","Không, tôi không có anh chị em."],
+        ["Das ist mein Vater.","đas ist main pha-tơ","This is my father.","Đây là bố tôi."],
+        ["Das ist meine Mutter.","đas ist mai-nờ mu-tơ","This is my mother.","Đây là mẹ tôi."],
+        ["Wie heißt deine Schwester?","vi haist đai-nờ sve-xtơ","What's your sister's name?","Chị/em gái bạn tên là gì?"],
+        ["Bist du verheiratet?","bist đu phe-hai-ra-tớt","Are you married?","Bạn kết hôn chưa?"],
+        ["Ich bin ledig.","ích bin lê-đích","I'm single.","Tôi còn độc thân."],
+        ["Wir haben zwei Kinder.","via ha-bần tsvai kin-đơ","We have two children.","Chúng tôi có hai con."]
+      ] },
+    { type: "grammar", title: "Động từ haben (có)", short: "haben",
+      html: `<p><b>haben</b> = 🇬🇧 <i>to have</i>. Hơi bất quy tắc ở <b>du</b> và <b>er/sie/es</b>: mất chữ <b>b</b>.</p>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="ich habe">ich habe</td><td class="col-en">I have</td><td class="col-vi">tôi có</td></tr>
+        <tr><td class="say" data-say="du hast">du ha<b>st</b> ⚠️</td><td class="col-en">you have</td><td class="col-vi">bạn có</td></tr>
+        <tr><td class="say" data-say="er hat, sie hat, es hat">er / sie / es ha<b>t</b> ⚠️</td><td class="col-en">he / she / it has</td><td class="col-vi">anh ấy / cô ấy / nó có</td></tr>
+        <tr><td class="say" data-say="wir haben">wir haben</td><td class="col-en">we have</td><td class="col-vi">chúng tôi có</td></tr>
+        <tr><td class="say" data-say="ihr habt">ihr habt</td><td class="col-en">you (all) have</td><td class="col-vi">các bạn có</td></tr>
+        <tr><td class="say" data-say="sie haben, Sie haben">sie / Sie haben</td><td class="col-en">they have / you have</td><td class="col-vi">họ có / ông bà có</td></tr></table>
+      <div class="box">💡 Giống tiếng Anh: <b>has</b> ↔ <b>hat</b>. Cả hai đều đổi ở ngôi thứ ba số ít.</div>
+      <div class="cmp">
+        <div><h4>🇬🇧 Tuổi</h4>I <b>am</b> 25 years old. Dùng \"be\".</div>
+        <div><h4>🇩🇪 Tuổi</h4>Ich <b>bin</b> 25 Jahre alt. Cũng dùng <i>sein</i>, không dùng <i>haben</i>.</div>
+        <div><h4>🇻🇳 Mẹo</h4>Tiếng Việt nói \"tôi <b>có</b> 2 con\" thì tiếng Đức cũng dùng <i>haben</i>: <i>Ich habe zwei Kinder</i>.</div>
+      </div>` },
+    { type: "grammar", title: "Từ sở hữu · mein, dein, sein, ihr", short: "mein / dein",
+      html: `<p>Từ sở hữu đứng <b>trước</b> danh từ và đổi đuôi theo giống, giống hệt <i>ein/eine</i>:</p>
+      <table class="tbl"><tr><th></th><th class="g-der">der</th><th class="g-die">die</th><th class="g-das">das</th><th>số nhiều</th></tr>
+        <tr><td><b>ich</b> → my</td><td class="say" data-say="mein Vater">mein Vater</td><td class="say" data-say="meine Mutter">mein<b>e</b> Mutter</td><td class="say" data-say="mein Kind">mein Kind</td><td class="say" data-say="meine Eltern">mein<b>e</b> Eltern</td></tr>
+        <tr><td><b>du</b> → your</td><td>dein Bruder</td><td>dein<b>e</b> Schwester</td><td>dein Kind</td><td>dein<b>e</b> Geschwister</td></tr>
+        <tr><td><b>er</b> → his</td><td>sein Sohn</td><td>sein<b>e</b> Tochter</td><td>sein Kind</td><td>sein<b>e</b> Kinder</td></tr>
+        <tr><td><b>sie</b> → her</td><td>ihr Mann</td><td>ihr<b>e</b> Oma</td><td>ihr Kind</td><td>ihr<b>e</b> Eltern</td></tr>
+        <tr><td><b>Sie</b> → your (lịch sự)</td><td>Ihr Vater</td><td>Ihr<b>e</b> Mutter</td><td>Ihr Kind</td><td>Ihr<b>e</b> Kinder</td></tr></table>
+      <div class="box">💡 Quy tắc giống Bài 5: chỉ <b class="g-die">die</b> và <b>số nhiều</b> thêm <b>-e</b>.</div>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><b>my</b> father, <b>my</b> mother: không bao giờ đổi.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>bố <b>của tôi</b>: từ sở hữu đứng <b>sau</b> danh từ, ngược với tiếng Đức.</div>
+      </div>
+      <div class="box">⚠️ <b>sein</b> (của anh ấy) trùng chữ với động từ <i>sein</i> (là), và <b>ihr</b> (của cô ấy) trùng với <i>ihr</i> (các bạn). Nhìn vị trí trong câu để phân biệt.</div>` },
+    { type: "dialog", title: "Hội thoại · Das Familienfoto", short: "Hội thoại",
+      intro: "Lisa xem ảnh gia đình của Nam trên điện thoại.",
+      lines: [
+        ["Lisa","Ist das deine Familie?","Is that your family?","Đây là gia đình cậu à?"],
+        ["Nam","Ja! Das sind meine Eltern. Mein Vater heißt Minh und meine Mutter heißt Lan.","Yes! These are my parents. My father is called Minh and my mother is called Lan.","Ừ! Đây là bố mẹ mình. Bố mình tên Minh, mẹ mình tên Lan."],
+        ["Lisa","Und wer ist das?","And who is that?","Còn đây là ai?"],
+        ["Nam","Das ist meine Schwester Mai. Sie ist zwanzig Jahre alt.","That's my sister Mai. She is twenty years old.","Đây là em gái mình, Mai. Em ấy hai mươi tuổi."],
+        ["Lisa","Hast du auch einen Bruder?","Do you also have a brother?","Cậu có anh/em trai không?"],
+        ["Nam","Nein, ich habe nur eine Schwester. Und du? Hast du Geschwister?","No, I only have a sister. And you? Do you have siblings?","Không, mình chỉ có một em gái. Còn cậu? Cậu có anh chị em không?"],
+        ["Lisa","Ja, zwei Brüder. Sie wohnen in Hamburg.","Yes, two brothers. They live in Hamburg.","Có, hai anh trai. Họ sống ở Hamburg."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse", "article"],
+    custom: [
+      { q: "Du ___ zwei Brüder.", opts: ["hast","habst","hat","habe"], a: "hast", en: "You have two brothers.", vi: "Bạn có hai anh/em trai.", why: "du → hast (mất chữ b)" },
+      { q: "Er ___ eine Tochter.", opts: ["hat","habt","hast","haben"], a: "hat", en: "He has a daughter.", vi: "Anh ấy có một con gái.", why: "er → hat" },
+      { q: "Wir ___ keine Kinder.", opts: ["haben","habt","hat","sind"], a: "haben", en: "We don't have children.", vi: "Chúng tôi không có con." },
+      { q: "Das ist ___ Mutter.", opts: ["meine","mein","meinen","meiner"], a: "meine", en: "This is my mother.", vi: "Đây là mẹ tôi.", why: "die Mutter → meine" },
+      { q: "Das ist ___ Vater.", opts: ["mein","meine","meinen","meinem"], a: "mein", en: "This is my father.", vi: "Đây là bố tôi.", why: "der Vater → mein" },
+      { q: "Wie heißt ___ Schwester? (của bạn)", opts: ["deine","dein","du","dich"], a: "deine", en: "What's your sister's name?", vi: "Chị/em gái bạn tên gì?" },
+      { ask: "\"die Eltern\" nghĩa là gì?", q: "die Eltern", opts: ["bố mẹ","anh chị em","ông bà","họ hàng"], a: "bố mẹ", say: "die Eltern" },
+      { ask: "\"Ich bin ledig\" nghĩa là gì?", q: "Ich bin ledig.", opts: ["Tôi còn độc thân.","Tôi đã kết hôn.","Tôi có con.","Tôi mệt."], a: "Tôi còn độc thân.", say: "Ich bin ledig." }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

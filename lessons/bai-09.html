@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 9: Số nhiều, màu sắc & tính từ</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 9,
+  title: { vi: "Số nhiều, màu sắc & tính từ", de: "Plural, Farben und Adjektive", en: "Plurals, colours & adjectives" },
+  goals: [
+    "Nắm <b>6 kiểu số nhiều</b> của danh từ và biết số nhiều luôn dùng <b>die</b>",
+    "Gọi tên 11 màu sắc",
+    "Dùng 14 tính từ trái nghĩa để mô tả đồ vật",
+    "Nói <i>Das sind…</i>, <i>Der Tisch ist groß</i>"
+  ],
+  sections: [
+    { type: "vocab", title: "Số nhiều · der Plural", short: "Số nhiều",
+      intro: "Số nhiều tiếng Đức <b>phải học thuộc</b> cùng từ, giống như mạo từ. Tin vui: mạo từ số nhiều <b>luôn là die</b>. Mỗi dòng dưới đây là một kiểu số nhiều.",
+      items: [
+        ["der Tisch – die Tische","tít-sh – tít-sờ","table – tables","cái bàn","Kiểu 1: thêm -e"],
+        ["der Stuhl – die Stühle","shtu-l – shtuy-lờ","chair – chairs","cái ghế","Kiểu 2: thêm Umlaut + -e"],
+        ["die Lampe – die Lampen","lam-pờ – lam-pần","lamp – lamps","cây đèn","Kiểu 3: thêm -n / -en (phần lớn từ die)"],
+        ["die Tür – die Türen","tuya – tuy-rần","door – doors","cánh cửa","Kiểu 3: thêm -en"],
+        ["das Kind – die Kinder","kint – kin-đơ","child – children","đứa trẻ","Kiểu 4: thêm -er"],
+        ["das Buch – die Bücher","bu-khờ – buy-khơ","book – books","quyển sách","Kiểu 4: Umlaut + -er"],
+        ["das Auto – die Autos","au-tô – au-tôs","car – cars","xe hơi","Kiểu 5: thêm -s (từ nước ngoài, giống tiếng Anh)"],
+        ["das Handy – die Handys","hen-đi – hen-đis","phone – phones","điện thoại","Kiểu 5: thêm -s"],
+        ["der Computer – die Computer","com-piu-tơ","computer – computers","máy tính","Kiểu 6: không đổi (từ đuôi -er, -el, -en)"],
+        ["das Fenster – die Fenster","phen-xtơ","window – windows","cửa sổ","Kiểu 6: không đổi"]
+      ] },
+    { type: "vocab", title: "Màu sắc · Farben", short: "Màu sắc",
+      items: [
+        ["rot","rốt","red","đỏ"],["blau","blau","blue","xanh dương"],["grün","gruyn","green","xanh lá"],
+        ["gelb","ghelp","yellow","vàng"],["schwarz","svác-ts","black","đen"],["weiß","vais","white","trắng"],
+        ["grau","grau","grey","xám"],["braun","braun","brown","nâu"],["orange","ô-răng-giờ","orange","cam"],
+        ["rosa","rô-za","pink","hồng"],["lila","li-la","purple","tím"]
+      ] },
+    { type: "vocab", title: "Tính từ trái nghĩa · Gegensätze", short: "Tính từ",
+      items: [
+        ["groß ↔ klein","grôs ↔ clai-n","big ↔ small","to ↔ nhỏ"],
+        ["neu ↔ alt","noi ↔ alt","new ↔ old","mới ↔ cũ"],
+        ["teuer ↔ billig","toi-ơ ↔ bi-lích","expensive ↔ cheap","đắt ↔ rẻ"],
+        ["schön ↔ hässlich","sơn ↔ hét-lích","beautiful ↔ ugly","đẹp ↔ xấu"],
+        ["lang ↔ kurz","lang ↔ cuốc-ts","long ↔ short","dài ↔ ngắn"],
+        ["leicht ↔ schwer","lai-cht ↔ sve-a","easy/light ↔ difficult/heavy","dễ/nhẹ ↔ khó/nặng"],
+        ["gut ↔ schlecht","gút ↔ slécht","good ↔ bad","tốt ↔ tệ"]
+      ] },
+    { type: "grammar", title: "Mô tả đồ vật · sein + tính từ", short: "Mô tả",
+      html: `<p>Sau <b>sein</b>, tính từ <b>không đổi đuôi</b>. Rất dễ!</p>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="Der Tisch ist groß.">Der Tisch <b>ist</b> groß.</td><td class="col-en">The table is big.</td><td class="col-vi">Cái bàn (thì) to.</td></tr>
+        <tr><td class="say" data-say="Die Lampe ist rot.">Die Lampe <b>ist</b> rot.</td><td class="col-en">The lamp is red.</td><td class="col-vi">Cây đèn màu đỏ.</td></tr>
+        <tr><td class="say" data-say="Die Bücher sind neu.">Die Bücher <b>sind</b> neu.</td><td class="col-en">The books are new.</td><td class="col-vi">Những quyển sách (thì) mới.</td></tr>
+        <tr><td class="say" data-say="Das Handy ist nicht teuer.">Das Handy ist <b>nicht</b> teuer.</td><td class="col-en">The phone is not expensive.</td><td class="col-vi">Điện thoại không đắt.</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Giống hệt: <i>The table <b>is</b> big</i>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Không cần \"là\": <i>Cái bàn to</i>. Người Việt hay quên <b>ist/sind</b>, hãy chú ý!</div>
+      </div>
+      <h3 style="margin:16px 0 6px">Số nhiều: Das sind… / keine</h3>
+      <table class="tbl"><tr><th>Số ít</th><th>Số nhiều</th></tr>
+        <tr><td class="say" data-say="Das ist ein Buch.">Das <b>ist</b> ein Buch.</td><td class="say" data-say="Das sind Bücher.">Das <b>sind</b> Bücher. <small>(không có ein)</small></td></tr>
+        <tr><td class="say" data-say="Das ist kein Stuhl.">Das ist kein Stuhl.</td><td class="say" data-say="Das sind keine Stühle.">Das sind kein<b>e</b> Stühle.</td></tr></table>
+      <div class="box">💡 Hỏi màu: <i data-say="Welche Farbe hat das Auto? Das Auto ist blau." style="cursor:pointer">Welche Farbe hat das Auto? – Das Auto ist blau. 🔊</i> (Xe hơi màu gì? – Màu xanh dương.)</div>
+      <div class="box">💡 Mẹo đoán số nhiều: từ <b class="g-die">die</b> đuôi -e → thêm <b>-n</b> (die Lampe → Lampen, die Tasche → Taschen). Từ mượn tiếng Anh → thêm <b>-s</b>. Còn lại: tra từ điển, ở đó luôn ghi số nhiều (Tisch, <i>-e</i>).</div>` },
+    { type: "dialog", title: "Hội thoại · Im Möbelgeschäft", short: "Hội thoại",
+      intro: "Nam và Lisa đi mua đồ cho phòng mới.",
+      lines: [
+        ["Lisa","Schau mal, die Lampe ist schön!","Look, the lamp is beautiful!","Nhìn kìa, cây đèn đẹp quá!"],
+        ["Nam","Ja, aber sie ist sehr teuer. Neunzig Euro!","Yes, but it's very expensive. Ninety euros!","Ừ, nhưng đắt lắm. Chín mươi euro!"],
+        ["Lisa","Hier sind Lampen für zwanzig Euro. Welche Farbe magst du?","Here are lamps for twenty euros. Which colour do you like?","Ở đây có đèn hai mươi euro. Cậu thích màu gì?"],
+        ["Nam","Die gelbe Lampe ist super. Und ich brauche zwei Stühle.","The yellow lamp is great. And I need two chairs.","Cây đèn màu vàng được đấy. Và mình cần hai cái ghế."],
+        ["Lisa","Die Stühle hier sind neu und billig.","The chairs here are new and cheap.","Ghế ở đây mới và rẻ."],
+        ["Nam","Aber sie sind klein … Ich nehme die schwarzen Stühle.","But they're small … I'll take the black chairs.","Nhưng nhỏ quá… Mình lấy mấy cái ghế màu đen."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { ask: "Số nhiều của \"das Buch\"?", q: "das Buch → die ___", opts: ["Bücher","Buchs","Buchen","Buche"], a: "Bücher", say: "die Bücher" },
+      { ask: "Số nhiều của \"die Lampe\"?", q: "die Lampe → die ___", opts: ["Lampen","Lampes","Lämpe","Lamper"], a: "Lampen", say: "die Lampen" },
+      { ask: "Số nhiều của \"das Auto\"?", q: "das Auto → die ___", opts: ["Autos","Auten","Äuto","Autoe"], a: "Autos", say: "die Autos" },
+      { ask: "Số nhiều của \"der Stuhl\"?", q: "der Stuhl → die ___", opts: ["Stühle","Stuhlen","Stuhls","Stühler"], a: "Stühle", say: "die Stühle" },
+      { ask: "Mạo từ số nhiều luôn là?", q: "___ Kinder", opts: ["die","der","das","den"], a: "die", say: "die Kinder" },
+      { q: "Die Bücher ___ neu.", opts: ["sind","ist","bin","seid"], a: "sind", en: "The books are new.", vi: "Những quyển sách mới.", why: "Số nhiều → sind" },
+      { q: "Das sind ___ Stühle.", opts: ["keine","kein","nicht","ein"], a: "keine", en: "Those aren't chairs.", vi: "Đó không phải là ghế.", why: "Số nhiều → keine" },
+      { ask: "Trái nghĩa của \"teuer\"?", q: "teuer ↔ ?", opts: ["billig","klein","alt","kurz"], a: "billig", say: "billig" },
+      { ask: "\"schwarz\" là màu gì?", q: "schwarz", opts: ["đen","trắng","xám","nâu"], a: "đen", say: "schwarz" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

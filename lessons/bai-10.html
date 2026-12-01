@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 10: Ngày, tháng & giờ giấc</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 10,
+  title: { vi: "Ngày, tháng & giờ giấc", de: "Tage, Monate und Uhrzeit", en: "Days, months & telling time" },
+  goals: [
+    "Nói các ngày trong tuần, tháng và mùa",
+    "Hỏi và nói giờ theo <b>2 cách</b>: chính thức (8:30 = acht Uhr dreißig) và thân mật (halb neun)",
+    "Dùng đúng <b>am / um / im</b> trước thời gian",
+    "Hẹn một thời điểm gặp nhau"
+  ],
+  sections: [
+    { type: "vocab", title: "Ngày trong tuần · Wochentage", short: "Ngày",
+      intro: "Tất cả là <b class='g-der'>der</b> và đều kết thúc bằng <b>-tag</b> (ngày), trừ Mittwoch. So sánh: <i>Sonntag – Sunday, Montag – Monday</i>.",
+      items: [
+        ["der Montag","môn-tác","Monday","thứ Hai"],["der Dienstag","đins-tác","Tuesday","thứ Ba"],
+        ["der Mittwoch","mít-vokh","Wednesday","thứ Tư","Nghĩa đen: giữa tuần"],["der Donnerstag","đo-nơs-tác","Thursday","thứ Năm"],
+        ["der Freitag","phrai-tác","Friday","thứ Sáu"],["der Samstag","zams-tác","Saturday","thứ Bảy"],
+        ["der Sonntag","zon-tác","Sunday","Chủ nhật"],["das Wochenende","vo-khần-en-đờ","the weekend","cuối tuần"],
+        ["heute","hoi-tờ","today","hôm nay"],["morgen","mo-gần","tomorrow","ngày mai"],["gestern","ghes-tơn","yesterday","hôm qua"]
+      ] },
+    { type: "vocab", title: "Tháng & mùa · Monate und Jahreszeiten", short: "Tháng",
+      intro: "Tên tháng gần giống hệt tiếng Anh, chỉ khác cách đọc.",
+      items: [
+        ["Januar","ya-nu-a","January","tháng Một"],["Februar","phê-bru-a","February","tháng Hai"],["März","mẹc-ts","March","tháng Ba"],
+        ["April","a-pril","April","tháng Tư"],["Mai","mai","May","tháng Năm"],["Juni","yu-ni","June","tháng Sáu"],
+        ["Juli","yu-li","July","tháng Bảy"],["August","au-gúst","August","tháng Tám"],["September","zép-tem-bơ","September","tháng Chín"],
+        ["Oktober","ok-tô-bơ","October","tháng Mười"],["November","nô-vem-bơ","November","tháng Mười Một"],["Dezember","đê-tsem-bơ","December","tháng Mười Hai"],
+        ["der Frühling","phruy-ling","spring","mùa xuân"],["der Sommer","zo-mơ","summer","mùa hè"],
+        ["der Herbst","hẹp-st","autumn","mùa thu"],["der Winter","vin-tơ","winter","mùa đông"]
+      ] },
+    { type: "vocab", title: "Hỏi giờ · Die Uhrzeit", short: "Giờ",
+      items: [
+        ["Wie spät ist es?","vi shpết ist es","What time is it?","Mấy giờ rồi?"],
+        ["Wie viel Uhr ist es?","vi phil u-a ist es","What time is it?","Mấy giờ rồi?","Cách hỏi khác"],
+        ["Es ist drei Uhr.","es ist đrai u-a","It's three o'clock.","Bây giờ là ba giờ."],
+        ["Es ist Viertel nach drei.","… phia-tần nakh đrai","It's quarter past three.","3 giờ 15."],
+        ["Es ist halb vier.","… halp phia","It's half past three.","3 giờ rưỡi.","⚠️ halb VIER = 3:30, không phải 4:30!"],
+        ["Es ist Viertel vor vier.","… phia-tần pho-a phia","It's quarter to four.","4 giờ kém 15."],
+        ["Es ist zehn nach drei.","… tsên nakh đrai","It's ten past three.","3 giờ 10."],
+        ["Es ist fünf vor vier.","… phuynf pho-a phia","It's five to four.","4 giờ kém 5."],
+        ["Wann hast du Zeit?","van hast đu tsai-t","When do you have time?","Khi nào bạn rảnh?"],
+        ["Am Samstag um zehn Uhr.","am zams-tác um tsên u-a","On Saturday at ten o'clock.","Thứ Bảy lúc mười giờ."]
+      ] },
+    { type: "grammar", title: "Giờ chính thức & giờ thân mật", short: "2 cách nói giờ",
+      html: `<p>Người Đức có hai cách nói giờ. Cách <b>chính thức</b> (dùng cho tàu xe, TV, giờ hẹn) rất dễ: chỉ cần đọc số.</p>
+      <table class="tbl"><tr><th>Giờ</th><th>Chính thức</th><th>Thân mật</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td>8:00</td><td class="say" data-say="acht Uhr">acht Uhr</td><td class="say" data-say="acht">acht</td><td class="col-vi">8 giờ</td></tr>
+        <tr><td>8:10</td><td class="say" data-say="acht Uhr zehn">acht Uhr zehn</td><td class="say" data-say="zehn nach acht">zehn <b>nach</b> acht</td><td class="col-vi">8 giờ 10</td></tr>
+        <tr><td>8:15</td><td class="say" data-say="acht Uhr fünfzehn">acht Uhr fünfzehn</td><td class="say" data-say="Viertel nach acht">Viertel nach acht</td><td class="col-vi">8 giờ 15</td></tr>
+        <tr><td>8:30</td><td class="say" data-say="acht Uhr dreißig">acht Uhr dreißig</td><td class="say" data-say="halb neun"><b>halb neun</b> ⚠️</td><td class="col-vi">8 giờ rưỡi</td></tr>
+        <tr><td>8:45</td><td class="say" data-say="acht Uhr fünfundvierzig">acht Uhr fünfundvierzig</td><td class="say" data-say="Viertel vor neun">Viertel <b>vor</b> neun</td><td class="col-vi">9 giờ kém 15</td></tr>
+        <tr><td>20:00</td><td class="say" data-say="zwanzig Uhr">zwanzig Uhr</td><td class="say" data-say="acht Uhr abends">acht Uhr abends</td><td class="col-vi">8 giờ tối</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i>half <b>past</b> eight</i> = 8:30. Tính từ giờ <b>trước</b>.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i>halb <b>neun</b></i> = 8:30. Nghĩa là \"nửa đường đến 9 giờ\", tính về giờ <b>sau</b>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4><i>8 giờ <b>rưỡi</b></i>, giống tiếng Anh. Đây là cái bẫy lớn nhất với người Việt!</div>
+      </div>
+      <h3 style="margin:16px 0 6px">am · um · im</h3>
+      <table class="tbl"><tr><th>Giới từ</th><th>Dùng với</th><th>Ví dụ</th><th class="col-en">🇬🇧</th></tr>
+        <tr><td><b>am</b></td><td>ngày, buổi trong ngày</td><td class="say" data-say="am Montag, am Wochenende, am Abend">am Montag, am Wochenende, am Abend</td><td class="col-en">on Monday, at the weekend</td></tr>
+        <tr><td><b>um</b></td><td>giờ cụ thể</td><td class="say" data-say="um acht Uhr">um acht Uhr</td><td class="col-en">at eight o'clock</td></tr>
+        <tr><td><b>im</b></td><td>tháng, mùa</td><td class="say" data-say="im Mai, im Sommer">im Mai, im Sommer</td><td class="col-en">in May, in summer</td></tr></table>
+      <div class="box">💡 Mẹo nhớ: <b>um</b> cho <b>U</b>hr (giờ), <b>im</b> cho tháng và mùa, còn lại dùng <b>am</b>.</div>` },
+    { type: "dialog", title: "Hội thoại · Wann hast du Zeit?", short: "Hội thoại",
+      intro: "Nam muốn rủ Lisa đi uống cà phê.",
+      lines: [
+        ["Nam","Lisa, wann hast du Zeit? Wir können Kaffee trinken.","Lisa, when do you have time? We can drink coffee.","Lisa, khi nào cậu rảnh? Mình đi uống cà phê đi."],
+        ["Lisa","Am Montag habe ich keine Zeit. Am Dienstag?","On Monday I don't have time. On Tuesday?","Thứ Hai mình bận. Thứ Ba nhé?"],
+        ["Nam","Am Dienstag arbeite ich bis sechs Uhr.","On Tuesday I work until six o'clock.","Thứ Ba mình làm đến sáu giờ."],
+        ["Lisa","Kein Problem. Um halb sieben?","No problem. At half past six?","Không sao. Sáu rưỡi nhé?"],
+        ["Nam","Halb sieben … das ist 6:30, oder?","Halb sieben … that's 6:30, right?","Halb sieben… tức là 6:30 đúng không?"],
+        ["Lisa","Genau! Bis Dienstag!","Exactly! See you on Tuesday!","Chính xác! Hẹn gặp thứ Ba!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { ask: "\"halb sieben\" là mấy giờ?", q: "halb sieben", opts: ["6:30","7:30","7:00","6:50"], a: "6:30", say: "halb sieben", why: "halb + giờ SAU: nửa đường đến 7 giờ" },
+      { ask: "\"Viertel vor zwölf\" là mấy giờ?", q: "Viertel vor zwölf", opts: ["11:45","12:15","11:15","12:45"], a: "11:45", say: "Viertel vor zwölf" },
+      { ask: "\"zehn nach drei\" là mấy giờ?", q: "zehn nach drei", opts: ["3:10","2:50","10:03","3:50"], a: "3:10", say: "zehn nach drei" },
+      { ask: "Giờ thân mật của 9:30?", q: "9:30", opts: ["halb zehn","halb neun","neun halb","Viertel nach neun"], a: "halb zehn", say: "halb zehn" },
+      { q: "Ich komme ___ acht Uhr.", opts: ["um","am","im","in"], a: "um", en: "I'm coming at eight o'clock.", vi: "Tôi đến lúc tám giờ.", why: "giờ → um" },
+      { q: "___ Montag arbeite ich.", opts: ["Am","Um","Im","In"], a: "Am", en: "On Monday I work.", vi: "Thứ Hai tôi đi làm.", why: "ngày → am" },
+      { q: "___ Sommer ist es heiß.", opts: ["Im","Am","Um","In"], a: "Im", en: "In summer it's hot.", vi: "Mùa hè trời nóng.", why: "mùa → im" },
+      { ask: "Ngày nào là thứ Tư?", q: "thứ Tư", opts: ["Mittwoch","Montag","Donnerstag","Dienstag"], a: "Mittwoch", say: "Mittwoch" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
