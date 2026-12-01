@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 21: Cơ thể, sức khỏe & câu mệnh lệnh</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 21,
+  title: { vi: "Cơ thể, sức khỏe & câu mệnh lệnh", de: "Körper und Gesundheit", en: "Body, health & the imperative" },
+  goals: [
+    "Gọi tên các bộ phận cơ thể",
+    "Nói triệu chứng khi đi khám: <i>Ich habe Kopfschmerzen. Mein Bauch tut weh.</i>",
+    "Hiểu lời khuyên của bác sĩ",
+    "Dùng câu mệnh lệnh với <b>du</b> và <b>ihr</b>: <i>Trink viel Wasser!</i>"
+  ],
+  sections: [
+    { type: "vocab", title: "Cơ thể · Der Körper", short: "Cơ thể",
+      items: [
+        ["der Kopf","đe-a cốp-ph","the head","đầu"],["das Auge","đas au-gờ","the eye","mắt","Số nhiều: die Augen"],
+        ["das Ohr","đas ô-a","the ear","tai"],["die Nase","đi na-zờ","the nose","mũi"],
+        ["der Mund","đe-a munt","the mouth","miệng"],["der Zahn","đe-a tsan","the tooth","răng","Số nhiều: die Zähne"],
+        ["der Hals","đe-a hals","the neck / throat","cổ, họng"],["der Arm","đe-a am","the arm","cánh tay"],
+        ["die Hand","đi hant","the hand","bàn tay"],["der Bauch","đe-a bau-khờ","the stomach / belly","bụng"],
+        ["der Rücken","đe-a ruy-cần","the back","lưng"],["das Bein","đas bai-n","the leg","chân (cẳng chân)"],
+        ["der Fuß","đe-a phu-s","the foot","bàn chân"]
+      ] },
+    { type: "vocab", title: "Ở phòng khám · Beim Arzt", short: "Khám bệnh",
+      items: [
+        ["krank ↔ gesund","cranck ↔ gờ-zunt","ill ↔ healthy","ốm ↔ khỏe"],
+        ["das Fieber","đas phi-bơ","the fever","sốt"],["der Husten","đe-a hu-stần","the cough","ho"],
+        ["der Schnupfen","đe-a snúp-phần","the cold (runny nose)","sổ mũi"],["die Tablette","đi ta-ble-tờ","the tablet","viên thuốc"],
+        ["Was fehlt Ihnen?","vas phêlt i-nần","What's the matter?","Anh/chị bị làm sao?"],
+        ["Ich habe Kopfschmerzen.","ích ha-bờ cốp-ph-smẹc-tsần","I have a headache.","Tôi bị đau đầu.","Kopf + Schmerzen (đau)"],
+        ["Mein Bauch tut weh.","main bau-khờ tút vê","My stomach hurts.","Tôi đau bụng."],
+        ["Meine Füße tun weh.","mai-nờ phuy-sờ tun vê","My feet hurt.","Chân tôi đau.","Số nhiều → tun weh"],
+        ["Ich bin erkältet.","ích bin e-ken-tớt","I have a cold.","Tôi bị cảm."],
+        ["Seit wann?","zai-t van","Since when?","Từ khi nào?"],
+        ["Seit gestern.","zai-t ghes-tơn","Since yesterday.","Từ hôm qua."],
+        ["Gute Besserung!","gu-tờ be-sờ-rung","Get well soon!","Chúc mau khỏe!"]
+      ] },
+    { type: "grammar", title: "Câu mệnh lệnh · Imperativ (du, ihr, Sie)", short: "Imperativ",
+      html: `<p>Bài 6 bạn đã học mệnh lệnh với <b>Sie</b>. Với bạn bè (<b>du</b>) và nhóm bạn (<b>ihr</b>), làm như sau:</p>
+      <table class="tbl"><tr><th>Động từ</th><th>du: bỏ <i>du</i> và đuôi <i>-st</i></th><th>ihr: bỏ <i>ihr</i></th><th>Sie</th></tr>
+        <tr><td>kommen</td><td class="say" data-say="Komm!">du komm<s>st</s> → <b>Komm!</b></td><td class="say" data-say="Kommt!"><b>Kommt!</b></td><td>Kommen Sie!</td></tr>
+        <tr><td>trinken</td><td class="say" data-say="Trink viel Wasser!"><b>Trink</b> viel Wasser!</td><td class="say" data-say="Trinkt viel Wasser!"><b>Trinkt</b> viel Wasser!</td><td>Trinken Sie viel Wasser!</td></tr>
+        <tr><td>nehmen</td><td class="say" data-say="Nimm die Tabletten!"><b>Nimm</b> die Tabletten! (e→i giữ nguyên)</td><td><b>Nehmt</b> die Tabletten!</td><td>Nehmen Sie die Tabletten!</td></tr>
+        <tr><td>schlafen</td><td class="say" data-say="Schlaf viel!"><b>Schlaf</b> viel! (không có ä)</td><td><b>Schlaft</b> viel!</td><td>Schlafen Sie viel!</td></tr>
+        <tr><td>sein ⚠️</td><td class="say" data-say="Sei ruhig!"><b>Sei</b> ruhig!</td><td class="say" data-say="Seid ruhig!"><b>Seid</b> ruhig!</td><td>Seien Sie ruhig!</td></tr></table>
+      <div class="box">⚠️ Đổi <b>a → ä</b> thì mất Umlaut ở mệnh lệnh: <i>du schläfst → Schlaf!, du fährst → Fahr!</i> Nhưng <b>e → i</b> thì giữ: <i>du nimmst → Nimm!, du isst → Iss!</i></div>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i>Drink water!</i> cho mọi người.</div>
+        <div><h4>🇩🇪 Deutsch</h4>3 dạng tùy người nghe: <i>Trink! / Trinkt! / Trinken Sie!</i></div>
+        <div><h4>🇻🇳 Tiếng Việt</h4><i>Uống nước đi! / Các bạn uống nước đi! / Mời anh uống nước.</i></div>
+      </div>
+      <h3 style="margin:16px 0 6px">weh tun · đau</h3>
+      <p><i data-say="Mein Kopf tut weh. Meine Augen tun weh." style="cursor:pointer">Mein Kopf <b>tut</b> weh. Meine Augen <b>tun</b> weh. 🔊</i> Chủ ngữ là bộ phận bị đau. So sánh tiếng Anh: <i>My head <b>hurts</b></i>.</p>` },
+    { type: "dialog", title: "Hội thoại · In der Arztpraxis", short: "Hội thoại",
+      intro: "Nam đến khám ở phòng khám bác sĩ Schmidt (hẹn từ Bài 17).",
+      lines: [
+        ["Dr. Schmidt","Guten Tag, Herr Nguyen. Was fehlt Ihnen?","Hello, Mr Nguyen. What's the matter?","Chào anh Nguyễn. Anh bị làm sao?"],
+        ["Nam","Ich habe Kopfschmerzen und Husten. Und mein Hals tut weh.","I have a headache and a cough. And my throat hurts.","Tôi đau đầu và ho. Họng tôi cũng đau."],
+        ["Dr. Schmidt","Seit wann haben Sie die Schmerzen?","Since when have you had the pain?","Anh bị đau từ khi nào?"],
+        ["Nam","Seit drei Tagen. Und gestern hatte ich Fieber.","For three days. And yesterday I had a fever.","Ba ngày rồi. Hôm qua tôi còn bị sốt."],
+        ["Dr. Schmidt","Sie sind erkältet. Trinken Sie viel Tee und bleiben Sie zwei Tage im Bett.","You have a cold. Drink lots of tea and stay in bed for two days.","Anh bị cảm. Anh uống nhiều trà và nằm nghỉ hai ngày."],
+        ["Dr. Schmidt","Nehmen Sie diese Tabletten dreimal am Tag.","Take these tablets three times a day.","Uống thuốc này ba lần một ngày."],
+        ["Nam","Brauche ich eine Krankmeldung für die Arbeit?","Do I need a sick note for work?","Tôi có cần giấy nghỉ ốm cho công ty không?"],
+        ["Dr. Schmidt","Ja, hier, bitte. Gute Besserung!","Yes, here you are. Get well soon!","Có, đây ạ. Chúc anh mau khỏe!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "___ viel Wasser! (du)", opts: ["Trink","Trinkst","Trinken","Trinkt du"], a: "Trink", en: "Drink lots of water!", vi: "Uống nhiều nước vào!", why: "du trinkst → Trink!" },
+      { q: "___ die Tabletten! (du)", opts: ["Nimm","Nehm","Nimmst","Nehmt"], a: "Nimm", en: "Take the tablets!", vi: "Uống thuốc đi!", why: "e → i giữ nguyên: Nimm!" },
+      { q: "___ ruhig, Kinder! (ihr)", opts: ["Seid","Sei","Seien","Sind"], a: "Seid", en: "Be quiet, children!", vi: "Các con im lặng nào!" },
+      { q: "Mein Bauch ___ weh.", opts: ["tut","tun","tust","hat"], a: "tut", en: "My stomach hurts.", vi: "Tôi đau bụng." },
+      { q: "Meine Füße ___ weh.", opts: ["tun","tut","tue","sind"], a: "tun", en: "My feet hurt.", vi: "Chân tôi đau.", why: "Số nhiều → tun" },
+      { ask: "Bạn bị ốm, đồng nghiệp nói gì?", q: "🤒", opts: ["Gute Besserung!","Guten Appetit!","Viel Glück!","Gute Reise!"], a: "Gute Besserung!" },
+      { ask: "\"Ich habe Halsschmerzen\" nghĩa là?", q: "Ich habe Halsschmerzen.", opts: ["Tôi đau họng.","Tôi đau đầu.","Tôi đau lưng.","Tôi bị sốt."], a: "Tôi đau họng.", say: "Ich habe Halsschmerzen." }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

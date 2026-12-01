@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 24: Quá khứ Perfekt (2): sein & du lịch</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 24,
+  title: { vi: "Quá khứ Perfekt (2): sein & du lịch", de: "Das Perfekt mit sein – Reisen", en: "Past tense (2): with sein & travel" },
+  goals: [
+    "Biết khi nào Perfekt dùng <b>sein</b>: chuyển động từ A đến B, thay đổi trạng thái",
+    "Kể lại một chuyến đi: <i>Ich bin nach Berlin gefahren.</i>",
+    "Từ vựng du lịch: khách sạn, vé, hành lý",
+    "Viết một tấm bưu thiếp ngắn"
+  ],
+  sections: [
+    { type: "vocab", title: "Perfekt với sein", short: "Với sein",
+      intro: "Các động từ chỉ <b>di chuyển</b> hoặc <b>thay đổi trạng thái</b> dùng <b>sein</b> thay cho haben.",
+      items: [
+        ["gehen → ist gegangen","ghê-ần → ist gờ-gang-ần","go → has gone","đi → đã đi"],
+        ["kommen → ist gekommen","co-mần → ist gờ-co-mần","come → has come","đến → đã đến"],
+        ["fahren → ist gefahren","pha-rần → ist gờ-pha-rần","drive/travel → has travelled","đi xe → đã đi"],
+        ["fliegen → ist geflogen","phli-gần → ist gờ-phlô-gần","fly → has flown","bay → đã bay"],
+        ["laufen → ist gelaufen","lau-phần → ist gờ-lau-phần","run/walk → has run","chạy, đi bộ → đã chạy"],
+        ["schwimmen → ist geschwommen","svi-mần → ist gờ-svo-mần","swim → has swum","bơi → đã bơi"],
+        ["aufstehen → ist aufgestanden","auf-shtê-ần → ist auf-gờ-shtan-đần","get up → has got up","thức dậy → đã dậy"],
+        ["ankommen → ist angekommen","an-co-mần → ist an-gờ-co-mần","arrive → has arrived","đến nơi → đã đến"],
+        ["bleiben → ist geblieben","blai-bần → ist gờ-bli-bần","stay → has stayed","ở lại → đã ở lại","Ngoại lệ phải nhớ"],
+        ["passieren → ist passiert","pa-si-rần → ist pa-siat","happen → has happened","xảy ra → đã xảy ra"]
+      ] },
+    { type: "vocab", title: "Du lịch · Reisen", short: "Du lịch",
+      items: [
+        ["die Reise","đi rai-zờ","the trip","chuyến đi"],["der Urlaub","đe-a ua-laup","the holiday","kỳ nghỉ"],
+        ["der Flughafen","đe-a phlúc-ha-phần","the airport","sân bay"],["das Flugzeug","đas phlúc-tsoic","the plane","máy bay"],
+        ["der Koffer","đe-a co-phơ","the suitcase","va li"],["der Pass","đe-a pas","the passport","hộ chiếu"],
+        ["das Zimmer mit Frühstück","đas tsi-mơ mít phruy-shtuyc","room with breakfast","phòng có bữa sáng"],
+        ["die Postkarte","đi post-ca-tờ","the postcard","bưu thiếp"],
+        ["das Meer","đas mê-a","the sea","biển"],["der Berg","đe-a bẹc","the mountain","núi"],
+        ["Ich habe ein Zimmer reserviert.","ích ha-bờ ain tsi-mơ rê-zẹc-viat","I've booked a room.","Tôi đã đặt phòng."],
+        ["Gute Reise!","gu-tờ rai-zờ","Have a good trip!","Thượng lộ bình an!"],
+        ["Schönen Urlaub!","sơ-nần ua-laup","Have a nice holiday!","Kỳ nghỉ vui vẻ!"]
+      ] },
+    { type: "grammar", title: "haben hay sein?", short: "haben / sein",
+      html: `<p>Hầu hết động từ dùng <b>haben</b>. Dùng <b>sein</b> khi động từ:</p>
+      <table class="tbl"><tr><th>Quy tắc</th><th>Ví dụ</th></tr>
+        <tr><td>Di chuyển từ A → B</td><td class="say" data-say="Ich bin nach Hamburg gefahren.">Ich <b>bin</b> nach Hamburg <b>gefahren</b>.</td></tr>
+        <tr><td>Thay đổi trạng thái</td><td class="say" data-say="Er ist um sechs Uhr aufgestanden.">Er <b>ist</b> um sechs Uhr <b>aufgestanden</b>.</td></tr>
+        <tr><td>Ngoại lệ: bleiben, sein, passieren</td><td class="say" data-say="Wir sind drei Tage geblieben.">Wir <b>sind</b> drei Tage <b>geblieben</b>.</td></tr></table>
+      <table class="tbl"><tr><th>haben</th><th>sein</th></tr>
+        <tr><td class="say" data-say="Ich habe einen Kaffee getrunken.">Ich <b>habe</b> einen Kaffee getrunken.</td><td class="say" data-say="Ich bin ins Café gegangen.">Ich <b>bin</b> ins Café gegangen.</td></tr>
+        <tr><td class="say" data-say="Wir haben das Museum besucht.">Wir <b>haben</b> das Museum besucht.</td><td class="say" data-say="Wir sind nach Wien geflogen.">Wir <b>sind</b> nach Wien geflogen.</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Luôn là <i>have</i>: <i>I <b>have</b> gone</i>.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i>Ich <b>bin</b> gegangen</i> (nghĩa đen: \"tôi là đã đi\"). Tiếng Anh cổ cũng có: <i>He <b>is</b> gone</i>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Chỉ cần \"đã\": <i>tôi đã đi</i>.</div>
+      </div>
+      <div class="box">💡 Mẹo: tưởng tượng bạn <b>vẽ được mũi tên</b> từ chỗ này sang chỗ khác → <b>sein</b>. Không vẽ được → <b>haben</b>.</div>
+      <div class="box">💡 Đi đâu: <b>nach</b> + thành phố/nước (nach Berlin, nach Vietnam). <b>in die</b> + nước có mạo từ (in die Schweiz, in die USA). <b>an das Meer = ans Meer</b> (ra biển).</div>` },
+    { type: "dialog", title: "Bưu thiếp · Eine Postkarte aus Hamburg", short: "Bưu thiếp",
+      intro: "Nam gửi bưu thiếp cho Julia. Đây là mẫu bạn có thể dùng lại trong bài viết thi A1.",
+      lines: [
+        ["Nam","Liebe Julia,","Dear Julia,","Julia thân mến,"],
+        ["Nam","viele Grüße aus Hamburg! Ich bin am Freitag mit dem Zug gefahren.","Greetings from Hamburg! I travelled by train on Friday.","Chào cậu từ Hamburg! Mình đi tàu hỏa hôm thứ Sáu."],
+        ["Nam","Das Hotel ist klein, aber sehr gemütlich.","The hotel is small but very cosy.","Khách sạn nhỏ nhưng rất ấm cúng."],
+        ["Nam","Gestern bin ich zum Hafen gegangen und habe eine Bootstour gemacht.","Yesterday I went to the harbour and did a boat tour.","Hôm qua mình ra cảng và đi một vòng thuyền."],
+        ["Nam","Abends habe ich Fischbrötchen gegessen. Lecker!","In the evening I ate fish rolls. Delicious!","Buổi tối mình ăn bánh mì kẹp cá. Ngon lắm!"],
+        ["Nam","Das Wetter war leider nicht so gut. Es hat oft geregnet.","Unfortunately the weather wasn't so good. It rained a lot.","Tiếc là thời tiết không đẹp lắm. Trời hay mưa."],
+        ["Nam","Am Sonntag fahre ich zurück. Bis bald!","On Sunday I'm going back. See you soon!","Chủ nhật mình về. Hẹn sớm gặp lại!"],
+        ["Nam","Viele Grüße, Nam","Best wishes, Nam","Thân, Nam"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "Ich ___ nach Berlin gefahren.", opts: ["bin","habe","ist","hat"], a: "bin", en: "I went to Berlin.", vi: "Tôi đã đi Berlin.", why: "Di chuyển A → B: sein" },
+      { q: "Wir ___ das Museum besucht.", opts: ["haben","sind","hat","seid"], a: "haben", en: "We visited the museum.", vi: "Chúng tôi đã tham quan bảo tàng." },
+      { q: "Er ist um 6 Uhr ___.", opts: ["aufgestanden","geaufstanden","aufgesteht","aufstehen"], a: "aufgestanden", en: "He got up at 6.", vi: "Anh ấy dậy lúc 6 giờ." },
+      { q: "Sie ___ drei Tage in Wien geblieben.", opts: ["ist","hat","sind","haben"], a: "ist", en: "She stayed in Vienna for three days.", vi: "Cô ấy ở Vienna ba ngày.", why: "bleiben → sein (ngoại lệ)" },
+      { q: "Wir sind nach Hanoi ___.", opts: ["geflogen","gefliegt","fliegen","geflogt"], a: "geflogen", en: "We flew to Hanoi.", vi: "Chúng tôi đã bay đi Hà Nội." },
+      { q: "Ich ___ einen Kaffee getrunken.", opts: ["habe","bin","hat","ist"], a: "habe", en: "I drank a coffee.", vi: "Tôi đã uống một ly cà phê." },
+      { ask: "Bạn bè sắp đi du lịch, bạn nói?", q: "✈️", opts: ["Gute Reise!","Gute Besserung!","Guten Appetit!","Gute Nacht!"], a: "Gute Reise!" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

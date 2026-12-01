@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 25: Ôn tập & thi thử A1</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 25,
+  title: { vi: "Ôn tập & thi thử A1", de: "Wiederholung und Prüfungstraining A1", en: "Review & A1 mock exam" },
+  goals: [
+    "Hiểu cấu trúc kỳ thi <b>Goethe-Zertifikat A1: Start Deutsch 1</b>",
+    "Luyện đọc biển báo, quảng cáo ngắn",
+    "Luyện điền biểu mẫu và viết email khoảng 30 từ",
+    "Luyện 3 phần nói: giới thiệu, hỏi–đáp theo thẻ, nhờ vả"
+  ],
+  sections: [
+    { type: "grammar", title: "Cấu trúc bài thi A1", short: "Cấu trúc",
+      html: `<table class="tbl"><tr><th>Phần</th><th>Thời gian</th><th>Nội dung</th></tr>
+        <tr><td><b>Hören</b> (Nghe)</td><td>~20 phút</td><td>Hội thoại ngắn, thông báo nhà ga, tin nhắn điện thoại. Chọn đáp án hoặc Đúng/Sai.</td></tr>
+        <tr><td><b>Lesen</b> (Đọc)</td><td>25 phút</td><td>Thư ngắn, quảng cáo, <b>biển báo</b>. Đúng/Sai và chọn a/b.</td></tr>
+        <tr><td><b>Schreiben</b> (Viết)</td><td>20 phút</td><td>1. Điền <b>biểu mẫu</b> (5 ô). 2. Viết <b>email/thư ngắn ~30 từ</b> theo 3 gợi ý.</td></tr>
+        <tr><td><b>Sprechen</b> (Nói)</td><td>~15 phút, thi theo nhóm</td><td>1. Giới thiệu bản thân. 2. Hỏi–đáp theo thẻ chủ đề. 3. Nhờ vả và đáp lại theo thẻ tranh.</td></tr></table>
+      <div class="box">💡 Đề luyện miễn phí: trang Goethe-Institut có <b>Übungssatz</b> (bộ đề mẫu) kèm file nghe. Xem đường dẫn trong trang <b>Lịch học A1</b> → Tài liệu.</div>
+      <div class="box">💡 Định dạng có thể được cập nhật. Trước khi đăng ký, hãy kiểm tra lại trên trang chính thức của Goethe-Institut.</div>` },
+    { type: "vocab", title: "Đọc · biển báo & quảng cáo", short: "Biển báo",
+      intro: "Phần Lesen hay có biển báo. Đọc từng câu và đoán ý trước khi xem nghĩa.",
+      items: [
+        ["Geöffnet: Mo–Fr 9–18 Uhr","gờ-ớp-phnớt: môn-tác bít phrai-tác noin bít ách-tsên u-a","Open: Mon–Fri 9 am–6 pm","Mở cửa: thứ Hai–thứ Sáu, 9–18 giờ"],
+        ["Heute geschlossen!","hoi-tờ gờ-slo-sần","Closed today!","Hôm nay đóng cửa!"],
+        ["Rauchen verboten","rau-khần phe-bô-tần","No smoking","Cấm hút thuốc"],
+        ["Bitte nicht stören!","bi-tờ nícht shtơ-rần","Please do not disturb!","Xin đừng làm phiền!"],
+        ["Eingang / Ausgang","ain-gang / aus-gang","Entrance / Exit","Lối vào / Lối ra"],
+        ["Sonderangebot: Äpfel 1 kg nur 1,99 €","dôn-đơ-an-gờ-bốt: ép-phần ain ki-lô nua ains noin-uyn-noin-tsích","Special offer: apples 1 kg only €1.99","Khuyến mãi: táo 1 kg chỉ 1,99 €"],
+        ["Zimmer frei","tsi-mơ phrai","Vacancies / Rooms available","Còn phòng trống"],
+        ["Der Zug nach Köln hat 10 Minuten Verspätung.","đe-a tsúc nakh cơ-ln hát tsên mi-nu-tần phe-shpê-tung","The train to Cologne is 10 minutes late.","Tàu đi Köln trễ 10 phút."],
+        ["Gleis 3","glai-s đrai","Platform 3","Đường ray số 3"],
+        ["Deutschkurs für Anfänger – Anmeldung im Büro","đoi-ch-cua-s phuya an-phen-gơ – an-men-đung im buy-rô","German course for beginners – register in the office","Khóa tiếng Đức cho người mới – đăng ký tại văn phòng"]
+      ] },
+    { type: "vocab", title: "Viết · biểu mẫu", short: "Biểu mẫu",
+      intro: "Phần 1 của Schreiben: đọc một đoạn về ai đó, rồi điền 5 ô vào biểu mẫu.",
+      items: [
+        ["der Vorname","đe-a pho-a-na-mờ","first name","tên"],["der Nachname / Familienname","đe-a nakh-na-mờ","surname","họ"],
+        ["das Geburtsdatum","đas gờ-buat-s-đa-tum","date of birth","ngày sinh"],["der Geburtsort","đe-a gờ-buat-s-oọc-t","place of birth","nơi sinh"],
+        ["die Staatsangehörigkeit","đi shtát-s-an-gờ-hơ-rích-cai-t","nationality","quốc tịch"],
+        ["die Adresse","đi a-đre-sờ","the address","địa chỉ"],["die Postleitzahl (PLZ)","đi post-lai-t-tsan","postcode","mã bưu điện"],
+        ["der Familienstand","đe-a pha-mi-li-ần-shtan-t","marital status","tình trạng hôn nhân"],
+        ["ledig / verheiratet","lê-đích / phe-hai-ra-tớt","single / married","độc thân / đã kết hôn"],
+        ["die Unterschrift","đi un-tơ-srift","the signature","chữ ký"],
+        ["die Zahlungsweise: bar / mit Karte","đi tsa-lung-s-vai-zờ: ba / mít ca-tờ","payment: cash / by card","cách thanh toán: tiền mặt / thẻ"]
+      ] },
+    { type: "grammar", title: "Viết · email ~30 từ", short: "Email",
+      html: `<p>Đề cho một tình huống và <b>3 ý</b> phải viết. Viết đủ 3 ý, mỗi ý 1–2 câu, có lời chào mở đầu và kết thúc (Bài 17).</p>
+      <div class="box"><b>Đề mẫu:</b> Bạn của bạn, Tom, mời bạn đến dự tiệc sinh nhật thứ Bảy. Bạn không đến được. Viết cho Tom: • cảm ơn lời mời • lý do không đến được • đề xuất gặp nhau hôm khác.</div>
+      <table class="tbl"><tr><th>🇩🇪 Bài mẫu</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="Lieber Tom,">Lieber Tom,</td><td class="col-vi">Tom thân mến,</td></tr>
+        <tr><td class="say" data-say="vielen Dank für deine Einladung!">vielen Dank für deine Einladung!</td><td class="col-vi">cảm ơn lời mời của cậu!</td></tr>
+        <tr><td class="say" data-say="Leider kann ich am Samstag nicht kommen. Ich muss arbeiten.">Leider kann ich am Samstag nicht kommen. Ich muss arbeiten.</td><td class="col-vi">Tiếc là thứ Bảy mình không đến được. Mình phải đi làm.</td></tr>
+        <tr><td class="say" data-say="Hast du am Sonntag Zeit? Wir können zusammen Kaffee trinken.">Hast du am Sonntag Zeit? Wir können zusammen Kaffee trinken.</td><td class="col-vi">Chủ nhật cậu rảnh không? Mình đi uống cà phê nhé.</td></tr>
+        <tr><td class="say" data-say="Viele Grüße, Nam">Viele Grüße<br>Nam</td><td class="col-vi">Thân, Nam</td></tr></table>
+      <div class="box">💡 Câu \"dùng được mọi nơi\": <i>Vielen Dank für…</i> · <i>Leider kann ich nicht…</i> · <i>Ich muss…</i> · <i>Hast du / Haben Sie … Zeit?</i> · <i>Können Sie mir bitte … schicken?</i> · <i>Ich möchte …</i></div>
+      <div class="box">⚠️ Lỗi hay mất điểm: thiếu 1 trong 3 ý, quên lời chào/kết, động từ không ở vị trí 2, viết hoa sai danh từ.</div>` },
+    { type: "dialog", title: "Nói phần 1 · Sich vorstellen", short: "Giới thiệu",
+      intro: "Trên thẻ có các từ gợi ý: Name? Alter? Land? Wohnort? Sprachen? Beruf? Hobby? Luyện nói trơn tru trong khoảng 1 phút, sau đó đánh vần tên và đọc số điện thoại khi giám khảo hỏi.",
+      lines: [
+        ["Nam","Mein Name ist Nam Nguyen.","My name is Nam Nguyen.","Tôi tên là Nam Nguyễn."],
+        ["Nam","Ich bin 27 Jahre alt.","I'm 27 years old.","Tôi 27 tuổi."],
+        ["Nam","Ich komme aus Vietnam, aus Ho-Chi-Minh-Stadt.","I come from Vietnam, from Ho Chi Minh City.","Tôi đến từ Việt Nam, từ TP. Hồ Chí Minh."],
+        ["Nam","Jetzt wohne ich in Leipzig.","Now I live in Leipzig.","Hiện tôi sống ở Leipzig."],
+        ["Nam","Ich spreche Vietnamesisch, Englisch und ein bisschen Deutsch.","I speak Vietnamese, English and a little German.","Tôi nói tiếng Việt, tiếng Anh và một chút tiếng Đức."],
+        ["Nam","Ich bin Ingenieur von Beruf.","I'm an engineer by profession.","Nghề của tôi là kỹ sư."],
+        ["Nam","Meine Hobbys sind Fußball und Kochen.","My hobbies are football and cooking.","Sở thích của tôi là bóng đá và nấu ăn."],
+        ["Prüfer","Können Sie Ihren Namen buchstabieren?","Can you spell your name?","Anh đánh vần tên được không?"],
+        ["Nam","N – G – U – Y – E – N.","N – G – U – Y – E – N.","N – G – U – Y – E – N."]
+      ] },
+    { type: "dialog", title: "Nói phần 2 · Hỏi–đáp theo thẻ", short: "6 thẻ hỏi–đáp",
+      intro: "Mỗi người rút thẻ có <b>chủ đề</b> và <b>một từ</b>, đặt câu hỏi cho bạn thi cùng, rồi bạn ấy trả lời. Dưới đây là 6 thẻ mẫu, chủ đề <b>Essen & Trinken</b> và <b>Freizeit</b>.",
+      lines: [
+        ["Thẻ 1 · Frühstück","Was isst du zum Frühstück? – Ich esse Brot mit Käse.","What do you eat for breakfast? – I eat bread with cheese.","Bạn ăn sáng gì? – Mình ăn bánh mì với phô mai."],
+        ["Thẻ 2 · Lieblingsessen","Was ist dein Lieblingsessen? – Mein Lieblingsessen ist Pho.","What's your favourite food? – My favourite food is pho.","Món bạn thích nhất là gì? – Mình thích nhất là phở."],
+        ["Thẻ 3 · Getränk","Was trinkst du gern? – Ich trinke gern Tee.","What do you like to drink? – I like drinking tea.","Bạn thích uống gì? – Mình thích uống trà."],
+        ["Thẻ 4 · Wochenende","Was machst du am Wochenende? – Am Wochenende treffe ich Freunde.","What do you do at weekends? – At weekends I meet friends.","Cuối tuần bạn làm gì? – Cuối tuần mình gặp bạn bè."],
+        ["Thẻ 5 · Sport","Machst du Sport? – Ja, ich schwimme zweimal pro Woche.","Do you do sport? – Yes, I swim twice a week.","Bạn có chơi thể thao không? – Có, mình bơi hai lần một tuần."],
+        ["Thẻ 6 · Kino","Gehst du oft ins Kino? – Nein, nur manchmal.","Do you often go to the cinema? – No, only sometimes.","Bạn hay đi xem phim không? – Không, chỉ thỉnh thoảng."]
+      ] },
+    { type: "dialog", title: "Nói phần 3 · Nhờ vả & đáp lại", short: "Nhờ vả",
+      intro: "Thẻ có hình một đồ vật (cửa sổ, điện thoại, bút…). Bạn đặt <b>một lời nhờ</b>, bạn thi cùng <b>đáp lại</b>.",
+      lines: [
+        ["🪟 Fenster","Kannst du bitte das Fenster öffnen? – Ja, gern.","Can you open the window, please? – Yes, sure.","Bạn mở cửa sổ giúp mình nhé? – Ừ, được."],
+        ["🖊️ Kuli","Kann ich deinen Kuli haben? – Ja, hier bitte.","Can I have your pen? – Yes, here you are.","Cho mình mượn bút nhé? – Ừ, đây."],
+        ["📱 Handy","Darf ich mal dein Handy benutzen? – Tut mir leid, der Akku ist leer.","May I use your phone? – Sorry, the battery is flat.","Mình dùng điện thoại bạn chút được không? – Xin lỗi, hết pin rồi."],
+        ["☕ Kaffee","Bringst du mir bitte einen Kaffee mit? – Klar, mit Milch?","Will you bring me a coffee? – Sure, with milk?","Mua giúp mình ly cà phê nhé? – Ừ, có sữa không?"],
+        ["🕐 Uhr","Wie spät ist es, bitte? – Es ist halb drei.","What time is it, please? – It's half past two.","Mấy giờ rồi? – Hai rưỡi."]
+      ] },
+    { type: "vocab", title: "Ôn nhanh · câu cứu nguy", short: "Câu cứu nguy",
+      items: [
+        ["Wie bitte?","vi bi-tờ","Pardon?","Xin lỗi, gì cơ?"],
+        ["Können Sie das bitte wiederholen?","cơ-nần zi đas bi-tờ vi-đơ-hô-lần","Can you repeat that, please?","Anh/chị nhắc lại được không?"],
+        ["Ich verstehe das nicht.","ích phe-shtê-ờ đas nícht","I don't understand that.","Tôi không hiểu."],
+        ["Was bedeutet …?","vas bờ-đoi-tớt","What does … mean?","… nghĩa là gì?"],
+        ["Langsamer, bitte.","lang-za-mơ, bi-tờ","Slower, please.","Chậm hơn, làm ơn."],
+        ["Wie schreibt man das?","vi srai-pt man đas","How do you write that?","Từ đó viết thế nào?"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { ask: "Biển \"Heute geschlossen\". Bạn có vào được không?", q: "Heute geschlossen", opts: ["Không, hôm nay đóng cửa.","Có, mở cả ngày.","Chỉ buổi sáng.","Chỉ lối ra."], a: "Không, hôm nay đóng cửa.", say: "Heute geschlossen" },
+      { ask: "\"Geöffnet: Mo–Fr 9–18 Uhr\". Thứ Bảy 10 giờ có mở không?", q: "Mo–Fr 9–18 Uhr", opts: ["Không","Có","Chỉ đến 12 giờ","Mở từ 9 giờ"], a: "Không" },
+      { ask: "Ô \"Geburtsort\" bạn điền gì?", q: "Geburtsort", opts: ["Nơi sinh","Ngày sinh","Quốc tịch","Địa chỉ"], a: "Nơi sinh", say: "Geburtsort" },
+      { ask: "Thẻ \"Fenster\". Lời nhờ nào đúng?", q: "🪟", opts: ["Kannst du bitte das Fenster öffnen?","Du öffnest das Fenster.","Das Fenster ist offen.","Wo ist das Fenster?"], a: "Kannst du bitte das Fenster öffnen?" },
+      { ask: "Mở đầu email cho bạn thân Anna:", q: "✉️", opts: ["Liebe Anna,","Lieber Anna,","Sehr geehrte Anna,","Hallo Frau Anna,"], a: "Liebe Anna,", why: "Nữ → Liebe, nam → Lieber" },
+      { q: "Leider ___ ich am Samstag nicht kommen.", opts: ["kann","muss","bin","habe"], a: "kann", en: "Unfortunately I can't come on Saturday.", vi: "Tiếc là thứ Bảy tôi không đến được." },
+      { q: "Gestern ___ ich ins Kino gegangen.", opts: ["bin","habe","war","hat"], a: "bin", en: "Yesterday I went to the cinema.", vi: "Hôm qua tôi đi xem phim." },
+      { q: "Ich gehe ___ Arzt.", opts: ["zum","zur","im","am"], a: "zum", en: "I'm going to the doctor.", vi: "Tôi đi khám bác sĩ." },
+      { ask: "Câu nào đúng?", q: "On Monday I work.", opts: ["Am Montag arbeite ich.","Am Montag ich arbeite.","Ich am Montag arbeite.","Arbeite am Montag ich."], a: "Am Montag arbeite ich." },
+      { q: "Der Zug hat 10 Minuten ___.", opts: ["Verspätung","Gleis","Fahrkarte","Eingang"], a: "Verspätung", en: "The train is 10 minutes late.", vi: "Tàu trễ 10 phút." }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 23: Quá khứ Perfekt (1): haben</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 23,
+  title: { vi: "Quá khứ Perfekt (1): haben", de: "Das Perfekt mit haben", en: "Past tense (1): with haben" },
+  goals: [
+    "Kể việc đã làm bằng <b>Perfekt</b>: <i>Ich habe Pizza gegessen.</i>",
+    "Tạo <b>Partizip II</b>: ge-…-t (đều), ge-…-en (bất quy tắc)",
+    "Biết động từ tách và động từ đuôi <i>-ieren</i> tạo Partizip thế nào",
+    "Dùng <b>war</b> và <b>hatte</b> cho sein và haben ở quá khứ"
+  ],
+  sections: [
+    { type: "vocab", title: "Partizip II · động từ đều (ge-…-t)", short: "Đều",
+      intro: "Lấy gốc động từ, thêm <b>ge-</b> phía trước và <b>-t</b> phía sau.",
+      items: [
+        ["machen → gemacht","ma-khần → gờ-makh-t","make/do → made/done","làm → đã làm"],
+        ["kaufen → gekauft","cau-phần → gờ-cauf-t","buy → bought","mua → đã mua"],
+        ["spielen → gespielt","shpi-lần → gờ-shpil-t","play → played","chơi → đã chơi"],
+        ["lernen → gelernt","lẹc-nần → gờ-lẹc-nt","learn → learnt","học → đã học"],
+        ["kochen → gekocht","co-khần → gờ-cókh-t","cook → cooked","nấu → đã nấu"],
+        ["arbeiten → gearbeitet","a-bai-tần → gờ-a-bai-tớt","work → worked","làm việc → đã làm việc","Gốc tận cùng -t → thêm -et"],
+        ["hören → gehört","hơ-rần → gờ-hớt","hear → heard","nghe → đã nghe"],
+        ["einkaufen → eingekauft","ain-cau-phần → ain-gờ-cauf-t","shop → shopped","đi mua đồ → đã đi mua","Động từ tách: ge chen vào giữa"],
+        ["studieren → studiert","shtu-đi-rần → shtu-điat","study → studied","học ĐH → đã học","-ieren: không có ge-"],
+        ["telefonieren → telefoniert","tê-lê-phô-ni-rần → tê-lê-phô-niat","phone → phoned","gọi điện → đã gọi"]
+      ] },
+    { type: "vocab", title: "Partizip II · bất quy tắc (ge-…-en)", short: "Bất quy tắc",
+      intro: "Nhóm này phải học thuộc, giống <i>eat → eaten</i> trong tiếng Anh.",
+      items: [
+        ["essen → gegessen","e-sần → gờ-ghe-sần","eat → eaten","ăn → đã ăn"],
+        ["trinken → getrunken","trinh-cần → gờ-trung-cần","drink → drunk","uống → đã uống"],
+        ["sehen → gesehen","zê-ần → gờ-zê-ần","see → seen","thấy → đã thấy"],
+        ["lesen → gelesen","lê-zần → gờ-lê-zần","read → read","đọc → đã đọc"],
+        ["schreiben → geschrieben","srai-bần → gờ-sri-bần","write → written","viết → đã viết"],
+        ["schlafen → geschlafen","sla-phần → gờ-sla-phần","sleep → slept","ngủ → đã ngủ"],
+        ["nehmen → genommen","nê-mần → gờ-no-mần","take → taken","lấy → đã lấy"],
+        ["treffen → getroffen","tre-phần → gờ-tro-phần","meet → met","gặp → đã gặp"],
+        ["sprechen → gesprochen","shpre-khần → gờ-shpro-khần","speak → spoken","nói → đã nói"],
+        ["fernsehen → ferngesehen","phẹc-n-zê-ần → phẹc-n-gờ-zê-ần","watch TV → watched TV","xem TV → đã xem TV"],
+        ["anrufen → angerufen","an-ru-phần → an-gờ-ru-phần","call → called","gọi điện → đã gọi"]
+      ] },
+    { type: "vocab", title: "Từ chỉ thời gian quá khứ", short: "Thời gian", quiz: false,
+      items: [
+        ["gestern","ghes-tơn","yesterday","hôm qua"],["vorgestern","pho-a-ghes-tơn","the day before yesterday","hôm kia"],
+        ["letzte Woche","lét-stờ vô-khờ","last week","tuần trước"],["letztes Jahr","lét-stớt da","last year","năm ngoái"],
+        ["am Wochenende","am vô-khần-en-đờ","at the weekend","cuối tuần"],
+        ["Was hast du gestern gemacht?","vas hast đu ghes-tơn gờ-makh-t","What did you do yesterday?","Hôm qua bạn đã làm gì?"],
+        ["Ich war krank.","ích va cranck","I was ill.","Tôi bị ốm."],
+        ["Ich hatte keine Zeit.","ích ha-tờ kai-nờ tsai-t","I had no time.","Tôi không có thời gian."]
+      ] },
+    { type: "grammar", title: "Perfekt = haben + … + Partizip II", short: "Perfekt",
+      html: `<p>Người Đức kể chuyện quá khứ trong lời nói gần như toàn dùng <b>Perfekt</b>. Đây lại là một cái khung: <b>haben</b> ở vị trí 2, <b>Partizip II</b> ở cuối câu.</p>
+      <table class="tbl"><tr><th>1</th><th>2 (haben)</th><th>…</th><th>Cuối (Partizip II)</th></tr>
+        <tr><td>Ich</td><td><b>habe</b></td><td>Pizza</td><td><b>gegessen</b>.</td></tr>
+        <tr><td>Gestern</td><td><b>hat</b></td><td>Nam Fußball</td><td><b>gespielt</b>.</td></tr>
+        <tr><td>Wir</td><td><b>haben</b></td><td>am Wochenende</td><td><b>eingekauft</b>.</td></tr>
+        <tr><td>Was</td><td><b>hast</b></td><td>du gestern</td><td><b>gemacht</b>?</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i>I <b>ate</b> pizza</i> (past simple) / <i>I <b>have eaten</b></i>. Tiếng Đức dùng dạng giống \"have eaten\" cho cả hai nghĩa.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i>Ich <b>habe</b> gestern Pizza <b>gegessen</b></i>: vẫn đúng dù có \"gestern\" (khác tiếng Anh, nơi <i>I have eaten yesterday</i> ❌).</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4><i>Hôm qua tôi <b>đã</b> ăn pizza</i>. Tiếng Việt chỉ thêm \"đã\", động từ không đổi.</div>
+      </div>
+      <h3 style="margin:16px 0 6px">Ngoại lệ: sein và haben dùng dạng ngắn</h3>
+      <table class="tbl"><tr><th></th><th>sein → war</th><th>haben → hatte</th></tr>
+        <tr><td>ich</td><td class="say" data-say="ich war">war</td><td class="say" data-say="ich hatte">hatte</td></tr>
+        <tr><td>du</td><td>warst</td><td>hattest</td></tr>
+        <tr><td>er/sie/es</td><td>war</td><td>hatte</td></tr>
+        <tr><td>wir/sie/Sie</td><td>waren</td><td>hatten</td></tr></table>
+      <div class="box">💡 Thay vì <i>Ich bin krank gewesen</i>, người Đức thường nói <i data-say="Ich war krank. Ich hatte Fieber." style="cursor:pointer"><b>Ich war krank. Ich hatte Fieber.</b> 🔊</i></div>
+      <div class="box">💡 Ba quy tắc nhanh: động từ tách → <b>ge</b> chen giữa (ein<b>ge</b>kauft). Đuôi <b>-ieren</b> → không có ge- (studiert). Tiền tố <b>be-, ver-, er-</b> → không có ge- (bezahlt, verstanden).</div>` },
+    { type: "dialog", title: "Hội thoại · Wie war dein Wochenende?", short: "Hội thoại",
+      intro: "Sáng thứ Hai, Nam và Julia kể về cuối tuần.",
+      lines: [
+        ["Julia","Hallo Nam! Wie war dein Wochenende?","Hi Nam! How was your weekend?","Chào Nam! Cuối tuần thế nào?"],
+        ["Nam","Super! Am Samstag habe ich Lisa getroffen. Wir haben einen Film gesehen.","Great! On Saturday I met Lisa. We saw a film.","Tuyệt! Thứ Bảy mình gặp Lisa. Bọn mình đã xem phim."],
+        ["Julia","Und was hast du am Sonntag gemacht?","And what did you do on Sunday?","Còn Chủ nhật cậu làm gì?"],
+        ["Nam","Ich habe lange geschlafen und dann Pho gekocht. Und du?","I slept in and then cooked pho. And you?","Mình ngủ nướng, rồi nấu phở. Còn cậu?"],
+        ["Julia","Ich hatte leider keine Zeit. Ich habe gearbeitet und für die Prüfung gelernt.","Unfortunately I had no time. I worked and studied for the exam.","Tiếc là mình không có thời gian. Mình đi làm và học thi."],
+        ["Nam","Oh, das war bestimmt anstrengend!","Oh, that must have been exhausting!","Ôi, chắc mệt lắm!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { q: "Ich habe Pizza ___.", opts: ["gegessen","geesst","gessen","essen"], a: "gegessen", en: "I ate pizza.", vi: "Tôi đã ăn pizza." },
+      { q: "Wir ___ Fußball gespielt.", opts: ["haben","sind","hat","habt"], a: "haben", en: "We played football.", vi: "Chúng tôi đã chơi bóng đá." },
+      { q: "Er hat am Samstag ___.", opts: ["eingekauft","geeinkauft","einkauft","gekaufteint"], a: "eingekauft", en: "He went shopping on Saturday.", vi: "Thứ Bảy anh ấy đã đi mua đồ.", why: "Động từ tách: ein + ge + kauft" },
+      { q: "Sie hat Medizin ___.", opts: ["studiert","gestudiert","studieren","gestudieren"], a: "studiert", en: "She studied medicine.", vi: "Cô ấy đã học y.", why: "-ieren: không có ge-" },
+      { ask: "Sắp xếp đúng: ich / gestern / ein Buch / lesen (Perfekt)", q: "→ ?", opts: ["Ich habe gestern ein Buch gelesen.","Ich habe gelesen gestern ein Buch.","Ich gestern habe ein Buch gelesen.","Gestern ich habe ein Buch gelesen."], a: "Ich habe gestern ein Buch gelesen.", say: "Ich habe gestern ein Buch gelesen." },
+      { q: "Gestern ___ ich krank.", opts: ["war","habe","bin","hatte"], a: "war", en: "Yesterday I was ill.", vi: "Hôm qua tôi bị ốm." },
+      { q: "Ich ___ keine Zeit.", opts: ["hatte","war","habe gehabt","hattet"], a: "hatte", en: "I had no time.", vi: "Tôi không có thời gian." },
+      { q: "Was hast du gestern ___?", opts: ["gemacht","machen","gemachen","macht"], a: "gemacht", en: "What did you do yesterday?", vi: "Hôm qua bạn đã làm gì?" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

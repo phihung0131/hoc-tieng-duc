@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 22: Quần áo & thời tiết</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 22,
+  title: { vi: "Quần áo & thời tiết", de: "Kleidung und Wetter", en: "Clothes & weather" },
+  goals: [
+    "Gọi tên quần áo, mua đồ và hỏi cỡ, màu, giá",
+    "Nói về thời tiết và bốn mùa",
+    "Dùng <b>welch-?</b> (cái nào?) và <b>dies-</b> (cái này)",
+    "Khen, chê: <i>Der Pullover gefällt mir. Die Hose ist zu groß.</i>"
+  ],
+  sections: [
+    { type: "vocab", title: "Quần áo · Kleidung", short: "Quần áo",
+      items: [
+        ["die Hose","đi hô-zờ","the trousers","quần dài"],["das Hemd","đas hem-t","the shirt","áo sơ mi"],
+        ["das T-Shirt","đas ti-sớt","the T-shirt","áo phông"],["der Pullover","đe-a pu-lô-vơ","the sweater","áo len"],
+        ["die Jacke","đi da-kờ","the jacket","áo khoác"],["der Mantel","đe-a man-tần","the coat","áo choàng dài"],
+        ["das Kleid","đas clai-t","the dress","váy liền"],["der Rock","đe-a róc","the skirt","chân váy"],
+        ["die Schuhe","đi su-ờ","the shoes","đôi giày","Số nhiều"],["die Mütze","đi muyt-tsờ","the cap / beanie","mũ len"],
+        ["der Schal","đe-a sal","the scarf","khăn quàng"],["die Größe","đi grơ-sờ","the size","cỡ"]
+      ] },
+    { type: "vocab", title: "Thời tiết · Das Wetter", short: "Thời tiết",
+      items: [
+        ["die Sonne","đi dô-nờ","the sun","mặt trời"],["der Regen","đe-a rê-gần","the rain","mưa"],
+        ["der Schnee","đe-a snê","the snow","tuyết"],["der Wind","đe-a vint","the wind","gió"],
+        ["Es ist sonnig.","es ist dô-ních","It's sunny.","Trời nắng."],["Es regnet.","es rêg-nớt","It's raining.","Trời mưa."],
+        ["Es schneit.","es snai-t","It's snowing.","Tuyết rơi."],["Es ist kalt / warm / heiß.","es ist can-t / vác-m / hai-s","It's cold / warm / hot.","Trời lạnh / ấm / nóng."],
+        ["Wie ist das Wetter heute?","vi ist đas ve-tơ hoi-tờ","What's the weather like today?","Hôm nay thời tiết thế nào?"],
+        ["Es sind 20 Grad.","es zint tsvan-tsích grát","It's 20 degrees.","Trời 20 độ."],
+        ["der Frühling","đe-a phruy-ling","spring","mùa xuân"],["der Sommer","đe-a dô-mơ","summer","mùa hè"],
+        ["der Herbst","đe-a hẹp-st","autumn","mùa thu"],["der Winter","đe-a vin-tơ","winter","mùa đông"],
+        ["im Winter","im vin-tơ","in winter","vào mùa đông"]
+      ] },
+    { type: "grammar", title: "welch-? / dies- · gefallen", short: "welch- / dies-",
+      html: `<p><b>welch-</b> (cái nào?) và <b>dies-</b> (cái này) có đuôi giống hệt mạo từ <b>der / die / das</b>:</p>
+      <table class="tbl"><tr><th></th><th class="g-der">der</th><th class="g-die">die</th><th class="g-das">das</th><th>số nhiều</th></tr>
+        <tr><td>Nominativ</td><td>welch<b>er</b> / dies<b>er</b></td><td>welch<b>e</b> / dies<b>e</b></td><td>welch<b>es</b> / dies<b>es</b></td><td>welch<b>e</b> / dies<b>e</b></td></tr>
+        <tr><td>Akkusativ</td><td>welch<b>en</b> / dies<b>en</b></td><td>welche / diese</td><td>welches / dieses</td><td>welche / diese</td></tr></table>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="Welche Jacke nimmst du?"><b>Welche</b> Jacke nimmst du?</td><td class="col-en">Which jacket are you taking?</td><td class="col-vi">Bạn lấy áo khoác nào?</td></tr>
+        <tr><td class="say" data-say="Ich nehme diesen Pullover.">Ich nehme <b>diesen</b> Pullover.</td><td class="col-en">I'll take this sweater.</td><td class="col-vi">Tôi lấy cái áo len này.</td></tr>
+        <tr><td class="say" data-say="Dieses Kleid ist sehr schön."><b>Dieses</b> Kleid ist sehr schön.</td><td class="col-en">This dress is very nice.</td><td class="col-vi">Cái váy này rất đẹp.</td></tr></table>
+      <h3 style="margin:16px 0 6px">gefallen · thích (cái nhìn thấy)</h3>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="Der Pullover gefällt mir.">Der Pullover <b>gefällt mir</b>.</td><td class="col-en">I like the sweater.</td><td class="col-vi">Tôi thích cái áo len.</td></tr>
+        <tr><td class="say" data-say="Die Schuhe gefallen mir nicht.">Die Schuhe <b>gefallen mir</b> nicht.</td><td class="col-en">I don't like the shoes.</td><td class="col-vi">Tôi không thích đôi giày.</td></tr>
+        <tr><td class="say" data-say="Wie gefällt dir die Jacke?">Wie <b>gefällt dir</b> die Jacke?</td><td class="col-en">How do you like the jacket?</td><td class="col-vi">Bạn thấy cái áo khoác thế nào?</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i><b>I</b> like the sweater</i>: người là chủ ngữ.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i>Der Pullover gefällt <b>mir</b></i>: đồ vật là chủ ngữ, nghĩa đen là \"cái áo làm tôi hài lòng\". Số nhiều thì dùng <i>gefallen</i>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Giống câu \"cái áo này <b>hợp ý</b> tôi\".</div>
+      </div>
+      <div class="box">💡 <b>zu</b> + tính từ = quá: <i>Die Hose ist <b>zu</b> groß / <b>zu</b> teuer.</i> (quá rộng / quá đắt). Mùa và tháng đi với <b>im</b>: <i>im Sommer, im Mai</i>.</div>` },
+    { type: "dialog", title: "Hội thoại · Im Kleidungsgeschäft", short: "Hội thoại",
+      intro: "Trời trở lạnh, Nam đi mua áo khoác.",
+      lines: [
+        ["Verkäuferin","Guten Tag! Kann ich Ihnen helfen?","Hello! Can I help you?","Xin chào! Tôi giúp gì được anh?"],
+        ["Nam","Ja, ich suche eine Jacke. Es ist jetzt so kalt!","Yes, I'm looking for a jacket. It's so cold now!","Vâng, tôi tìm áo khoác. Giờ trời lạnh quá!"],
+        ["Verkäuferin","Welche Größe haben Sie?","What size are you?","Anh mặc cỡ nào?"],
+        ["Nam","Größe M. Was kostet diese Jacke hier?","Size M. How much is this jacket here?","Cỡ M. Cái áo này bao nhiêu tiền?"],
+        ["Verkäuferin","89 Euro. Möchten Sie sie anprobieren?","89 euros. Would you like to try it on?","89 euro. Anh có muốn mặc thử không?"],
+        ["Nam","Ja, gern. … Hmm, sie ist ein bisschen zu groß.","Yes, please. … Hmm, it's a bit too big.","Vâng. … Hừm, hơi rộng một chút."],
+        ["Verkäuferin","Hier ist Größe S. Und in Blau haben wir sie auch.","Here's size S. And we also have it in blue.","Đây là cỡ S. Chúng tôi cũng có màu xanh."],
+        ["Nam","Die blaue Jacke gefällt mir! Die nehme ich.","I like the blue jacket! I'll take it.","Tôi thích cái màu xanh! Tôi lấy cái này."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "___ Jacke nimmst du?", opts: ["Welche","Welcher","Welches","Welchen"], a: "Welche", en: "Which jacket are you taking?", vi: "Bạn lấy áo khoác nào?", why: "die Jacke → welche" },
+      { q: "Ich nehme ___ Pullover.", opts: ["diesen","dieser","dieses","diese"], a: "diesen", en: "I'll take this sweater.", vi: "Tôi lấy áo len này.", why: "der → Akkusativ: diesen" },
+      { q: "Die Schuhe ___ mir.", opts: ["gefallen","gefällt","gefalle","mag"], a: "gefallen", en: "I like the shoes.", vi: "Tôi thích đôi giày.", why: "Chủ ngữ số nhiều → gefallen" },
+      { ask: "\"I like the dress\" tiếng Đức là?", q: "I like the dress.", opts: ["Das Kleid gefällt mir.","Ich gefalle das Kleid.","Das Kleid gefalle ich.","Mir gefällt ich das Kleid."], a: "Das Kleid gefällt mir.", say: "Das Kleid gefällt mir." },
+      { q: "___ Winter schneit es oft.", opts: ["Im","Am","Um","In"], a: "Im", en: "In winter it often snows.", vi: "Mùa đông hay có tuyết." },
+      { ask: "\"Es regnet\" nghĩa là?", q: "Es regnet.", opts: ["Trời mưa.","Trời nắng.","Tuyết rơi.","Trời gió."], a: "Trời mưa.", say: "Es regnet." },
+      { ask: "\"Die Hose ist zu teuer\" nghĩa là?", q: "Die Hose ist zu teuer.", opts: ["Cái quần quá đắt.","Cái quần khá rẻ.","Cái quần rất đẹp.","Cái quần đắt hơn."], a: "Cái quần quá đắt.", say: "Die Hose ist zu teuer." }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
