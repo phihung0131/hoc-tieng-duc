@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 20: Hỏi đường & phương tiện</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 20,
+  title: { vi: "Hỏi đường & phương tiện", de: "Wegbeschreibung und Verkehr", en: "Directions & transport" },
+  goals: [
+    "Hỏi đường và hiểu chỉ dẫn: <b>geradeaus, links, rechts</b>",
+    "Nói bạn đi bằng gì: <b>mit dem Bus, mit der U-Bahn, zu Fuß</b>",
+    "Mua vé, hỏi chuyến, đổi tàu",
+    "Dùng câu mệnh lệnh với Sie để chỉ đường"
+  ],
+  sections: [
+    { type: "vocab", title: "Chỉ đường · Der Weg", short: "Chỉ đường",
+      items: [
+        ["geradeaus","gờ-ra-đờ-aus","straight ahead","đi thẳng"],["links","linh-s","left","bên trái"],
+        ["rechts","réch-ts","right","bên phải"],["die Ampel","đi am-pần","the traffic light","đèn giao thông"],
+        ["die Kreuzung","đi croi-tsung","the crossroads","ngã tư"],["die Ecke","đi e-kờ","the corner","góc đường"],
+        ["weit ↔ nah","vai-t ↔ na","far ↔ near","xa ↔ gần"],
+        ["Wie komme ich zum Bahnhof?","vi co-mờ ích tsum ban-hốp","How do I get to the station?","Làm sao để đến nhà ga?"],
+        ["Gehen Sie geradeaus.","ghê-ần zi gờ-ra-đờ-aus","Go straight ahead.","Anh/chị đi thẳng."],
+        ["Biegen Sie an der Ampel links ab.","bi-gần zi an đe-a am-pần linh-s áp","Turn left at the traffic light.","Đến đèn giao thông thì rẽ trái.","abbiegen: động từ tách"],
+        ["Nehmen Sie die zweite Straße rechts.","nê-mần zi đi tsvai-tờ shtra-sờ réch-ts","Take the second street on the right.","Đi vào con đường thứ hai bên phải."],
+        ["Ist das weit?","ist đas vai-t","Is it far?","Có xa không?"],
+        ["Nein, nur fünf Minuten zu Fuß.","nai-n, nua phuynf mi-nu-tần tsu phu-s","No, only five minutes on foot.","Không, đi bộ chỉ năm phút."]
+      ] },
+    { type: "vocab", title: "Phương tiện · Verkehrsmittel", short: "Phương tiện",
+      items: [
+        ["der Bus","đe-a bus","the bus","xe buýt"],["die U-Bahn","đi u-ban","the underground","tàu điện ngầm"],
+        ["die S-Bahn","đi es-ban","the suburban train","tàu nhanh nội-ngoại ô"],["die Straßenbahn","đi shtra-sần-ban","the tram","tàu điện mặt đất"],
+        ["der Zug","đe-a tsúc","the train","tàu hỏa"],["das Fahrrad","đas pha-rát","the bicycle","xe đạp"],
+        ["das Taxi","đas tác-xi","the taxi","taxi"],["die Fahrkarte","đi pha-ca-tờ","the ticket","vé"],
+        ["einsteigen","ain-shtai-gần","to get on","lên xe"],["aussteigen","aus-shtai-gần","to get off","xuống xe"],
+        ["umsteigen","um-shtai-gần","to change (trains)","đổi tàu/xe"],
+        ["Welcher Bus fährt zum Zentrum?","ven-khơ bus phe-t tsum tsen-trum","Which bus goes to the centre?","Xe buýt nào đi vào trung tâm?"],
+        ["Sie müssen am Hauptbahnhof umsteigen.","zi muy-sần am haupt-ban-hốp um-shtai-gần","You have to change at the main station.","Anh/chị phải đổi tàu ở ga chính."],
+        ["Eine Fahrkarte nach München, bitte.","ai-nờ pha-ca-tờ nakh muyn-khần, bi-tờ","A ticket to Munich, please.","Cho một vé đi München."]
+      ] },
+    { type: "grammar", title: "mit + Dativ · đi bằng gì", short: "mit + Dativ",
+      html: `<p><b>mit</b> (bằng, với) luôn đi với <b>Dativ</b> (Bài 19): der/das → <b>dem</b>, die → <b>der</b>.</p>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="Ich fahre mit dem Bus.">Ich fahre mit <b>dem</b> Bus.</td><td class="col-en">I go by bus.</td><td class="col-vi">Tôi đi xe buýt.</td></tr>
+        <tr><td class="say" data-say="Ich fahre mit der U-Bahn.">Ich fahre mit <b>der</b> U-Bahn.</td><td class="col-en">I go by underground.</td><td class="col-vi">Tôi đi tàu điện ngầm.</td></tr>
+        <tr><td class="say" data-say="Ich fahre mit dem Fahrrad.">Ich fahre mit <b>dem</b> Fahrrad.</td><td class="col-en">I go by bike.</td><td class="col-vi">Tôi đi xe đạp.</td></tr>
+        <tr><td class="say" data-say="Ich gehe zu Fuß.">Ich <b>gehe</b> zu Fuß.</td><td class="col-en">I walk / go on foot.</td><td class="col-vi">Tôi đi bộ.</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i><b>by</b> bus</i>: không có mạo từ.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i><b>mit dem</b> Bus</i>: phải có mạo từ ở Dativ.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4><i>đi <b>bằng</b> xe buýt</i>, hoặc chỉ cần \"đi xe buýt\".</div>
+      </div>
+      <div class="box">💡 <b>fahren</b> = đi bằng xe (fährst, fährt). <b>gehen</b> = đi bộ. Người Đức <b>không</b> nói \"Ich gehe mit dem Bus\".</div>
+      <h3 style="margin:16px 0 6px">Chỉ đường = câu mệnh lệnh với Sie (Bài 6)</h3>
+      <p><i data-say="Gehen Sie geradeaus. Biegen Sie dann rechts ab. Die Post ist auf der linken Seite." style="cursor:pointer">Gehen Sie geradeaus. Biegen Sie dann rechts <b>ab</b>. Die Post ist auf der linken Seite. 🔊</i></p>` },
+    { type: "dialog", title: "Hội thoại · Wie komme ich zum Museum?", short: "Hội thoại",
+      intro: "Nam hỏi đường một người đi đường.",
+      lines: [
+        ["Nam","Entschuldigung, wie komme ich zum Stadtmuseum?","Excuse me, how do I get to the city museum?","Xin lỗi, làm sao để đến bảo tàng thành phố?"],
+        ["Mann","Zu Fuß oder mit dem Bus?","On foot or by bus?","Đi bộ hay đi xe buýt?"],
+        ["Nam","Zu Fuß. Ist das weit?","On foot. Is it far?","Đi bộ ạ. Có xa không?"],
+        ["Mann","Nein, zehn Minuten. Gehen Sie hier geradeaus bis zur Ampel.","No, ten minutes. Go straight ahead here to the traffic light.","Không, mười phút. Anh cứ đi thẳng đến đèn giao thông."],
+        ["Mann","Dann biegen Sie links ab und nehmen die zweite Straße rechts.","Then turn left and take the second street on the right.","Sau đó rẽ trái, rồi vào con đường thứ hai bên phải."],
+        ["Mann","Das Museum ist gegenüber der Kirche.","The museum is opposite the church.","Bảo tàng đối diện nhà thờ."],
+        ["Nam","Geradeaus, links, zweite Straße rechts. Vielen Dank!","Straight, left, second street right. Thank you very much!","Thẳng, trái, đường thứ hai bên phải. Cảm ơn nhiều!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "Ich fahre mit ___ U-Bahn.", opts: ["der","dem","die","den"], a: "der", en: "I go by underground.", vi: "Tôi đi tàu điện ngầm.", why: "mit + Dativ: die → der" },
+      { q: "Er fährt mit ___ Fahrrad.", opts: ["dem","der","das","den"], a: "dem", en: "He goes by bike.", vi: "Anh ấy đi xe đạp.", why: "das → dem" },
+      { q: "Ich ___ zu Fuß.", opts: ["gehe","fahre","fahrst","gehst"], a: "gehe", en: "I walk.", vi: "Tôi đi bộ." },
+      { ask: "\"umsteigen\" nghĩa là?", q: "umsteigen", opts: ["đổi tàu/xe","lên xe","xuống xe","mua vé"], a: "đổi tàu/xe", say: "umsteigen" },
+      { ask: "Chỉ đường: \"Turn right\"", q: "→", opts: ["Biegen Sie rechts ab.","Gehen Sie geradeaus.","Biegen Sie links ab.","Steigen Sie aus."], a: "Biegen Sie rechts ab.", say: "Biegen Sie rechts ab." },
+      { q: "Wie komme ich ___ Bahnhof?", opts: ["zum","zur","im","mit"], a: "zum", en: "How do I get to the station?", vi: "Làm sao để đến nhà ga?" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

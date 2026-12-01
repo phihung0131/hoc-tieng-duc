@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 16: Hẹn gặp & động từ khuyết thiếu</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 16,
+  title: { vi: "Hẹn gặp & động từ khuyết thiếu", de: "Verabredungen", en: "Making plans & modal verbs" },
+  goals: [
+    "Rủ ai đó đi chơi, nhận lời hoặc từ chối lịch sự",
+    "Hẹn thời gian và địa điểm",
+    "Dùng <b>können</b> (có thể) và <b>wollen</b> (muốn)",
+    "Nắm cấu trúc <b>khung câu</b>: động từ khuyết thiếu ở vị trí 2, động từ chính ở cuối"
+  ],
+  sections: [
+    { type: "vocab", title: "Địa điểm vui chơi · Orte", short: "Địa điểm",
+      items: [
+        ["das Kino","đas ki-nô","the cinema","rạp chiếu phim"],["das Konzert","đas con-tséc-t","the concert","buổi hòa nhạc"],
+        ["das Museum","đas mu-zê-um","the museum","bảo tàng"],["das Theater","đas tê-a-tơ","the theatre","nhà hát"],
+        ["die Party","đi pa-ti","the party","bữa tiệc"],["der Park","đe-a pác","the park","công viên"],
+        ["das Schwimmbad","đas svim-bát","the swimming pool","bể bơi"],["die Bar","đi ba","the bar","quán bar"]
+      ] },
+    { type: "vocab", title: "Hẹn gặp · Sich verabreden", short: "Mẫu câu",
+      items: [
+        ["Hast du heute Abend Zeit?","hast đu hoi-tờ a-bần tsai-t","Are you free tonight?","Tối nay bạn rảnh không?"],
+        ["Wollen wir ins Kino gehen?","vo-lần via ins ki-nô ghê-ần","Shall we go to the cinema?","Mình đi xem phim nhé?"],
+        ["Gute Idee!","gu-tờ i-đê","Good idea!","Ý hay đấy!"],
+        ["Gern!","ghéc-n","Sure! / I'd love to!","Được thôi!"],
+        ["Leider kann ich nicht.","lai-đơ can ích nícht","Unfortunately I can't.","Tiếc là tôi không đi được."],
+        ["Wie wäre es mit Samstag?","vi ve-rờ es mít zams-tác","How about Saturday?","Thứ Bảy thì sao?"],
+        ["Um wie viel Uhr?","um vi phil u-a","At what time?","Mấy giờ?"],
+        ["Wo treffen wir uns?","vô tre-phần via uns","Where shall we meet?","Mình gặp nhau ở đâu?"],
+        ["Vor dem Kino.","pho-a đêm ki-nô","In front of the cinema.","Trước rạp phim."],
+        ["Bis dann!","bít đan","See you then!","Hẹn gặp nhé!"]
+      ] },
+    { type: "grammar", title: "können & wollen · khung câu", short: "können / wollen",
+      html: `<p>Động từ khuyết thiếu (<b>Modalverb</b>) đứng ở <b>vị trí 2</b>, động từ chính ở dạng <b>nguyên mẫu</b> chạy về <b>cuối câu</b>.</p>
+      <table class="tbl"><tr><th>1</th><th>2 (Modalverb)</th><th>…</th><th>Cuối (nguyên mẫu)</th></tr>
+        <tr><td>Ich</td><td><b>kann</b></td><td>gut</td><td><b>schwimmen</b>.</td></tr>
+        <tr><td>Wir</td><td><b>wollen</b></td><td>ins Kino</td><td><b>gehen</b>.</td></tr>
+        <tr><td>Heute</td><td><b>kann</b></td><td>ich leider nicht</td><td><b>kommen</b>.</td></tr></table>
+      <table class="tbl"><tr><th></th><th>können (có thể)</th><th>wollen (muốn)</th></tr>
+        <tr><td>ich</td><td class="say" data-say="ich kann"><b>kann</b> ⚠️</td><td class="say" data-say="ich will"><b>will</b> ⚠️</td></tr>
+        <tr><td>du</td><td class="say" data-say="du kannst">kannst</td><td class="say" data-say="du willst">willst</td></tr>
+        <tr><td>er/sie/es</td><td class="say" data-say="er kann"><b>kann</b> ⚠️</td><td class="say" data-say="er will"><b>will</b> ⚠️</td></tr>
+        <tr><td>wir</td><td>können</td><td>wollen</td></tr>
+        <tr><td>ihr</td><td>könnt</td><td>wollt</td></tr>
+        <tr><td>sie/Sie</td><td>können</td><td>wollen</td></tr></table>
+      <div class="box">⚠️ Với Modalverb, <b>ich</b> và <b>er</b> giống hệt nhau, không có đuôi: <i>ich kann, er kann</i>.</div>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i>I <b>can</b> swim</i>: động từ chính đứng <b>ngay sau</b> can.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i>Ich <b>kann</b> gut <b>schwimmen</b></i>: động từ chính chạy về <b>cuối câu</b>.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4><i>Tôi <b>có thể</b> bơi giỏi</i>: giống tiếng Anh.</div>
+      </div>
+      <div class="box">⚠️ <b>Bẫy tiếng Anh:</b> <i>Ich will</i> = I <b>want</b> (tôi muốn), <b>không phải</b> \"I will\" (tôi sẽ)! <i>Wollen wir…?</i> = Shall we…? (rủ rê).</div>` },
+    { type: "dialog", title: "Hội thoại · Kino am Samstag?", short: "Hội thoại",
+      intro: "Nam nhắn tin rủ Lisa đi xem phim.",
+      lines: [
+        ["Nam","Hallo Lisa! Hast du heute Abend Zeit? Wollen wir ins Kino gehen?","Hi Lisa! Are you free tonight? Shall we go to the cinema?","Chào Lisa! Tối nay rảnh không? Đi xem phim nhé?"],
+        ["Lisa","Gute Idee, aber heute kann ich leider nicht. Ich muss lernen.","Good idea, but unfortunately I can't today. I have to study.","Ý hay đấy, nhưng hôm nay mình không đi được. Mình phải học."],
+        ["Nam","Schade! Wie wäre es mit Samstag?","Pity! How about Saturday?","Tiếc quá! Thứ Bảy thì sao?"],
+        ["Lisa","Samstag geht. Um wie viel Uhr?","Saturday works. At what time?","Thứ Bảy được. Mấy giờ?"],
+        ["Nam","Der Film fängt um acht an. Wir können vorher essen gehen.","The film starts at eight. We can go for a meal before.","Phim bắt đầu lúc tám giờ. Mình có thể đi ăn trước."],
+        ["Lisa","Super! Wo treffen wir uns?","Great! Where shall we meet?","Tuyệt! Mình gặp nhau ở đâu?"],
+        ["Nam","Um halb sieben vor dem Kino?","At half past six in front of the cinema?","Sáu rưỡi trước rạp phim nhé?"],
+        ["Lisa","Okay, bis Samstag!","Okay, see you on Saturday!","Ok, hẹn thứ Bảy!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { ask: "Sắp xếp đúng: ich / kann / gut / schwimmen", q: "→ ?", opts: ["Ich kann gut schwimmen.","Ich kann schwimmen gut.","Ich schwimmen kann gut.","Ich gut kann schwimmen."], a: "Ich kann gut schwimmen.", say: "Ich kann gut schwimmen." },
+      { q: "Er ___ Gitarre spielen.", opts: ["kann","kannt","könnt","kannst"], a: "kann", en: "He can play guitar.", vi: "Anh ấy biết chơi guitar.", why: "er kann (không có đuôi)" },
+      { q: "___ du mitkommen?", opts: ["Willst","Will","Wollst","Wollen"], a: "Willst", en: "Do you want to come along?", vi: "Bạn muốn đi cùng không?" },
+      { q: "Wir ___ ins Museum gehen.", opts: ["wollen","will","wollt","willst"], a: "wollen", en: "We want to go to the museum.", vi: "Chúng tôi muốn đi bảo tàng." },
+      { ask: "\"Ich will schwimmen\" nghĩa là?", q: "Ich will schwimmen.", opts: ["Tôi muốn bơi.","Tôi sẽ bơi.","Tôi biết bơi.","Tôi phải bơi."], a: "Tôi muốn bơi.", say: "Ich will schwimmen.", why: "will = muốn, không phải 'will' trong tiếng Anh" },
+      { ask: "Từ chối lịch sự:", q: "🙏", opts: ["Leider kann ich nicht.","Nein!","Ich will nicht.","Gute Idee!"], a: "Leider kann ich nicht." }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 19: Trong thành phố & Dativ</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 19,
+  title: { vi: "Trong thành phố & Dativ", de: "In der Stadt", en: "In the city & the dative" },
+  goals: [
+    "Gọi tên 14 địa điểm trong thành phố",
+    "Nói vị trí: <b>neben, vor, hinter, zwischen, gegenüber</b>",
+    "Hiểu <b>Dativ</b> sau giới từ chỉ nơi chốn: <i>im Supermarkt, in der Bank</i>",
+    "Phân biệt <b>Wo?</b> (ở đâu) và <b>Wohin?</b> (đi đâu): <i>zur Post, zum Bahnhof</i>"
+  ],
+  sections: [
+    { type: "vocab", title: "Địa điểm · Orte in der Stadt", short: "Địa điểm",
+      items: [
+        ["der Bahnhof","đe-a ban-hốp","the train station","nhà ga"],["die Haltestelle","đi han-tờ-shte-lờ","the (bus) stop","trạm xe buýt"],
+        ["die Post","đi post","the post office","bưu điện"],["die Bank","đi bank","the bank","ngân hàng"],
+        ["die Apotheke","đi a-pô-tê-kờ","the pharmacy","hiệu thuốc"],["das Krankenhaus","đas cranh-cần-hau-s","the hospital","bệnh viện"],
+        ["die Schule","đi su-lờ","the school","trường học"],["die Universität","đi u-ni-ve-zi-tết","the university","trường đại học"],
+        ["das Rathaus","đas rát-hau-s","the town hall","tòa thị chính"],["das Hotel","đas hô-ten","the hotel","khách sạn"],
+        ["der Platz","đe-a plát-s","the square","quảng trường"],["die Straße","đi shtra-sờ","the street","con đường"],
+        ["die Kirche","đi kia-khờ","the church","nhà thờ"],["das Café","đas ca-phê","the café","quán cà phê"]
+      ] },
+    { type: "vocab", title: "Vị trí · Wo ist…?", short: "Vị trí",
+      items: [
+        ["neben","nê-bần","next to","bên cạnh"],["vor","pho-a","in front of","phía trước"],
+        ["hinter","hin-tơ","behind","phía sau"],["zwischen","tsvi-shần","between","ở giữa"],
+        ["gegenüber","gê-gần-uy-bơ","opposite","đối diện"],
+        ["Die Post ist neben der Bank.","đi post ist nê-bần đe-a bank","The post office is next to the bank.","Bưu điện ở cạnh ngân hàng."],
+        ["Das Café ist gegenüber dem Bahnhof.","đas ca-phê ist gê-gần-uy-bơ đêm ban-hốp","The café is opposite the station.","Quán cà phê đối diện nhà ga."],
+        ["Ich bin im Supermarkt.","ích bin im du-pơ-mác-t","I'm in the supermarket.","Tôi đang ở siêu thị."],
+        ["Ich gehe zur Apotheke.","ích ghê-ờ tsu-a a-pô-tê-kờ","I'm going to the pharmacy.","Tôi đi đến hiệu thuốc."],
+        ["Gibt es hier eine Bank?","ghípt es hia ai-nờ bank","Is there a bank here?","Ở đây có ngân hàng không?"]
+      ] },
+    { type: "grammar", title: "Dativ · sau giới từ chỉ nơi chốn", short: "Dativ",
+      html: `<p>Sau các giới từ chỉ <b>vị trí</b> (in, an, auf, neben, vor, hinter, zwischen, gegenüber) khi hỏi <b>Wo?</b> (ở đâu), và sau <b>zu, bei, mit</b>, mạo từ đổi sang <b>Dativ</b>:</p>
+      <table class="tbl"><tr><th></th><th class="g-der">der</th><th class="g-die">die</th><th class="g-das">das</th><th>số nhiều</th></tr>
+        <tr><td>Nominativ</td><td>der / ein</td><td>die / eine</td><td>das / ein</td><td>die</td></tr>
+        <tr><td><b>Dativ</b></td><td><b>dem / einem</b></td><td><b>der / einer</b></td><td><b>dem / einem</b></td><td><b>den</b> (+n)</td></tr></table>
+      <div class="box">💡 Mẹo nhớ: <b class="g-der">der</b> và <b class="g-das">das</b> → <b>dem</b>. <b class="g-die">die</b> → <b>der</b> (đúng vậy, die biến thành der!).</div>
+      <h3 style="margin:16px 0 6px">Ghép giới từ + mạo từ (rất hay dùng)</h3>
+      <table class="tbl"><tr><th>Dạng đầy đủ</th><th>Dạng ghép</th><th>Ví dụ</th></tr>
+        <tr><td>in dem</td><td><b>im</b></td><td class="say" data-say="Ich bin im Supermarkt.">Ich bin im Supermarkt.</td></tr>
+        <tr><td>an dem</td><td><b>am</b></td><td class="say" data-say="Wir treffen uns am Bahnhof.">Wir treffen uns am Bahnhof.</td></tr>
+        <tr><td>zu dem</td><td><b>zum</b></td><td class="say" data-say="Ich gehe zum Arzt.">Ich gehe zum Arzt.</td></tr>
+        <tr><td>zu der</td><td><b>zur</b></td><td class="say" data-say="Ich gehe zur Post.">Ich gehe zur Post.</td></tr></table>
+      <h3 style="margin:16px 0 6px">Wo? (ở đâu) và Wohin? (đi đâu)</h3>
+      <table class="tbl"><tr><th>Wo? → in + Dativ</th><th>Wohin? → zu + Dativ</th></tr>
+        <tr><td class="say" data-say="Ich bin in der Bank.">Ich bin <b>in der</b> Bank.</td><td class="say" data-say="Ich gehe zur Bank.">Ich gehe <b>zur</b> Bank.</td></tr>
+        <tr><td class="say" data-say="Er ist im Hotel.">Er ist <b>im</b> Hotel.</td><td class="say" data-say="Er geht zum Hotel.">Er geht <b>zum</b> Hotel.</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i>in the bank / to the bank</i>: \"the\" không đổi.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i>die Bank → in <b>der</b> Bank / <b>zur</b> Bank</i>: mạo từ đổi theo giới từ.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4><i>ở ngân hàng / đến ngân hàng</i>: chỉ đổi giới từ, giống tiếng Anh.</div>
+      </div>
+      <div class="box">💡 Đừng cố học hết ngay. Ở mức A1, hãy thuộc các <b>cụm hay dùng</b>: im Supermarkt, in der Bank, am Bahnhof, zum Arzt, zur Arbeit, zur Schule, nach Hause.</div>` },
+    { type: "dialog", title: "Hội thoại · Gibt es hier eine Apotheke?", short: "Hội thoại",
+      intro: "Nam mới chuyển đến, hỏi đường hàng xóm.",
+      lines: [
+        ["Nam","Entschuldigung, gibt es hier eine Apotheke?","Excuse me, is there a pharmacy here?","Xin lỗi, ở đây có hiệu thuốc không ạ?"],
+        ["Nachbarin","Ja, am Marktplatz. Neben der Bäckerei.","Yes, on the market square. Next to the bakery.","Có, ở quảng trường chợ. Cạnh tiệm bánh mì."],
+        ["Nam","Und wo ist die Post?","And where is the post office?","Còn bưu điện ở đâu ạ?"],
+        ["Nachbarin","Die Post ist gegenüber dem Bahnhof, zwischen der Bank und dem Hotel.","The post office is opposite the station, between the bank and the hotel.","Bưu điện đối diện nhà ga, giữa ngân hàng và khách sạn."],
+        ["Nam","Danke! Ich muss heute noch zur Post und zur Bank.","Thanks! I still have to go to the post office and the bank today.","Cảm ơn bà! Hôm nay tôi còn phải ra bưu điện và ngân hàng."],
+        ["Nachbarin","Die Bank ist nur bis 16 Uhr offen!","The bank is only open until 4 pm!","Ngân hàng chỉ mở đến 16 giờ thôi đấy!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "Ich bin ___ Supermarkt.", opts: ["im","in der","zum","am"], a: "im", en: "I'm in the supermarket.", vi: "Tôi ở siêu thị.", why: "der Supermarkt → in dem = im" },
+      { q: "Ich gehe ___ Post.", opts: ["zur","zum","in die","im"], a: "zur", en: "I'm going to the post office.", vi: "Tôi đi bưu điện.", why: "die Post → zu der = zur" },
+      { q: "Er geht ___ Arzt.", opts: ["zum","zur","im","zu"], a: "zum", en: "He's going to the doctor.", vi: "Anh ấy đi khám bác sĩ.", why: "der Arzt → zu dem = zum" },
+      { q: "Die Post ist neben ___ Bank.", opts: ["der","die","dem","den"], a: "der", en: "The post office is next to the bank.", vi: "Bưu điện cạnh ngân hàng.", why: "die → Dativ: der" },
+      { q: "Das Café ist gegenüber ___ Bahnhof.", opts: ["dem","der","den","das"], a: "dem", en: "The café is opposite the station.", vi: "Quán cà phê đối diện nhà ga.", why: "der → Dativ: dem" },
+      { ask: "\"zwischen\" nghĩa là?", q: "zwischen", opts: ["ở giữa","đối diện","phía sau","bên cạnh"], a: "ở giữa", say: "zwischen" },
+      { q: "Wir treffen uns ___ Bahnhof.", opts: ["am","im","zur","an der"], a: "am", en: "We'll meet at the station.", vi: "Mình gặp nhau ở nhà ga." }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

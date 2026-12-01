@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 18: Nhà ở & đồ đạc</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 18,
+  title: { vi: "Nhà ở & đồ đạc", de: "Wohnen", en: "Home & furniture" },
+  goals: [
+    "Gọi tên các phòng và đồ đạc trong nhà",
+    "Mô tả căn hộ: rộng bao nhiêu, mấy phòng, giá thuê",
+    "Dùng <b>es gibt</b> + Akkusativ (có…)",
+    "Đọc hiểu một tin cho thuê nhà ngắn"
+  ],
+  sections: [
+    { type: "vocab", title: "Phòng · Räume", short: "Phòng",
+      items: [
+        ["die Wohnung","đi vô-nung","the flat / apartment","căn hộ"],["das Zimmer","đas tsi-mơ","the room","căn phòng"],
+        ["das Wohnzimmer","đas vôn-tsi-mơ","the living room","phòng khách"],["das Schlafzimmer","đas slaph-tsi-mơ","the bedroom","phòng ngủ"],
+        ["die Küche","đi kuy-khờ","the kitchen","nhà bếp"],["das Bad","đas bát","the bathroom","phòng tắm"],
+        ["der Balkon","đe-a bal-côn","the balcony","ban công"],["der Flur","đe-a phlu-a","the hallway","hành lang"],
+        ["der Garten","đe-a gác-tần","the garden","khu vườn"],["die Miete","đi mi-tờ","the rent","tiền thuê nhà"]
+      ] },
+    { type: "vocab", title: "Đồ đạc · Möbel", short: "Đồ đạc",
+      items: [
+        ["das Sofa","đas dô-pha","the sofa","ghế sofa"],["der Schrank","đe-a shrank","the cupboard / wardrobe","tủ"],
+        ["das Regal","đas rê-gal","the shelf","kệ, giá"],["der Kühlschrank","đe-a kuyl-shrank","the fridge","tủ lạnh"],
+        ["die Waschmaschine","đi vash-ma-si-nờ","the washing machine","máy giặt"],["der Herd","đe-a hẹc-t","the stove","bếp nấu"],
+        ["der Teppich","đe-a te-pích","the carpet","thảm"],["der Spiegel","đe-a shpi-gần","the mirror","gương"]
+      ] },
+    { type: "vocab", title: "Mô tả nhà · Wie ist die Wohnung?", short: "Mô tả",
+      items: [
+        ["hell ↔ dunkel","hen ↔ đung-cần","bright ↔ dark","sáng ↔ tối"],
+        ["ruhig ↔ laut","ru-ích ↔ laut","quiet ↔ noisy","yên tĩnh ↔ ồn"],
+        ["gemütlich","gờ-muyt-lích","cosy","ấm cúng"],["modern","mô-đẹc-n","modern","hiện đại"],
+        ["Ich suche eine Wohnung.","ích du-khờ ai-nờ vô-nung","I'm looking for a flat.","Tôi đang tìm căn hộ."],
+        ["Wie groß ist die Wohnung?","vi grôs ist đi vô-nung","How big is the flat?","Căn hộ rộng bao nhiêu?"],
+        ["Sie ist 60 Quadratmeter groß.","zi ist zéch-tsích qua-đrát-mê-tơ grôs","It's 60 square metres.","Nó rộng 60 mét vuông."],
+        ["Die Wohnung hat drei Zimmer.","đi vô-nung hát đrai tsi-mơ","The flat has three rooms.","Căn hộ có ba phòng."],
+        ["Es gibt einen Balkon.","es ghípt ai-nần bal-côn","There is a balcony.","Có ban công."],
+        ["Die Miete kostet 700 Euro warm.","đi mi-tờ cós-tớt zíp-n-hun-đớt oi-rô vác-m","The rent is 700 euros including bills.","Tiền thuê 700 euro gồm cả điện nước sưởi.","warm = đã gồm chi phí phụ; kalt = chưa gồm"]
+      ] },
+    { type: "grammar", title: "es gibt · có (cái gì đó)", short: "es gibt",
+      html: `<p><b>es gibt</b> = 🇬🇧 <i>there is / there are</i>. Luôn đi với <b>Akkusativ</b> (Bài 11): <b>der → einen</b>.</p>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="Es gibt einen Balkon.">Es gibt <b>einen</b> Balkon.</td><td class="col-en">There is a balcony.</td><td class="col-vi">Có một ban công.</td></tr>
+        <tr><td class="say" data-say="Es gibt eine Waschmaschine.">Es gibt eine Waschmaschine.</td><td class="col-en">There is a washing machine.</td><td class="col-vi">Có máy giặt.</td></tr>
+        <tr><td class="say" data-say="Es gibt zwei Schlafzimmer.">Es gibt zwei Schlafzimmer.</td><td class="col-en">There are two bedrooms.</td><td class="col-vi">Có hai phòng ngủ.</td></tr>
+        <tr><td class="say" data-say="Es gibt keinen Garten.">Es gibt <b>keinen</b> Garten.</td><td class="col-en">There is no garden.</td><td class="col-vi">Không có vườn.</td></tr>
+        <tr><td class="say" data-say="Gibt es hier einen Supermarkt?"><b>Gibt es</b> hier einen Supermarkt?</td><td class="col-en">Is there a supermarket here?</td><td class="col-vi">Ở đây có siêu thị không?</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Đổi <i>is / are</i> theo số ít, số nhiều.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i>es gibt</i> <b>không bao giờ đổi</b>, cả với số nhiều. Dễ hơn tiếng Anh!</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Chỉ một chữ \"có\", giống tiếng Đức.</div>
+      </div>
+      <div class="box">💡 Đọc tin cho thuê nhà, bạn sẽ gặp chữ viết tắt: <b>Zi.</b> = Zimmer, <b>m²</b> = Quadratmeter, <b>EBK</b> = Einbauküche (bếp lắp sẵn), <b>NK</b> = Nebenkosten (chi phí phụ: nước, sưởi, rác…).</div>` },
+    { type: "dialog", title: "Hội thoại · Die Wohnungsbesichtigung", short: "Xem nhà",
+      intro: "Nam đi xem một căn hộ, chủ nhà là bà Becker.",
+      lines: [
+        ["Frau Becker","Guten Tag! Kommen Sie herein. Hier ist der Flur.","Hello! Come in. This is the hallway.","Xin chào! Mời anh vào. Đây là hành lang."],
+        ["Nam","Guten Tag! Wie groß ist die Wohnung?","Hello! How big is the flat?","Chào bà! Căn hộ rộng bao nhiêu ạ?"],
+        ["Frau Becker","Sie ist 55 Quadratmeter groß und hat zwei Zimmer, eine Küche und ein Bad.","It's 55 square metres and has two rooms, a kitchen and a bathroom.","Rộng 55 mét vuông, có hai phòng, một bếp và một phòng tắm."],
+        ["Nam","Das Wohnzimmer ist sehr hell! Gibt es auch einen Balkon?","The living room is very bright! Is there also a balcony?","Phòng khách sáng quá! Có ban công không ạ?"],
+        ["Frau Becker","Ja, hier. Und die Küche hat einen Kühlschrank und einen Herd.","Yes, here. And the kitchen has a fridge and a stove.","Có, đây. Bếp có sẵn tủ lạnh và bếp nấu."],
+        ["Nam","Gibt es eine Waschmaschine?","Is there a washing machine?","Có máy giặt không ạ?"],
+        ["Frau Becker","Nein, leider nicht. Aber es gibt einen Waschraum im Keller.","No, unfortunately not. But there's a laundry room in the basement.","Tiếc là không. Nhưng có phòng giặt dưới tầng hầm."],
+        ["Nam","Und wie hoch ist die Miete?","And how much is the rent?","Còn tiền thuê bao nhiêu ạ?"],
+        ["Frau Becker","650 Euro warm.","650 euros including bills.","650 euro gồm cả chi phí phụ."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "Es gibt ___ Balkon.", opts: ["einen","ein","eine","einem"], a: "einen", en: "There is a balcony.", vi: "Có một ban công.", why: "es gibt + Akkusativ: der → einen" },
+      { q: "Es ___ zwei Bäder.", opts: ["gibt","geben","sind","hat"], a: "gibt", en: "There are two bathrooms.", vi: "Có hai phòng tắm.", why: "es gibt không đổi ở số nhiều" },
+      { q: "Es gibt ___ Garten.", opts: ["keinen","kein","keine","nicht"], a: "keinen", en: "There's no garden.", vi: "Không có vườn." },
+      { ask: "\"700 Euro warm\" nghĩa là?", q: "Miete: 700 € warm", opts: ["Đã gồm chi phí sưởi, nước…","Căn hộ có lò sưởi","Giá mùa đông","Chưa gồm chi phí phụ"], a: "Đã gồm chi phí sưởi, nước…" },
+      { ask: "Trái nghĩa của \"ruhig\"?", q: "ruhig ↔ ?", opts: ["laut","dunkel","hell","klein"], a: "laut", say: "laut" },
+      { ask: "\"3 Zi., 70 m², EBK\" nghĩa là?", q: "3 Zi., 70 m², EBK", opts: ["3 phòng, 70 m², có bếp lắp sẵn","3 tầng, 70 m², có ban công","3 phòng ngủ, 70 euro, có vườn","3 người, 70 m², có thang máy"], a: "3 phòng, 70 m², có bếp lắp sẵn" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

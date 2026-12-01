@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 17: Lịch hẹn, gọi điện & müssen/dürfen</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 17,
+  title: { vi: "Lịch hẹn, gọi điện & müssen/dürfen", de: "Termine und Telefonieren", en: "Appointments, phone calls & must/may" },
+  goals: [
+    "Gọi điện đặt, dời và hủy lịch hẹn",
+    "Dùng <b>müssen</b> (phải) và <b>dürfen</b> (được phép)",
+    "Tránh bẫy: <i>muss nicht</i> ≠ <i>mustn't</i>",
+    "Viết email ngắn với lời chào đúng kiểu"
+  ],
+  sections: [
+    { type: "vocab", title: "Lịch hẹn · Termine", short: "Từ vựng",
+      items: [
+        ["der Termin","đe-a tẹc-min","the appointment","cuộc hẹn, lịch hẹn"],
+        ["die Praxis","đi prác-xít","the (doctor's) practice","phòng khám"],
+        ["einen Termin machen","ai-nần tẹc-min ma-khần","to make an appointment","đặt lịch hẹn"],
+        ["den Termin absagen","đên tẹc-min áp-za-gần","to cancel the appointment","hủy lịch hẹn","absagen: động từ tách"],
+        ["den Termin verschieben","… phe-si-bần","to postpone the appointment","dời lịch hẹn"],
+        ["frei","phrai","free","trống, rảnh"],["besetzt","bờ-zét-st","busy / taken","bận, có người"],
+        ["pünktlich","puynk-t-lích","on time","đúng giờ"]
+      ] },
+    { type: "vocab", title: "Gọi điện · Am Telefon", short: "Gọi điện",
+      items: [
+        ["Praxis Dr. Schmidt, guten Tag.","prác-xít đốc-tơ smít, gu-tần tác","Dr Schmidt's practice, hello.","Phòng khám bác sĩ Schmidt, xin chào."],
+        ["Guten Tag, mein Name ist Nam Nguyen.","gu-tần tác, main na-mờ ist nam nguyễn","Hello, my name is Nam Nguyen.","Xin chào, tôi tên là Nam Nguyễn.","Người Đức nghe máy bằng cách nói tên mình"],
+        ["Ich möchte einen Termin machen.","ích mớch-tờ ai-nần tẹc-min ma-khần","I'd like to make an appointment.","Tôi muốn đặt lịch hẹn."],
+        ["Geht es am Donnerstag?","ghết es am đo-nơs-tác","Is Thursday possible?","Thứ Năm có được không?"],
+        ["Passt Ihnen Freitag um neun?","past i-nần phrai-tác um noin","Does Friday at nine suit you?","Thứ Sáu lúc chín giờ có tiện không ạ?"],
+        ["Ja, das passt.","ya, đas past","Yes, that suits me.","Vâng, được ạ."],
+        ["Können Sie bitte langsamer sprechen?","cơ-nần zi bi-tờ lang-za-mơ shpre-khần","Can you speak more slowly, please?","Anh/chị nói chậm hơn được không?"],
+        ["Ich rufe später noch einmal an.","ích ru-phờ shpê-tơ nokh ain-mal an","I'll call again later.","Tôi sẽ gọi lại sau."],
+        ["Auf Wiederhören!","auf vi-đơ-hơ-rần","Goodbye! (on the phone)","Tạm biệt! (qua điện thoại)","Nghĩa đen: hẹn nghe lại"]
+      ] },
+    { type: "grammar", title: "müssen & dürfen", short: "müssen / dürfen",
+      html: `<p>Cùng cấu trúc với können/wollen (Bài 16): <b>vị trí 2 + nguyên mẫu ở cuối</b>.</p>
+      <table class="tbl"><tr><th></th><th>müssen (phải)</th><th>dürfen (được phép)</th></tr>
+        <tr><td>ich</td><td class="say" data-say="ich muss"><b>muss</b></td><td class="say" data-say="ich darf"><b>darf</b></td></tr>
+        <tr><td>du</td><td class="say" data-say="du musst">musst</td><td class="say" data-say="du darfst">darfst</td></tr>
+        <tr><td>er/sie/es</td><td class="say" data-say="er muss"><b>muss</b></td><td class="say" data-say="er darf"><b>darf</b></td></tr>
+        <tr><td>wir</td><td>müssen</td><td>dürfen</td></tr>
+        <tr><td>ihr</td><td>müsst</td><td>dürft</td></tr>
+        <tr><td>sie/Sie</td><td>müssen</td><td>dürfen</td></tr></table>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="Ich muss heute arbeiten.">Ich <b>muss</b> heute <b>arbeiten</b>.</td><td class="col-en">I have to work today.</td><td class="col-vi">Hôm nay tôi phải làm việc.</td></tr>
+        <tr><td class="say" data-say="Hier darf man nicht rauchen.">Hier <b>darf</b> man nicht <b>rauchen</b>.</td><td class="col-en">You mustn't smoke here.</td><td class="col-vi">Ở đây không được hút thuốc.</td></tr>
+        <tr><td class="say" data-say="Darf ich das Fenster öffnen?"><b>Darf</b> ich das Fenster <b>öffnen</b>?</td><td class="col-en">May I open the window?</td><td class="col-vi">Tôi mở cửa sổ được không?</td></tr></table>
+      <div class="box">⚠️ <b>Bẫy lớn với người biết tiếng Anh:</b><br>
+        • <i>Du <b>musst nicht</b> kommen</i> = You <b>don't have to</b> come (bạn <b>không cần</b> đến)<br>
+        • <i>Du <b>darfst nicht</b> kommen</i> = You <b>mustn't</b> come (bạn <b>không được</b> đến)<br>
+        \"must not\" trong tiếng Anh tương ứng với <b>nicht dürfen</b>, không phải <i>nicht müssen</i>!</div>
+      <h3 style="margin:16px 0 6px">Lời chào trong email</h3>
+      <table class="tbl"><tr><th></th><th>Trang trọng</th><th>Thân mật</th></tr>
+        <tr><td>Mở đầu</td><td>Sehr geehrte Frau Weber, / Sehr geehrter Herr Schmidt,</td><td>Liebe Lisa, / Lieber Tom,</td></tr>
+        <tr><td>Kết thúc</td><td>Mit freundlichen Grüßen</td><td>Viele Grüße / Liebe Grüße</td></tr></table>
+      <div class="box">💡 Sau dấu phẩy ở lời chào, câu tiếp theo viết <b>thường</b>: <i>Liebe Lisa, ich kann leider nicht…</i></div>` },
+    { type: "dialog", title: "Hội thoại · Beim Arzt anrufen", short: "Hội thoại",
+      intro: "Nam gọi điện đến phòng khám để đặt lịch.",
+      lines: [
+        ["Praxis","Praxis Dr. Schmidt, guten Tag.","Dr Schmidt's practice, hello.","Phòng khám bác sĩ Schmidt, xin chào."],
+        ["Nam","Guten Tag, mein Name ist Nam Nguyen. Ich möchte einen Termin machen.","Hello, my name is Nam Nguyen. I'd like to make an appointment.","Xin chào, tôi là Nam Nguyễn. Tôi muốn đặt lịch hẹn."],
+        ["Praxis","Geht es am Mittwoch um zehn Uhr?","Is Wednesday at ten possible?","Thứ Tư lúc mười giờ được không ạ?"],
+        ["Nam","Leider nicht, am Mittwoch muss ich arbeiten. Geht es am Donnerstag?","Unfortunately not, on Wednesday I have to work. Is Thursday possible?","Tiếc là không, thứ Tư tôi phải đi làm. Thứ Năm được không ạ?"],
+        ["Praxis","Donnerstag um Viertel nach vier. Passt Ihnen das?","Thursday at quarter past four. Does that suit you?","Thứ Năm lúc bốn giờ mười lăm. Có tiện cho anh không?"],
+        ["Nam","Ja, das passt. Muss ich etwas mitbringen?","Yes, that suits me. Do I have to bring anything?","Vâng, được ạ. Tôi có cần mang gì theo không?"],
+        ["Praxis","Ja, Ihre Versichertenkarte, bitte. Sie dürfen nicht zu spät kommen!","Yes, your insurance card, please. You mustn't be late!","Có, anh mang thẻ bảo hiểm. Anh không được đến muộn nhé!"],
+        ["Nam","Natürlich. Vielen Dank. Auf Wiederhören!","Of course. Thank you very much. Goodbye!","Tất nhiên. Cảm ơn nhiều. Chào chị!"]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { q: "Ich ___ heute arbeiten.", opts: ["muss","musst","müsse","müssen"], a: "muss", en: "I have to work today.", vi: "Hôm nay tôi phải làm việc." },
+      { q: "Hier ___ man nicht rauchen.", opts: ["darf","dürft","darfst","muss"], a: "darf", en: "You mustn't smoke here.", vi: "Ở đây không được hút thuốc." },
+      { ask: "\"Du musst nicht kommen\" nghĩa là?", q: "Du musst nicht kommen.", opts: ["Bạn không cần đến.","Bạn không được đến.","Bạn phải đến.","Bạn không muốn đến."], a: "Bạn không cần đến.", say: "Du musst nicht kommen.", why: "nicht müssen = không cần" },
+      { ask: "\"You mustn't park here\" tiếng Đức là?", q: "You mustn't park here.", opts: ["Hier darfst du nicht parken.","Hier musst du nicht parken.","Hier kannst du parken.","Hier willst du nicht parken."], a: "Hier darfst du nicht parken.", say: "Hier darfst du nicht parken." },
+      { ask: "Kết thúc qua điện thoại, người Đức nói?", q: "📞", opts: ["Auf Wiederhören!","Auf Wiedersehen!","Gute Nacht!","Bis gleich!"], a: "Auf Wiederhören!" },
+      { ask: "Mở đầu email trang trọng gửi ông Schmidt:", q: "✉️", opts: ["Sehr geehrter Herr Schmidt,","Lieber Herr Schmidt,","Hallo Schmidt,","Sehr geehrte Herr Schmidt,"], a: "Sehr geehrter Herr Schmidt,", why: "Herr → geehrter, Frau → geehrte" },
+      { q: "___ ich das Fenster öffnen?", opts: ["Darf","Muss","Dürfe","Darfst"], a: "Darf", en: "May I open the window?", vi: "Tôi mở cửa sổ được không?" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
