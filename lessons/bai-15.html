@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 15: Sở thích & trật tự câu</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 15,
+  title: { vi: "Sở thích & trật tự câu", de: "Freizeit und Hobbys", en: "Hobbies & word order" },
+  goals: [
+    "Nói về sở thích, việc làm lúc rảnh",
+    "So sánh mức độ thích: <b>gern → lieber → am liebsten</b>",
+    "Nói tần suất: <b>immer, oft, manchmal, selten, nie</b>",
+    "Nắm quy tắc vàng: <b>động từ luôn ở vị trí 2</b>"
+  ],
+  sections: [
+    { type: "vocab", title: "Sở thích · Hobbys", short: "Sở thích",
+      items: [
+        ["Fußball spielen","phus-bal shpi-lần","to play football","chơi bóng đá"],
+        ["Gitarre spielen","ghi-ta-rờ shpi-lần","to play the guitar","chơi đàn guitar"],
+        ["Musik hören","mu-zíc hơ-rần","to listen to music","nghe nhạc"],
+        ["lesen","lê-zần","to read","đọc sách","du liest"],
+        ["schwimmen","svi-mần","to swim","bơi"],["tanzen","tan-tsần","to dance","nhảy, khiêu vũ"],
+        ["reisen","rai-zần","to travel","du lịch"],["fotografieren","phô-tô-gra-phi-rần","to take photos","chụp ảnh"],
+        ["joggen","giốc-gần","to jog","chạy bộ"],["wandern","van-đơn","to hike","đi bộ đường dài"],
+        ["Rad fahren","rát pha-rần","to cycle","đạp xe","du fährst Rad"],
+        ["Freunde treffen","phroin-đờ tre-phần","to meet friends","gặp bạn bè","du triffst"],
+        ["ins Kino gehen","ins ki-nô ghê-ần","to go to the cinema","đi xem phim"],
+        ["Computerspiele spielen","com-piu-tơ-shpi-lờ shpi-lần","to play video games","chơi game"]
+      ] },
+    { type: "vocab", title: "Mức độ & tần suất · Wie gern? Wie oft?", short: "Mức độ",
+      items: [
+        ["Ich schwimme gern.","ích svi-mờ ghéc-n","I like swimming.","Tôi thích bơi."],
+        ["Ich lese lieber.","ích lê-zờ li-bơ","I prefer reading.","Tôi thích đọc sách hơn."],
+        ["Am liebsten reise ich.","am líp-stần rai-zờ ích","Most of all I like travelling.","Tôi thích nhất là đi du lịch."],
+        ["Ich tanze nicht gern.","ích tan-tsờ nícht ghéc-n","I don't like dancing.","Tôi không thích nhảy."],
+        ["immer","i-mơ","always","luôn luôn"],["oft","óp-t","often","thường xuyên"],
+        ["manchmal","manch-mal","sometimes","thỉnh thoảng"],["selten","zel-tần","rarely","hiếm khi"],
+        ["nie","ni","never","không bao giờ"],
+        ["Was machst du in deiner Freizeit?","vas makhst đu in đai-nơ phrai-tsai-t","What do you do in your free time?","Lúc rảnh bạn làm gì?"],
+        ["Was ist dein Hobby?","vas ist đain ho-bi","What's your hobby?","Sở thích của bạn là gì?"]
+      ] },
+    { type: "grammar", title: "Quy tắc vàng · Động từ ở vị trí 2", short: "Vị trí 2",
+      html: `<p>Trong câu kể, <b>động từ chia luôn đứng ở vị trí thứ 2</b>. Vị trí 1 có thể là chủ ngữ, thời gian, nơi chốn… Nếu vị trí 1 không phải chủ ngữ thì chủ ngữ <b>đứng ngay sau động từ</b>.</p>
+      <table class="tbl"><tr><th>Vị trí 1</th><th>Vị trí 2</th><th>…</th></tr>
+        <tr><td>Ich</td><td><b>spiele</b></td><td>am Wochenende Fußball.</td></tr>
+        <tr><td>Am Wochenende</td><td><b>spiele</b></td><td><u>ich</u> Fußball.</td></tr>
+        <tr><td>Fußball</td><td><b>spiele</b></td><td><u>ich</u> am Wochenende.</td></tr>
+        <tr><td>Manchmal</td><td><b>gehe</b></td><td><u>ich</u> ins Kino.</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i>On the weekend <b>I play</b> football.</i> Chủ ngữ luôn đứng trước động từ.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i>Am Wochenende <b>spiele ich</b> Fußball.</i> Động từ giữ chặt vị trí 2, chủ ngữ phải lùi ra sau.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4><i>Cuối tuần <b>tôi chơi</b> bóng đá</i>, giống tiếng Anh. Lỗi người Việt hay mắc nhất: \"Am Wochenende ich spiele\" ❌</div>
+      </div>
+      <h3 style="margin:16px 0 6px">gern → lieber → am liebsten</h3>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="Ich lese gern.">Ich lese <b>gern</b>.</td><td class="col-en">I like reading.</td><td class="col-vi">Tôi thích đọc.</td></tr>
+        <tr><td class="say" data-say="Ich schwimme lieber.">Ich schwimme <b>lieber</b>.</td><td class="col-en">I prefer swimming.</td><td class="col-vi">Tôi thích bơi hơn.</td></tr>
+        <tr><td class="say" data-say="Am liebsten reise ich.">Am <b>liebsten</b> reise ich.</td><td class="col-en">Most of all I like travelling.</td><td class="col-vi">Tôi thích nhất là du lịch.</td></tr></table>
+      <div class="box">💡 <b>gern</b> đứng <b>sau động từ</b>, khác tiếng Anh: <i>I <b>like</b> swim<b>ming</b></i> → <i>Ich schwimme <b>gern</b></i> (nghĩa đen: tôi bơi một cách thích thú).</div>` },
+    { type: "dialog", title: "Hội thoại · Was machst du am Wochenende?", short: "Hội thoại",
+      intro: "Nam và Julia nói chuyện trong giờ nghỉ.",
+      lines: [
+        ["Julia","Nam, was machst du in deiner Freizeit?","Nam, what do you do in your free time?","Nam, lúc rảnh cậu làm gì?"],
+        ["Nam","Ich spiele gern Gitarre. Und am Wochenende fahre ich oft Rad.","I like playing guitar. And at weekends I often cycle.","Mình thích chơi guitar. Cuối tuần mình hay đạp xe."],
+        ["Julia","Cool! Ich fahre nicht so gern Rad. Ich schwimme lieber.","Cool! I don't like cycling so much. I prefer swimming.","Hay đấy! Mình không thích đạp xe lắm. Mình thích bơi hơn."],
+        ["Nam","Wie oft gehst du schwimmen?","How often do you go swimming?","Cậu đi bơi bao lâu một lần?"],
+        ["Julia","Zweimal pro Woche. Und am liebsten reise ich!","Twice a week. And most of all I love travelling!","Hai lần một tuần. Và mình thích nhất là đi du lịch!"],
+        ["Nam","Ich auch! Aber ich habe selten Zeit.","Me too! But I rarely have time.","Mình cũng vậy! Nhưng mình hiếm khi có thời gian."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { ask: "Câu nào đúng?", q: "On Sunday I read.", opts: ["Am Sonntag lese ich.","Am Sonntag ich lese.","Ich am Sonntag lese.","Lese am Sonntag ich."], a: "Am Sonntag lese ich.", say: "Am Sonntag lese ich.", why: "Động từ ở vị trí 2, chủ ngữ đứng sau" },
+      { ask: "Câu nào đúng?", q: "Sometimes I go to the cinema.", opts: ["Manchmal gehe ich ins Kino.","Manchmal ich gehe ins Kino.","Ich manchmal gehe ins Kino.","Gehe ich manchmal ins Kino."], a: "Manchmal gehe ich ins Kino.", say: "Manchmal gehe ich ins Kino." },
+      { q: "Ich tanze ___. (thích)", opts: ["gern","lieber","liebe","mag"], a: "gern", en: "I like dancing.", vi: "Tôi thích nhảy." },
+      { q: "Am ___ reise ich.", opts: ["liebsten","lieber","gern","liebste"], a: "liebsten", en: "Most of all I like travelling.", vi: "Tôi thích nhất là du lịch." },
+      { q: "Du ___ oft Freunde.", opts: ["triffst","treffst","trifft","treffen"], a: "triffst", en: "You often meet friends.", vi: "Bạn hay gặp bạn bè.", why: "treffen: e → i ở du" },
+      { ask: "Sắp xếp từ ít đến nhiều:", q: "nie, oft, manchmal", opts: ["nie – manchmal – oft","oft – manchmal – nie","manchmal – nie – oft","nie – oft – manchmal"], a: "nie – manchmal – oft" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 11: Đồ ăn & Akkusativ</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 11,
+  title: { vi: "Đồ ăn & Akkusativ", de: "Essen und Trinken", en: "Food & the accusative" },
+  goals: [
+    "Gọi tên 25 món ăn, đồ uống quen thuộc kèm mạo từ",
+    "Nói bạn thích và không thích ăn gì: <b>mögen, gern</b>",
+    "Hiểu <b>Akkusativ</b>: vì sao <i>der Apfel</i> thành <i>einen Apfel</i>",
+    "Chia động từ <b>essen</b> (du isst) và <b>mögen</b> (ich mag)"
+  ],
+  sections: [
+    { type: "vocab", title: "Đồ ăn · Essen", short: "Đồ ăn",
+      items: [
+        ["das Brot","đas brốt","the bread","bánh mì"],["das Brötchen","đas brớt-khần","the bread roll","bánh mì nhỏ","-chen → luôn das"],
+        ["der Käse","đe-a kê-zờ","the cheese","phô mai"],["die Wurst","đi vuốc-st","the sausage","xúc xích"],
+        ["das Ei","đas ai","the egg","quả trứng","Số nhiều: die Eier"],["das Fleisch","đas phlai-sh","the meat","thịt"],
+        ["das Hähnchen","đas hên-khần","the chicken","thịt gà"],["der Fisch","đe-a phít-sh","the fish","cá"],
+        ["der Reis","đe-a rai-s","the rice","cơm, gạo"],["die Nudeln","đi nu-đần","the noodles / pasta","mì, mì Ý","Số nhiều"],
+        ["das Gemüse","đas gờ-muy-zờ","the vegetables","rau củ"],["das Obst","đas ốp-st","the fruit","trái cây"],
+        ["der Apfel","đe-a áp-phần","the apple","quả táo"],["die Banane","đi ba-na-nờ","the banana","quả chuối"],
+        ["die Tomate","đi tô-ma-tờ","the tomato","cà chua"],["die Kartoffel","đi ca-to-phần","the potato","khoai tây"],
+        ["der Salat","đe-a da-lát","the salad / lettuce","sa-lát, rau xà lách"],["der Kuchen","đe-a cu-khần","the cake","bánh ngọt"]
+      ] },
+    { type: "vocab", title: "Đồ uống & bữa ăn · Getränke und Mahlzeiten", short: "Đồ uống",
+      items: [
+        ["das Wasser","đas va-sơ","the water","nước"],["der Kaffee","đe-a ca-phê","the coffee","cà phê"],
+        ["der Tee","đe-a tê","the tea","trà"],["die Milch","đi mil-ích","the milk","sữa"],
+        ["der Saft","đe-a záp-t","the juice","nước ép"],["das Bier","đas bi-a","the beer","bia"],
+        ["der Wein","đe-a vai-n","the wine","rượu vang"],
+        ["das Frühstück","đas phruy-shtuýk","the breakfast","bữa sáng"],
+        ["das Mittagessen","đas mi-tác-é-sần","the lunch","bữa trưa"],
+        ["das Abendessen","đas a-bần-é-sần","the dinner","bữa tối"]
+      ] },
+    { type: "vocab", title: "Mẫu câu · Was isst du gern?", short: "Mẫu câu",
+      quiz: false,
+      items: [
+        ["Was isst du zum Frühstück?","vas ist đu tsum phruy-shtuýk","What do you eat for breakfast?","Bạn ăn gì vào bữa sáng?"],
+        ["Ich esse ein Brötchen mit Käse.","ích é-sờ ain brớt-khần mít kê-zờ","I eat a roll with cheese.","Tôi ăn bánh mì kẹp phô mai."],
+        ["Ich esse gern Reis.","ích é-sờ ghéc-n rai-s","I like eating rice.","Tôi thích ăn cơm.","gern = thích (làm gì)"],
+        ["Ich trinke lieber Tee.","ích tring-kờ li-bơ tê","I prefer to drink tea.","Tôi thích uống trà hơn."],
+        ["Ich mag keinen Fisch.","ích mác cai-nần phít-sh","I don't like fish.","Tôi không thích cá."],
+        ["Ich habe Hunger.","ích ha-bờ hung-ơ","I'm hungry.","Tôi đói.","Nghĩa đen: tôi có cơn đói"],
+        ["Ich habe Durst.","ích ha-bờ đuốc-st","I'm thirsty.","Tôi khát."],
+        ["Guten Appetit!","gu-tần a-pê-tít","Enjoy your meal!","Chúc ngon miệng!"],
+        ["Das schmeckt gut!","đas smékt gút","That tastes good!","Ngon quá!"]
+      ] },
+    { type: "grammar", title: "Akkusativ · tân ngữ trực tiếp", short: "Akkusativ",
+      html: `<p>Khi danh từ là <b>tân ngữ</b> (thứ bị ăn, bị uống, bị mua…), mạo từ của giống <b class="g-der">der</b> đổi thành <b>den / einen / keinen</b>. Các giống khác <b>giữ nguyên</b>.</p>
+      <table class="tbl"><tr><th></th><th class="g-der">der</th><th class="g-die">die</th><th class="g-das">das</th><th>số nhiều</th></tr>
+        <tr><td>Chủ ngữ (Nominativ)</td><td>der / ein Apfel</td><td>die / eine Banane</td><td>das / ein Ei</td><td>die Nudeln</td></tr>
+        <tr><td><b>Tân ngữ (Akkusativ)</b></td><td class="say" data-say="Ich esse den Apfel. Ich esse einen Apfel."><b>den / einen</b> Apfel</td><td class="say" data-say="Ich esse die Banane.">die / eine Banane</td><td class="say" data-say="Ich esse das Ei.">das / ein Ei</td><td>die Nudeln</td></tr>
+        <tr><td>Phủ định</td><td class="say" data-say="Ich mag keinen Fisch."><b>keinen</b> Fisch</td><td>keine Milch</td><td>kein Fleisch</td><td>keine Nudeln</td></tr></table>
+      <div class="box">💡 Chỉ cần nhớ một điều: <b>der → den</b> (thêm <b>-n</b>: ein → einen, kein → keinen, mein → meinen).</div>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Chỉ đại từ đổi: <i><b>He</b> sees <b>him</b></i>. Danh từ không đổi.</div>
+        <div><h4>🇩🇪 Deutsch</h4><i><b>Der</b> Apfel ist rot. Ich esse <b>den</b> Apfel.</i> Mạo từ báo cho bạn biết ai làm, cái gì bị làm.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Không đổi gì, chỉ dựa vào vị trí trong câu.</div>
+      </div>
+      <h3 style="margin:16px 0 6px">essen & mögen</h3>
+      <table class="tbl"><tr><th></th><th>essen (ăn)</th><th>mögen (thích)</th><th>trinken (uống)</th></tr>
+        <tr><td>ich</td><td>esse</td><td class="say" data-say="ich mag">mag</td><td>trinke</td></tr>
+        <tr><td>du</td><td class="say" data-say="du isst">i<b>ss</b>t ⚠️</td><td class="say" data-say="du magst">magst</td><td>trinkst</td></tr>
+        <tr><td>er/sie/es</td><td class="say" data-say="er isst">isst ⚠️</td><td class="say" data-say="er mag">mag ⚠️</td><td>trinkt</td></tr>
+        <tr><td>wir</td><td>essen</td><td>mögen</td><td>trinken</td></tr></table>
+      <div class="box">💡 <b>mögen</b> + danh từ: <i>Ich mag Kaffee</i> (Tôi thích cà phê). <b>gern</b> + động từ: <i>Ich trinke gern Kaffee</i> (Tôi thích uống cà phê). So sánh tiếng Anh: <i>I like coffee / I like drinking coffee</i>.</div>` },
+    { type: "dialog", title: "Hội thoại · In der Küche", short: "Hội thoại",
+      intro: "Nam và Lisa chuẩn bị bữa tối ở bếp chung.",
+      lines: [
+        ["Lisa","Ich habe Hunger! Was kochen wir heute?","I'm hungry! What are we cooking today?","Mình đói rồi! Hôm nay nấu gì đây?"],
+        ["Nam","Ich koche Reis mit Hähnchen und Gemüse. Magst du Hähnchen?","I'm cooking rice with chicken and vegetables. Do you like chicken?","Mình nấu cơm với gà và rau. Cậu thích gà không?"],
+        ["Lisa","Ja, sehr gern! Aber ich mag keinen Fisch.","Yes, very much! But I don't like fish.","Có, thích lắm! Nhưng mình không thích cá."],
+        ["Nam","Kein Problem. Trinkst du einen Tee?","No problem. Will you have a tea?","Không sao. Cậu uống trà không?"],
+        ["Lisa","Nein, danke. Ich trinke lieber Wasser. Haben wir einen Salat?","No, thanks. I'd rather drink water. Do we have a salad?","Thôi, cảm ơn. Mình uống nước thôi. Mình có sa-lát không?"],
+        ["Nam","Ja, hier. … So, guten Appetit!","Yes, here. … So, enjoy your meal!","Có đây. … Rồi, chúc ngon miệng!"],
+        ["Lisa","Mmh, das schmeckt sehr gut!","Mmm, that tastes very good!","Ừm, ngon quá!"]
+      ] }
+  ],
+  quiz: {
+    count: 16,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "Ich esse ___ Apfel.", opts: ["einen","ein","eine","einem"], a: "einen", en: "I'm eating an apple.", vi: "Tôi ăn một quả táo.", why: "der Apfel → Akkusativ: einen" },
+      { q: "Ich trinke ___ Milch.", opts: ["eine","einen","ein","der"], a: "eine", en: "I'm drinking a (glass of) milk.", vi: "Tôi uống sữa.", why: "die Milch → không đổi" },
+      { q: "Ich mag ___ Fisch.", opts: ["keinen","kein","keine","nicht"], a: "keinen", en: "I don't like fish.", vi: "Tôi không thích cá.", why: "der Fisch → keinen" },
+      { q: "Er ___ gern Nudeln.", opts: ["isst","esst","esse","essen"], a: "isst", en: "He likes eating pasta.", vi: "Anh ấy thích ăn mì Ý.", why: "essen: er isst" },
+      { q: "___ du Kaffee?", opts: ["Magst","Mögst","Mag","Mögen"], a: "Magst", en: "Do you like coffee?", vi: "Bạn thích cà phê không?" },
+      { q: "Ich habe ___.", opts: ["Durst","durstig","Trinken","Wasser"], a: "Durst", en: "I'm thirsty.", vi: "Tôi khát.", why: "Ich habe Durst / Hunger" },
+      { ask: "Trước khi ăn, người Đức nói?", q: "🍽️", opts: ["Guten Appetit!","Gute Nacht!","Prost!","Tschüss!"], a: "Guten Appetit!" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

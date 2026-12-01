@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 13: Đi chợ & mua sắm</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 13,
+  title: { vi: "Đi chợ & mua sắm", de: "Einkaufen", en: "Shopping for groceries" },
+  goals: [
+    "Nói số lượng: <i>ein Kilo Tomaten, eine Flasche Milch</i>",
+    "Hỏi giá, hỏi chỗ để hàng, trả tiền ở quầy",
+    "Chia <b>nehmen</b> (du nimmst) và <b>brauchen</b>",
+    "Phân biệt <b>kein</b> và <b>nicht</b>"
+  ],
+  sections: [
+    { type: "vocab", title: "Cửa hàng & số lượng · Geschäfte und Mengen", short: "Từ vựng",
+      items: [
+        ["der Supermarkt","đe-a du-pơ-mác-t","the supermarket","siêu thị"],["der Markt","đe-a mác-t","the market","chợ"],
+        ["die Bäckerei","đi be-cơ-rai","the bakery","tiệm bánh mì"],["die Kasse","đi ca-sờ","the checkout","quầy thu ngân"],
+        ["der Preis","đe-a prai-s","the price","giá"],["das Angebot","đas an-gờ-bốt","the special offer","hàng khuyến mãi"],
+        ["das Kilo","đas ki-lô","the kilo","ký, cân"],["das Gramm","đas gram","the gram","gam"],
+        ["der Liter","đe-a li-tơ","the litre","lít"],["die Flasche","đi phla-sờ","the bottle","chai"],
+        ["die Packung","đi pa-cung","the pack","gói, hộp"],["die Dose","đi đô-zờ","the can / tin","lon, hộp thiếc"],
+        ["das Stück","đas shtuýk","the piece","cái, miếng"],["die Tüte","đi tuy-tờ","the bag","túi"]
+      ] },
+    { type: "vocab", title: "Mẫu câu · Beim Einkaufen", short: "Mẫu câu",
+      items: [
+        ["Was kostet ein Kilo Tomaten?","vas cós-tớt ain ki-lô tô-ma-tần","How much is a kilo of tomatoes?","Một ký cà chua giá bao nhiêu?"],
+        ["Ich nehme 500 Gramm Käse.","ích nê-mờ phuynf-hun-đớt gram kê-zờ","I'll take 500 grams of cheese.","Tôi lấy 500 gam phô mai."],
+        ["Ich brauche eine Flasche Milch.","ích brau-khờ ai-nờ phla-sờ mil-ích","I need a bottle of milk.","Tôi cần một chai sữa."],
+        ["Wo finde ich Reis?","vô phin-đờ ích rai-s","Where can I find rice?","Gạo để ở đâu ạ?"],
+        ["Haben Sie Bananen?","ha-bần zi ba-na-nần","Do you have bananas?","Có chuối không ạ?"],
+        ["Das ist zu teuer.","đas ist tsu toi-ơ","That's too expensive.","Đắt quá."],
+        ["Sonst noch etwas?","zonst nokh ét-vas","Anything else?","Còn gì nữa không ạ?"],
+        ["Brauchen Sie eine Tüte?","brau-khần zi ai-nờ tuy-tờ","Do you need a bag?","Anh/chị cần túi không?"],
+        ["Bar oder mit Karte?","ba ô-đơ mít ca-tờ","Cash or card?","Tiền mặt hay thẻ?"],
+        ["Kann ich mit Karte zahlen?","can ích mít ca-tờ tsa-lần","Can I pay by card?","Tôi trả bằng thẻ được không?"]
+      ] },
+    { type: "grammar", title: "Số lượng · không cần \"of\"", short: "Số lượng",
+      html: `<p>Trong tiếng Đức, <b>số lượng + danh từ</b> đứng sát nhau, không cần từ nối.</p>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th><th class="col-vi">🇻🇳</th></tr>
+        <tr><td class="say" data-say="ein Kilo Äpfel">ein Kilo Äpfel</td><td class="col-en">a kilo <b>of</b> apples</td><td class="col-vi">một ký táo</td></tr>
+        <tr><td class="say" data-say="eine Flasche Wasser">eine Flasche Wasser</td><td class="col-en">a bottle <b>of</b> water</td><td class="col-vi">một chai nước</td></tr>
+        <tr><td class="say" data-say="zwei Packungen Nudeln">zwei Packung<b>en</b> Nudeln</td><td class="col-en">two packs <b>of</b> pasta</td><td class="col-vi">hai gói mì</td></tr>
+        <tr><td class="say" data-say="drei Stück Kuchen">drei Stück Kuchen</td><td class="col-en">three pieces <b>of</b> cake</td><td class="col-vi">ba miếng bánh</td></tr></table>
+      <div class="box">💡 Giống tiếng Việt: \"một ký táo\" chứ không phải \"một ký của táo\". <i>Kilo, Gramm, Liter, Stück</i> giữ nguyên ở số nhiều: <i>zwei Kilo</i>, không nói \"zwei Kilos\".</div>
+      <h3 style="margin:16px 0 6px">nehmen (lấy) · e → i</h3>
+      <table class="tbl"><tr><td>ich nehme</td><td class="say" data-say="du nimmst">du <b>nimmst</b> ⚠️</td><td class="say" data-say="er nimmt">er <b>nimmt</b> ⚠️</td><td>wir nehmen</td><td>ihr nehmt</td><td>sie nehmen</td></tr></table>
+      <h3 style="margin:16px 0 6px">kein hay nicht?</h3>
+      <table class="tbl"><tr><th>Phủ định</th><th>Dùng khi</th><th>Ví dụ</th></tr>
+        <tr><td><b>kein</b></td><td>danh từ có <i>ein</i> hoặc không có mạo từ</td><td class="say" data-say="Ich habe keine Tüte. Ich brauche keinen Reis.">Ich habe <b>keine</b> Tüte. Ich brauche <b>keinen</b> Reis.</td></tr>
+        <tr><td><b>nicht</b></td><td>động từ, tính từ, danh từ có der/die/das</td><td class="say" data-say="Das ist nicht teuer. Ich kaufe den Käse nicht.">Das ist <b>nicht</b> teuer. Ich kaufe den Käse <b>nicht</b>.</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i>I have <b>no</b> bag / I do<b>n't</b> have a bag</i>: cũng có hai cách, \"no\" ≈ kein, \"not\" ≈ nicht.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Chỉ một từ \"không\" cho mọi trường hợp.</div>
+      </div>` },
+    { type: "dialog", title: "Hội thoại · Auf dem Markt", short: "Hội thoại",
+      intro: "Nam đi chợ thứ Bảy.",
+      lines: [
+        ["Verkäuferin","Guten Morgen! Was darf es sein?","Good morning! What can I get you?","Chào buổi sáng! Anh mua gì ạ?"],
+        ["Nam","Guten Morgen! Was kosten die Tomaten?","Good morning! How much are the tomatoes?","Chào chị! Cà chua bao nhiêu tiền?"],
+        ["Verkäuferin","Ein Kilo kostet drei Euro.","A kilo costs three euros.","Một ký ba euro."],
+        ["Nam","Dann nehme ich ein Kilo Tomaten und sechs Äpfel.","Then I'll take a kilo of tomatoes and six apples.","Vậy cho tôi một ký cà chua và sáu quả táo."],
+        ["Verkäuferin","Sonst noch etwas?","Anything else?","Còn gì nữa không ạ?"],
+        ["Nam","Haben Sie Bananen?","Do you have bananas?","Chị có chuối không?"],
+        ["Verkäuferin","Nein, leider keine Bananen. Das macht sechs Euro zwanzig.","No, unfortunately no bananas. That's 6.20 euros.","Không, tiếc là hết chuối rồi. Tổng cộng 6,20 euro."],
+        ["Nam","Kann ich mit Karte zahlen?","Can I pay by card?","Tôi trả bằng thẻ được không?"],
+        ["Verkäuferin","Nein, nur bar, bitte.","No, only cash, please.","Không, chỉ nhận tiền mặt thôi."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["article", "meaning", "listen", "reverse"],
+    custom: [
+      { q: "Du ___ den Käse.", opts: ["nimmst","nehmst","nimmt","nehmen"], a: "nimmst", en: "You take the cheese.", vi: "Bạn lấy phô mai.", why: "nehmen: du nimmst" },
+      { q: "Ich kaufe zwei ___ Äpfel.", opts: ["Kilo","Kilos","Kiloen","Kilo von"], a: "Kilo", en: "I buy two kilos of apples.", vi: "Tôi mua hai ký táo.", why: "Kilo không đổi ở số nhiều" },
+      { q: "Das ist ___ teuer.", opts: ["nicht","kein","keine","nein"], a: "nicht", en: "That's not expensive.", vi: "Cái đó không đắt.", why: "Phủ định tính từ → nicht" },
+      { q: "Ich habe ___ Tüte.", opts: ["keine","nicht","kein","keinen"], a: "keine", en: "I don't have a bag.", vi: "Tôi không có túi.", why: "die Tüte → keine" },
+      { q: "Ich brauche ___ Reis.", opts: ["keinen","kein","keine","nicht"], a: "keinen", en: "I don't need rice.", vi: "Tôi không cần gạo.", why: "der Reis → Akkusativ: keinen" },
+      { ask: "Thu ngân hỏi \"Bar oder mit Karte?\"", q: "Bar oder mit Karte?", opts: ["Tiền mặt hay thẻ?","Cần túi không?","Còn gì nữa không?","Có hóa đơn không?"], a: "Tiền mặt hay thẻ?", say: "Bar oder mit Karte?" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

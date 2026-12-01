@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 14: Một ngày của tôi & động từ tách</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 14,
+  title: { vi: "Một ngày của tôi & động từ tách", de: "Mein Tag", en: "My day & separable verbs" },
+  goals: [
+    "Kể các việc trong một ngày theo thứ tự thời gian",
+    "Dùng <b>động từ tách</b>: <i>aufstehen → Ich stehe um 7 Uhr auf</i>",
+    "Dùng từ nối thời gian: <b>zuerst, dann, danach, später</b>",
+    "Chia <b>schlafen</b> (du schläfst) và <b>fernsehen</b> (du siehst fern)"
+  ],
+  sections: [
+    { type: "vocab", title: "Động từ tách · trennbare Verben", short: "Động từ tách",
+      intro: "Phần đầu (<b>auf-, an-, ein-, fern-</b>…) tách ra và chạy về <b>cuối câu</b>. Trọng âm luôn ở phần đầu này.",
+      items: [
+        ["aufstehen","auf-shtê-ần","to get up","thức dậy","Ich stehe auf."],
+        ["anfangen","an-phang-ần","to start","bắt đầu","Der Kurs fängt an. (a → ä)"],
+        ["einkaufen","ain-cau-phần","to go shopping","đi mua đồ","Ich kaufe ein."],
+        ["fernsehen","phẹc-n-zê-ần","to watch TV","xem TV","Ich sehe fern. (du siehst fern)"],
+        ["aufräumen","auf-roi-mần","to tidy up","dọn dẹp","Ich räume auf."],
+        ["anrufen","an-ru-phần","to call (on the phone)","gọi điện","Ich rufe Mama an."],
+        ["mitkommen","mít-co-mần","to come along","đi cùng","Kommst du mit?"],
+        ["zurückkommen","tsu-ruýk-co-mần","to come back","quay về","Ich komme um 6 zurück."]
+      ] },
+    { type: "vocab", title: "Hoạt động & thời gian · Alltag", short: "Hoạt động",
+      items: [
+        ["duschen","đu-shần","to shower","tắm vòi sen"],["frühstücken","phruy-shtuy-cần","to have breakfast","ăn sáng"],
+        ["zur Arbeit fahren","tsu-a a-bai-t pha-rần","to go to work (by vehicle)","đi làm"],
+        ["kochen","co-khần","to cook","nấu ăn"],["schlafen","sla-phần","to sleep","ngủ","du schläfst, er schläft"],
+        ["ins Bett gehen","ins bét ghê-ần","to go to bed","đi ngủ"],
+        ["morgens","mo-gần-s","in the morning(s)","buổi sáng"],["mittags","mi-tác-s","at noon","buổi trưa"],
+        ["nachmittags","nakh-mi-tác-s","in the afternoon","buổi chiều"],["abends","a-bần-s","in the evening","buổi tối"],
+        ["zuerst","tsu-e-st","first","đầu tiên"],["dann","đan","then","sau đó"],
+        ["danach","đa-nakh","after that","sau đó nữa"],["später","shpê-tơ","later","lát nữa, muộn hơn"]
+      ] },
+    { type: "grammar", title: "Động từ tách & vị trí trong câu", short: "Ngữ pháp",
+      html: `<p>Động từ chia (phần chính) đứng ở <b>vị trí 2</b>, phần tách rời chạy về <b>cuối câu</b>, tạo thành một cái \"khung\" ôm lấy cả câu.</p>
+      <table class="tbl"><tr><th>1</th><th>2 (động từ)</th><th>…</th><th>Cuối</th></tr>
+        <tr><td>Ich</td><td><b>stehe</b></td><td>um sieben Uhr</td><td><b>auf</b>.</td></tr>
+        <tr><td>Der Kurs</td><td><b>fängt</b></td><td>um neun Uhr</td><td><b>an</b>.</td></tr>
+        <tr><td>Abends</td><td><b>sehe</b></td><td>ich</td><td><b>fern</b>.</td></tr>
+        <tr><td>Wann</td><td><b>rufst</b></td><td>du Mama</td><td><b>an</b>?</td></tr></table>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4>Phrasal verbs cũng có phần tách: <i>I <b>get</b> up / I <b>call</b> my mom <b>up</b></i>. Tiếng Đức làm việc này <b>luôn luôn</b>, và phần tách luôn đứng cuối câu.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4>Không có. Mẹo: đọc hết câu tiếng Đức mới đoán nghĩa, vì phần quan trọng có thể nằm ở cuối!</div>
+      </div>
+      <div class="box">💡 <b>an</b>rufen ≠ rufen: <i>rufen</i> = gọi to, <i>anrufen</i> = gọi điện thoại. Phần tách thường đổi nghĩa động từ.</div>
+      <div class="box">💡 Bắt đầu câu bằng thời gian thì động từ vẫn ở vị trí 2, chủ ngữ lùi ra sau: <i data-say="Um sieben Uhr stehe ich auf. Dann dusche ich." style="cursor:pointer">Um sieben Uhr <b>stehe</b> ich auf. Dann <b>dusche</b> ich. 🔊</i> Bài 15 sẽ học kỹ quy tắc này.</div>` },
+    { type: "dialog", title: "Bài đọc · Mein Tag", short: "Một ngày của Nam",
+      intro: "Nam kể về một ngày bình thường. Nghe từng câu và chú ý phần tách rời ở cuối câu.",
+      lines: [
+        ["Nam","Ich stehe um halb sieben auf.","I get up at half past six.","Tôi dậy lúc sáu rưỡi."],
+        ["Nam","Zuerst dusche ich, dann frühstücke ich.","First I shower, then I have breakfast.","Đầu tiên tôi tắm, sau đó ăn sáng."],
+        ["Nam","Um acht Uhr fahre ich zur Arbeit.","At eight o'clock I go to work.","Tám giờ tôi đi làm."],
+        ["Nam","Die Arbeit fängt um halb neun an.","Work starts at half past eight.","Công việc bắt đầu lúc tám rưỡi."],
+        ["Nam","Nachmittags kaufe ich ein.","In the afternoon I go shopping.","Buổi chiều tôi đi mua đồ."],
+        ["Nam","Abends koche ich und rufe meine Mutter an.","In the evening I cook and call my mother.","Buổi tối tôi nấu ăn và gọi điện cho mẹ."],
+        ["Nam","Danach sehe ich ein bisschen fern.","After that I watch a bit of TV.","Sau đó tôi xem TV một chút."],
+        ["Nam","Um elf Uhr gehe ich ins Bett.","At eleven o'clock I go to bed.","Mười một giờ tôi đi ngủ."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { ask: "Sắp xếp đúng: ich / um 7 Uhr / aufstehen", q: "→ ?", opts: ["Ich stehe um 7 Uhr auf.","Ich aufstehe um 7 Uhr.","Ich stehe auf um 7 Uhr.","Um 7 Uhr ich stehe auf."], a: "Ich stehe um 7 Uhr auf.", say: "Ich stehe um sieben Uhr auf." },
+      { q: "Der Film ___ um 20 Uhr ___.", opts: ["fängt … an","anfängt … –","fangt … an","fängt … auf"], a: "fängt … an", say: "Der Film fängt um zwanzig Uhr an.", en: "The film starts at 8 pm.", vi: "Phim bắt đầu lúc 20 giờ." },
+      { q: "Abends ___ ich fern.", opts: ["sehe","fernsehe","siehst","sehen"], a: "sehe", en: "In the evening I watch TV.", vi: "Buổi tối tôi xem TV." },
+      { q: "Wann ___ du deine Mutter an?", opts: ["rufst","anrufst","ruft","rufen"], a: "rufst", en: "When do you call your mother?", vi: "Khi nào bạn gọi cho mẹ?" },
+      { q: "Er ___ bis zehn Uhr.", opts: ["schläft","schlaft","schläfst","schlafen"], a: "schläft", en: "He sleeps until ten.", vi: "Anh ấy ngủ đến mười giờ.", why: "schlafen: a → ä ở er" },
+      { ask: "Câu nào đúng?", q: "Then I cook.", opts: ["Dann koche ich.","Dann ich koche.","Ich dann koche.","Koche dann ich."], a: "Dann koche ich.", say: "Dann koche ich.", why: "Động từ luôn ở vị trí 2" },
+      { ask: "\"einkaufen\" nghĩa là?", q: "einkaufen", opts: ["đi mua đồ","bán hàng","trả tiền","dọn dẹp"], a: "đi mua đồ", say: "einkaufen" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

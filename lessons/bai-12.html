@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 12: Ở quán cà phê & nhà hàng</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script src="../assets/lessons.js"></script>
+<script>
+window.LESSON = {
+  num: 12,
+  title: { vi: "Ở quán cà phê & nhà hàng", de: "Im Café und im Restaurant", en: "At the café & restaurant" },
+  goals: [
+    "Đặt bàn, gọi món, hỏi gợi ý và thanh toán",
+    "Dùng <b>möchten</b> và <b>Ich hätte gern…</b> để gọi món lịch sự",
+    "Hiểu câu hỏi của bồi bàn: <i>Was darf es sein? Zusammen oder getrennt?</i>",
+    "Biết cách để lại tiền tip theo kiểu Đức"
+  ],
+  sections: [
+    { type: "vocab", title: "Ở nhà hàng · Im Restaurant", short: "Từ vựng",
+      items: [
+        ["die Speisekarte","đi shpai-zờ-ca-tờ","the menu","thực đơn"],["die Rechnung","đi réch-nung","the bill","hóa đơn"],
+        ["die Vorspeise","đi pho-a-shpai-zờ","the starter","món khai vị"],["das Hauptgericht","đas haup-t-gờ-rích-t","the main course","món chính"],
+        ["der Nachtisch","đe-a nakh-tít-sh","the dessert","món tráng miệng"],["die Suppe","đi zu-pờ","the soup","món súp"],
+        ["das Glas","đas glas","the glass","cái ly"],["die Tasse","đi ta-sờ","the cup","cái tách"],
+        ["der Teller","đe-a te-lơ","the plate","cái đĩa"],["der Kellner","đe-a ken-nơ","the waiter","bồi bàn"],
+        ["das Trinkgeld","đas tringk-ghelt","the tip","tiền tip","Nghĩa đen: tiền uống"]
+      ] },
+    { type: "vocab", title: "Khách nói · Der Gast", short: "Khách nói",
+      items: [
+        ["Haben Sie einen Tisch für zwei Personen?","ha-bần zi ai-nần tít-sh phuya tsvai pe-zô-nần","Do you have a table for two?","Có bàn cho hai người không ạ?"],
+        ["Die Speisekarte, bitte.","đi shpai-zờ-ca-tờ, bi-tờ","The menu, please.","Cho tôi xem thực đơn."],
+        ["Ich hätte gern einen Kaffee.","ích he-tờ ghéc-n ai-nần ca-phê","I'd like a coffee.","Cho tôi một cà phê.","Cách gọi món lịch sự nhất"],
+        ["Ich möchte die Suppe, bitte.","ích mớch-tờ đi zu-pờ bi-tờ","I'd like the soup, please.","Cho tôi món súp."],
+        ["Was empfehlen Sie?","vas em-pphê-lần zi","What do you recommend?","Anh/chị gợi ý món gì?"],
+        ["Ohne Fleisch, bitte.","ô-nờ phlai-sh bi-tờ","Without meat, please.","Không thịt nhé."],
+        ["Zahlen, bitte!","tsa-lần bi-tờ","The bill, please!","Tính tiền!","Nghĩa đen: trả tiền"],
+        ["Stimmt so.","shtimt dô","Keep the change.","Khỏi thối lại."]
+      ] },
+    { type: "vocab", title: "Bồi bàn nói · Der Kellner", short: "Bồi bàn nói",
+      items: [
+        ["Was darf es sein?","vas đác es zai-n","What can I get you?","Quý khách dùng gì ạ?"],
+        ["Was möchten Sie trinken?","vas mớch-tần zi tring-kần","What would you like to drink?","Quý khách uống gì ạ?"],
+        ["Noch etwas?","nokh ét-vas","Anything else?","Còn gì nữa không ạ?"],
+        ["Nein, danke. Das ist alles.","nai-n đan-kờ. đas ist a-lần-s","No, thanks. That's all.","Không, cảm ơn. Vậy thôi."],
+        ["Zusammen oder getrennt?","tsu-da-mần ô-đơ gờ-trent","Together or separately?","Trả chung hay riêng ạ?"],
+        ["Das macht achtzehn Euro fünfzig.","đas makht akht-tsên oi-rô phuynf-tsích","That's 18.50 euros.","Tổng cộng 18,50 euro."]
+      ] },
+    { type: "grammar", title: "Gọi món lịch sự · möchten & hätte gern", short: "möchten",
+      html: `<p><b>möchten</b> = 🇬🇧 <i>would like</i>. Lịch sự hơn <i>wollen</i> (muốn). Theo sau là Akkusativ (Bài 11).</p>
+      <table class="tbl"><tr><th>🇩🇪</th><th class="col-en">🇬🇧</th></tr>
+        <tr><td class="say" data-say="ich möchte">ich möchte</td><td class="col-en">I would like</td></tr>
+        <tr><td class="say" data-say="du möchtest">du möchtest</td><td class="col-en">you would like</td></tr>
+        <tr><td class="say" data-say="er möchte">er / sie / es möchte ⚠️</td><td class="col-en">he/she would like</td></tr>
+        <tr><td class="say" data-say="wir möchten">wir möchten</td><td class="col-en">we would like</td></tr>
+        <tr><td class="say" data-say="ihr möchtet">ihr möchtet</td><td class="col-en">you (all) would like</td></tr>
+        <tr><td class="say" data-say="Sie möchten">sie / Sie möchten</td><td class="col-en">they / you would like</td></tr></table>
+      <div class="box">⚠️ <b>ich</b> và <b>er</b> giống nhau: <i>möchte</i>, không có -t.</div>
+      <div class="cmp">
+        <div><h4>Gọi món kiểu 1</h4><i data-say="Ich möchte einen Tee." style="cursor:pointer">Ich möchte einen Tee. 🔊</i></div>
+        <div><h4>Gọi món kiểu 2 (lịch sự nhất)</h4><i data-say="Ich hätte gern einen Tee." style="cursor:pointer">Ich hätte gern einen Tee. 🔊</i> Học thuộc cả cụm.</div>
+        <div><h4>Gọi món kiểu 3 (ngắn gọn)</h4><i data-say="Einen Tee, bitte." style="cursor:pointer">Einen Tee, bitte. 🔊</i></div>
+      </div>
+      <div class="cmp">
+        <div><h4>🇬🇧 English</h4><i>I'd like a tea</i> = Ich hätte gern einen Tee.</div>
+        <div><h4>🇻🇳 Tiếng Việt</h4><i>Cho tôi một trà</i>. Tiếng Đức không có cấu trúc \"cho tôi\", phải dùng möchten / hätte gern.</div>
+      </div>
+      <div class="box">💡 <b>Văn hóa tip ở Đức:</b> trả tiền trực tiếp cho bồi bàn tại bàn và nói luôn số tiền bạn muốn trả (đã gồm tip), thường làm tròn thêm khoảng 5–10%. Ví dụ hóa đơn 18,50 € thì nói <i data-say="Zwanzig Euro, bitte. Stimmt so." style="cursor:pointer">„Zwanzig, bitte.“ 🔊</i> hoặc đưa 20 € và nói <i>„Stimmt so.“</i></div>` },
+    { type: "dialog", title: "Hội thoại · Im Restaurant", short: "Hội thoại",
+      intro: "Nam và Anna đi ăn tối ở một nhà hàng ở Berlin.",
+      lines: [
+        ["Nam","Guten Abend! Haben Sie einen Tisch für zwei Personen?","Good evening! Do you have a table for two?","Chào buổi tối! Còn bàn cho hai người không ạ?"],
+        ["Kellner","Ja, hier am Fenster. Die Speisekarte, bitte. Was möchten Sie trinken?","Yes, here by the window. Here's the menu. What would you like to drink?","Có, bàn cạnh cửa sổ đây. Thực đơn đây ạ. Quý khách uống gì?"],
+        ["Anna","Ich hätte gern ein Wasser. Und was empfehlen Sie?","I'd like a water. And what do you recommend?","Cho tôi một chai nước. Anh gợi ý món gì?"],
+        ["Kellner","Das Schnitzel ist sehr gut. Und die Tomatensuppe.","The schnitzel is very good. And the tomato soup.","Món Schnitzel rất ngon. Còn có súp cà chua."],
+        ["Nam","Dann nehme ich das Schnitzel und einen Saft.","Then I'll take the schnitzel and a juice.","Vậy tôi lấy Schnitzel và một ly nước ép."],
+        ["Anna","Für mich die Suppe, bitte. Ohne Brot.","The soup for me, please. Without bread.","Cho tôi món súp. Không lấy bánh mì."],
+        ["Nam","… Zahlen, bitte!","… The bill, please!","… Tính tiền!"],
+        ["Kellner","Zusammen oder getrennt?","Together or separately?","Trả chung hay riêng ạ?"],
+        ["Nam","Zusammen. … Achtundzwanzig Euro? Dreißig, bitte. Stimmt so.","Together. … Twenty-eight euros? Thirty, please. Keep the change.","Chung. … 28 euro à? Đây 30, khỏi thối."]
+      ] }
+  ],
+  quiz: {
+    count: 15,
+    kinds: ["meaning", "listen", "reverse"],
+    custom: [
+      { q: "Ich ___ gern einen Kaffee.", opts: ["hätte","habe","hat","möchte"], a: "hätte", en: "I'd like a coffee.", vi: "Cho tôi một cà phê.", why: "Cụm cố định: Ich hätte gern…" },
+      { q: "Er ___ einen Tee.", opts: ["möchte","möchtet","möchtest","möchten"], a: "möchte", en: "He'd like a tea.", vi: "Anh ấy muốn một trà.", why: "er möchte (không có -t)" },
+      { q: "Was ___ Sie trinken?", opts: ["möchten","möchte","möchtest","möchtet"], a: "möchten", en: "What would you like to drink?", vi: "Quý khách uống gì?" },
+      { ask: "Bồi bàn hỏi \"Zusammen oder getrennt?\". Họ hỏi gì?", q: "Zusammen oder getrennt?", opts: ["Trả chung hay riêng?","Ăn ở đây hay mang về?","Nóng hay lạnh?","Một hay hai người?"], a: "Trả chung hay riêng?", say: "Zusammen oder getrennt?" },
+      { ask: "Bạn muốn tính tiền. Bạn nói gì?", q: "💶", opts: ["Zahlen, bitte!","Guten Appetit!","Noch etwas?","Was darf es sein?"], a: "Zahlen, bitte!" },
+      { ask: "Hóa đơn 9,20 €, bạn đưa 10 € và không cần tiền thối. Bạn nói?", q: "10 €", opts: ["Stimmt so.","Das ist alles.","Getrennt, bitte.","Noch etwas?"], a: "Stimmt so." },
+      { ask: "\"der Nachtisch\" là gì?", q: "der Nachtisch", opts: ["món tráng miệng","bàn ăn tối","món khai vị","bữa khuya"], a: "món tráng miệng", say: "der Nachtisch" }
+    ]
+  }
+};
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
