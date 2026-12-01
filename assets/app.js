@@ -255,14 +255,23 @@
         <h1>📓 Sổ tay học tiếng Đức</h1>
         <p class="tri">Học từ con số 0, mỗi bài một trang, có đối chiếu <span class="en noflag">🇬🇧 tiếng Anh</span> và <span class="vi noflag">🇻🇳 tiếng Việt</span>.</p>
       </div>
-      <div class="lessons">${LIST.map(x => {
-        const b = store.get("best-" + x.num, null);
-        return `<a class="lcard" href="lessons/${x.file}"><div class="num">${x.num}</div>
-          <div><div class="t">${esc(x.vi)}</div><div class="s">🇩🇪 ${esc(x.de)} · <span class="en noflag">🇬🇧 ${esc(x.en)}</span></div></div>
-          <span class="badge ${b >= 70 ? "done" : ""}">${b == null ? "Chưa học" : b >= 70 ? "✓ " + b + "%" : b + "%"}</span></a>`;
-      }).join("")}
-        <div class="lcard soon"><div class="num">${LIST.length + 1}</div><div><div class="t">Bài tiếp theo…</div><div class="s">Sẽ được thêm vào đây</div></div><span class="badge">Sắp có</span></div>
+      <div class="quick">
+        <a class="qcard" href="lich-hoc-a1.html"><b>📅 Lịch học A1</b><span>91 ngày · checklist từng ngày</span></a>
+        <a class="qcard" href="https://phihung0131.github.io/hoc-tieng-duc/anki/tieng-duc-a1.apkg"><b>🃏 Bộ thẻ Anki A1</b><span>Tải file .apkg · hướng dẫn trong Lịch học</span></a>
       </div>
+      ${[1, 2, 3].map(m => {
+        const ls = LIST.filter(x => (x.month || 1) === m);
+        if (!ls.length) return "";
+        const titles = { 1: "Tháng 1 · Nền tảng", 2: "Tháng 2 · Cuộc sống hằng ngày", 3: "Tháng 3 · Thành phố, sức khỏe & quá khứ" };
+        const done = ls.filter(x => store.get("best-" + x.num, 0) >= 70).length;
+        return `<h2 class="mhead">A1 · ${titles[m]} <span class="muted">${done}/${ls.length}</span></h2><div class="lessons">${ls.map(x => {
+          const b = store.get("best-" + x.num, null);
+          return `<a class="lcard" href="lessons/${x.file}"><div class="num">${x.num}</div>
+            <div><div class="t">${esc(x.vi)}</div><div class="s">🇩🇪 ${esc(x.de)} · <span class="en noflag">🇬🇧 ${esc(x.en)}</span></div></div>
+            <span class="badge ${b >= 70 ? "done" : ""}">${b == null ? "Chưa học" : b >= 70 ? "✓ " + b + "%" : b + "%"}</span></a>`;
+        }).join("")}</div>`;
+      }).join("")}
+      <div class="lessons"><div class="lcard soon"><div class="num">A2</div><div><div class="t">Giai đoạn A2</div><div class="s">Sẽ được thêm sau khi xong A1</div></div><span class="badge">Sắp có</span></div></div>
       <section class="sec how"><h2><span class="n">?</span>Cách dùng sổ tay</h2><ul>
         <li>🔊 Chạm vào bất kỳ chữ tiếng Đức nào để nghe phát âm. Chạm vào dòng 🇬🇧 để nghe tiếng Anh.</li>
         <li>🙈 Bấm <b>EN</b> / <b>VI</b> trên thanh trên cùng để ẩn bản dịch và tự kiểm tra trí nhớ.</li>
@@ -274,6 +283,124 @@
     bindTop();
   }
 
+  /* ---------- trang lịch học (checklist từng ngày) ---------- */
+  function renderSchedule() {
+    const S = window.SCHEDULE, lv = S.level, KEY = "chk-" + lv;
+    const DAY = 864e5;
+    const isoToday = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+    let start = store.get("start-" + lv, null);
+    if (!start) { start = isoToday(); store.set("start-" + lv, start); }
+    let chk = store.get(KEY, {});
+    const allDays = S.weeks.flatMap(w => w.days);
+    const total = allDays.reduce((s, d) => s + d.items.length, 0);
+    const WD = ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"];
+    const dateOf = n => new Date(Date.parse(start + "T00:00:00") + (n - 1) * DAY);
+    const fmt = dt => `${WD[dt.getDay()]}, ${String(dt.getDate()).padStart(2, "0")}/${String(dt.getMonth() + 1).padStart(2, "0")}`;
+    const todayN = () => Math.floor((Date.parse(isoToday() + "T00:00:00") - Date.parse(start + "T00:00:00")) / DAY) + 1;
+    const doneIn = d => d.items.filter((_, i) => chk[d.d + "-" + i]).length;
+
+    const guide = `
+      <details class="sec gd" open><summary><h2><span class="n">1</span>Mỗi ngày học như thế nào? (75 phút)</h2></summary>
+        <p>Ngày thường học <b>khoảng 75 phút</b>. Ngày 6 và 7 của mỗi tuần là <b>buổi dài (~2 giờ)</b>, nên chọn ngày bắt đầu là thứ Hai để hai buổi này rơi vào cuối tuần.</p>
+        <ol class="steps">
+          <li><b>10 phút Anki</b>, luôn làm đầu tiên: ôn thẻ đến hạn trước, rồi học thẻ mới của bài đang học.</li>
+          <li><b>25–30 phút bài mới trong sổ tay</b>: chạm nghe <i>mọi</i> từ, đọc to theo. Lần 2 bấm nút <b>VI</b> để che nghĩa và tự kiểm tra.</li>
+          <li><b>15 phút nghe</b>: một tập Nicos Weg A1 (video khoảng 2 phút, kèm bài tập). Xem 2 lần, lần 2 nói nhại theo.</li>
+          <li><b>10–20 phút viết hoặc nói</b>: làm đúng đề trong checklist, viết tay vào một quyển vở riêng.</li>
+        </ol>
+        <div class="box">💡 Bài học 3 ngày: <b>Ngày 1</b> từ vựng → <b>Ngày 2</b> ngữ pháp và hội thoại → <b>Ngày 3</b> luyện tập, viết và nói. Luyện tập phải đạt <b>≥ 70%</b> rồi mới sang bài mới.</div>
+      </details>
+      <details class="sec gd"><summary><h2><span class="n">2</span>Tài liệu cho giai đoạn A1</h2></summary>
+        <table class="tbl"><tr><th>Tài liệu</th><th>Dùng để</th><th>Khi nào</th></tr>
+          <tr><td><b>Sổ tay này</b> (Bài 1–25)</td><td>Tài liệu chính: từ vựng, ngữ pháp, hội thoại, luyện tập</td><td>Mỗi ngày</td></tr>
+          <tr><td><b>Bộ thẻ Anki A1</b></td><td>Nhớ từ lâu dài (thẻ được tạo từ chính các bài trong sổ tay)</td><td>Mỗi ngày, 10 phút</td></tr>
+          <tr><td><a href="https://learngerman.dw.com" target="_blank" rel="noopener"><b>DW – Nicos Weg A1</b></a></td><td>Nghe tình huống thật: 76 tập ngắn, mỗi tập có bài tập. Miễn phí</td><td>Ngày thường, 1 tập/ngày</td></tr>
+          <tr><td><a href="https://www.youtube.com/@EasyGerman" target="_blank" rel="noopener"><b>Easy German</b></a> (YouTube)</td><td>Phỏng vấn người Đức trên phố, có phụ đề Đức + Anh</td><td>Chủ nhật</td></tr>
+          <tr><td><a href="https://www.goethe.de/ins/vn/de/m/sta/hcm/prf/gzsd1/ueb.html" target="_blank" rel="noopener"><b>Đề thi thử Goethe A1</b></a> (Übungssatz 01, 02)</td><td>Thi thử đúng định dạng, có file nghe và đáp án</td><td>Tuần 13</td></tr>
+          <tr><td>Giáo trình Menschen A1 / Netzwerk neu A1 <i>(không bắt buộc)</i></td><td>Làm thêm bài tập cùng chủ đề</td><td>Buổi dài</td></tr>
+        </table>
+      </details>
+      <details class="sec gd"><summary><h2><span class="n">3</span>Cài bộ thẻ Anki</h2></summary>
+        <ol class="steps">
+          <li>Cài <b>Anki</b> trên máy tính (miễn phí, apps.ankiweb.net) hoặc <b>AnkiDroid</b> trên Android (miễn phí). iPhone dùng AnkiMobile (trả phí).</li>
+          <li>Tải file <a href="https://phihung0131.github.io/hoc-tieng-duc/anki/tieng-duc-a1.apkg"><b>tieng-duc-a1.apkg</b></a> rồi mở bằng Anki (File → Import).</li>
+          <li>Bộ thẻ chia thành các deck con <b>Bài 01 … Bài 25</b>. Mỗi từ có 2 thẻ: Đức → nghĩa và nghĩa → Đức. Thẻ tự đọc tiếng Đức nếu máy có giọng Deutsch.</li>
+          <li>Chỉ học deck con của bài <b>đang học</b>, không học trước. Đặt <b>New cards/day = 20</b>.</li>
+          <li>Bấm <b>Again</b> nếu quên, <b>Good</b> nếu nhớ. Đừng bấm Easy quá nhiều.</li>
+        </ol>
+        <div class="box">⚠️ Nếu bạn mở sổ tay trong khung xem của Claude, nút tải file có thể không hoạt động. Hãy mở bản trên GitHub Pages để tải.</div>
+      </details>
+      <details class="sec gd"><summary><h2><span class="n">4</span>Nếu bị chậm lịch</h2></summary>
+        <ul>
+          <li>Trễ 1–2 ngày: bỏ phần "Nếu có giáo trình" và gộp vào buổi dài cuối tuần.</li>
+          <li>Trễ hơn 1 tuần: bấm <b>Đổi ngày bắt đầu</b> lùi lại, đừng học dồn. Anki thì vẫn làm mỗi ngày.</li>
+          <li>Ngày quá bận: chỉ làm Anki 10 phút. Giữ chuỗi ngày quan trọng hơn học nhiều.</li>
+        </ul>
+      </details>`;
+
+    document.title = "Lịch học " + lv + " · Sổ tay tiếng Đức";
+    document.body.innerHTML = topbar("index.html") + `<main class="wrap">
+      <div class="flag"><i></i><i></i><i></i></div>
+      <div class="kicker">Lộ trình ${lv} · 13 tuần · 91 ngày</div>
+      <h1>📅 Lịch học ${lv} từng ngày</h1>
+      <p class="tri">Đánh dấu từng việc khi làm xong. Tiến độ được lưu trên trình duyệt này.</p>
+      <div class="stats" id="stats"></div>
+      <div class="startrow"><label>Ngày bắt đầu: <input type="date" id="start" value="${start}"></label>
+        <button class="btn sm" id="gotoday">📍 Đến hôm nay</button></div>
+      ${guide}
+      <div id="weeks"></div>
+      <footer>Muốn bắt đầu lại từ đầu? <button class="tg" id="reset">Xóa toàn bộ đánh dấu</button></footer>
+    </main>`;
+    bindTop();
+
+    function stats() {
+      const done = Object.values(chk).filter(Boolean).length;
+      const daysDone = allDays.filter(d => doneIn(d) === d.items.length).length;
+      const t = todayN();
+      $("#stats").innerHTML = `
+        <div><b>${t < 1 ? "Chưa bắt đầu" : t > 91 ? "Đã hết 91 ngày" : "Ngày " + t}</b><span>hôm nay</span></div>
+        <div><b>${daysDone}/91</b><span>ngày hoàn thành</span></div>
+        <div><b>${Math.round(done / total * 100)}%</b><span>${done}/${total} việc</span></div>
+        <div class="bar"><i style="width:${done / total * 100}%"></i></div>`;
+    }
+    function render() {
+      const t = todayN();
+      $("#weeks").innerHTML = S.weeks.map(w => {
+        const cur = w.days.some(d => d.d === t);
+        const wd = w.days.filter(d => doneIn(d) === d.items.length).length;
+        return `<details class="sec week" ${cur ? "open" : ""} id="w${w.w}"><summary><h2><span class="n">T${w.w}</span>${esc(w.title)}</h2>
+          <span class="wmeta">Bài ${w.lessons.join(", ")} · ${wd}/7 ngày ✓</span></summary>
+          ${w.days.map(d => {
+            const dn = doneIn(d), full = dn === d.items.length, mins = d.items.reduce((s, i) => s + i.m, 0);
+            return `<div class="day ${d.d === t ? "today" : ""} ${full ? "full" : ""}" id="d${d.d}">
+              <div class="dh"><div><b>Ngày ${d.d}</b> · <span class="muted">${fmt(dateOf(d.d))}</span>${d.d === t ? ' <span class="badge now">Hôm nay</span>' : ""}<div class="dl">${esc(d.label)}</div></div>
+                <div class="dr">${d.lesson ? `<a class="btn sm" href="lessons/bai-${String(d.lesson).padStart(2, "0")}.html">Mở Bài ${d.lesson} →</a>` : ""}<span class="muted">${dn}/${d.items.length} · ~${mins}′</span></div></div>
+              <ul class="chk">${d.items.map((it, i) => `<li><label><input type="checkbox" data-k="${d.d}-${i}" ${chk[d.d + "-" + i] ? "checked" : ""}><span>${esc(it.t)}</span>${it.m ? `<em>${it.m}′</em>` : ""}</label></li>`).join("")}</ul></div>`;
+          }).join("")}</details>`;
+      }).join("");
+      document.querySelectorAll("[data-k]").forEach(cb => cb.onchange = () => {
+        chk[cb.dataset.k] = cb.checked; if (!cb.checked) delete chk[cb.dataset.k];
+        store.set(KEY, chk);
+        const dayEl = cb.closest(".day"), d = allDays.find(x => "d" + x.d === dayEl.id);
+        const dn = doneIn(d); dayEl.classList.toggle("full", dn === d.items.length);
+        dayEl.querySelector(".dr .muted").textContent = `${dn}/${d.items.length} · ~${d.items.reduce((s, i) => s + i.m, 0)}′`;
+        stats();
+      });
+      stats();
+    }
+    $("#start").onchange = e => { if (e.target.value) { start = e.target.value; store.set("start-" + lv, start); render(); } };
+    $("#gotoday").onclick = () => {
+      const t = Math.min(91, Math.max(1, todayN())), el = $("#d" + t);
+      if (el) { el.closest("details").open = true; el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    };
+    $("#reset").onclick = () => {
+      const b = $("#reset");
+      if (b.dataset.sure) { chk = {}; store.set(KEY, chk); render(); b.textContent = "Đã xóa"; delete b.dataset.sure; }
+      else { b.dataset.sure = 1; b.textContent = "Bấm lần nữa để xác nhận xóa"; }
+    };
+    render();
+  }
+
   window.DT = { speak, stop, store };
-  if (L) renderLesson(); else renderIndex();
+  if (window.SCHEDULE) renderSchedule(); else if (L) renderLesson(); else renderIndex();
 })();
