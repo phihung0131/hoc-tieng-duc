@@ -306,7 +306,7 @@
         <ol class="steps">
           <li><b>10 phút Anki</b>, luôn làm đầu tiên: ôn thẻ đến hạn trước, rồi học thẻ mới của bài đang học.</li>
           <li><b>25–30 phút bài mới trong sổ tay</b>: chạm nghe <i>mọi</i> từ, đọc to theo. Lần 2 bấm nút <b>VI</b> để che nghĩa và tự kiểm tra.</li>
-          <li><b>15 phút nghe</b>: một tập Nicos Weg A1 (video khoảng 2 phút, kèm bài tập). Xem 2 lần, lần 2 nói nhại theo.</li>
+          <li><b>15 phút nghe</b>: <b>2 tuần đầu</b> chơi Sân chơi và nghe lại hội thoại trong sổ tay (chưa xem video tiếng Đức, vì chưa đủ từ để hiểu). <b>Từ tuần 3</b> xem một tập Nicos Weg A1 (video khoảng 2 phút, kèm bài tập): mở bản <b>tiếng Anh</b>, đọc phần Script bên cạnh, xem 2 lần, lần 2 nói nhại theo. Chỉ cần nhận ra vài từ quen là đạt.</li>
           <li><b>10–20 phút viết hoặc nói</b>: làm đúng đề trong checklist, viết tay vào một quyển vở riêng.</li>
         </ol>
         <div class="box">💡 Bài học 3 ngày: <b>Ngày 1</b> từ vựng → <b>Ngày 2</b> ngữ pháp và hội thoại → <b>Ngày 3</b> luyện tập, viết và nói. Luyện tập phải đạt <b>≥ 70%</b> rồi mới sang bài mới.</div>
@@ -315,7 +315,7 @@
         <table class="tbl"><tr><th>Tài liệu</th><th>Dùng để</th><th>Khi nào</th></tr>
           <tr><td><b>Sổ tay này</b> (Bài 1–25)</td><td>Tài liệu chính: từ vựng, ngữ pháp, hội thoại, luyện tập</td><td>Mỗi ngày</td></tr>
           <tr><td><b>Bộ thẻ Anki A1</b></td><td>Nhớ từ lâu dài (thẻ được tạo từ chính các bài trong sổ tay)</td><td>Mỗi ngày, 10 phút</td></tr>
-          <tr><td><a href="https://learngerman.dw.com" target="_blank" rel="noopener"><b>DW – Nicos Weg A1</b></a></td><td>Nghe tình huống thật: 76 tập ngắn, mỗi tập có bài tập. Miễn phí</td><td>Ngày thường, 1 tập/ngày</td></tr>
+          <tr><td><a href="https://learngerman.dw.com/en/nicos-weg/c-36519789" target="_blank" rel="noopener"><b>DW – Nicos Weg A1 (bản tiếng Anh)</b></a></td><td>Nghe tình huống thật: 76 tập ngắn, có Script và bài tập bằng tiếng Anh. DW không có tiếng Việt; nếu trang hiện tiếng khác, vào menu ☰ → Langue/Language → English. Miễn phí</td><td>Từ tuần 3, 1 tập/ngày</td></tr>
           <tr><td><a href="https://www.youtube.com/@EasyGerman" target="_blank" rel="noopener"><b>Easy German</b></a> (YouTube)</td><td>Phỏng vấn người Đức trên phố, có phụ đề Đức + Anh</td><td>Chủ nhật</td></tr>
           <tr><td><a href="https://www.goethe.de/ins/vn/de/m/sta/hcm/prf/gzsd1/ueb.html" target="_blank" rel="noopener"><b>Đề thi thử Goethe A1</b></a> (Übungssatz 01, 02)</td><td>Thi thử đúng định dạng, có file nghe và đáp án</td><td>Tuần 13</td></tr>
           <tr><td>Giáo trình Menschen A1 / Netzwerk neu A1 <i>(không bắt buộc)</i></td><td>Làm thêm bài tập cùng chủ đề</td><td>Buổi dài</td></tr>

@@ -24,7 +24,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 1 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       },
       {
@@ -55,7 +55,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 2 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       },
       {
@@ -86,7 +86,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 3 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       }
      ]
@@ -105,7 +105,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 4 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       },
       {
@@ -136,7 +136,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 5 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       },
       {
@@ -163,7 +163,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 6–7 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 30
       },
       {
@@ -240,7 +240,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 8 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       },
       {
@@ -271,7 +271,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 9 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       }
      ]
@@ -294,7 +294,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 10 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       },
       {
@@ -325,7 +325,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 11 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       }
      ]
@@ -348,7 +348,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 12 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       },
       {
@@ -379,7 +379,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 13 (xem video, làm bài tập đi kèm)",
+       "t": "🎮 Chơi 2 trận ở Sân chơi (games.html) với từ vừa học, rồi nghe lại hội thoại của bài, không nhìn chữ",
        "m": 15
       },
       {
@@ -451,7 +451,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 14 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 1 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -482,7 +482,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 15 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 2 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -513,7 +513,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 16 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 3 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -532,7 +532,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 17 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 4 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -563,7 +563,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 18 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 5 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -590,7 +590,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 19–20 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 6–7 (xem video, làm bài tập đi kèm)",
        "m": 30
       },
       {
@@ -667,7 +667,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 21 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 8 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -698,7 +698,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 22 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 9 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -721,7 +721,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 23 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 10 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -752,7 +752,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 24 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 11 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -775,7 +775,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 25 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 12 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -806,7 +806,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 26 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 13 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -882,7 +882,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 27 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 14 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -913,7 +913,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 28 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 15 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -944,7 +944,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 29 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 16 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -963,7 +963,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 30 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 17 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -994,7 +994,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 31 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 18 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1021,7 +1021,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 32–33 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 19–20 (xem video, làm bài tập đi kèm)",
        "m": 30
       },
       {
@@ -1093,7 +1093,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 34 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 21 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1124,7 +1124,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 35 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 22 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1155,7 +1155,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 36 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 23 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -1174,7 +1174,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 37 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 24 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1205,7 +1205,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 38 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 25 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1232,7 +1232,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 39–40 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 26–27 (xem video, làm bài tập đi kèm)",
        "m": 30
       },
       {
@@ -1304,7 +1304,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 41 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 28 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1335,7 +1335,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 42 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 29 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1366,7 +1366,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 43 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 30 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -1385,7 +1385,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 44 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 31 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1416,7 +1416,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 45 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 32 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1443,7 +1443,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 46–47 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 33–34 (xem video, làm bài tập đi kèm)",
        "m": 30
       },
       {
@@ -1514,7 +1514,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 48 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 35 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1545,7 +1545,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 49 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 36 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1576,7 +1576,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 50 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 37 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -1595,7 +1595,7 @@ window.SCHEDULE = {
        "m": 30
       },
       {
-       "t": "Nicos Weg A1: tập 51 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 38 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1618,7 +1618,7 @@ window.SCHEDULE = {
        "m": 30
       },
       {
-       "t": "Nicos Weg A1: tập 52 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 39 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1645,7 +1645,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 53–54 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 40–41 (xem video, làm bài tập đi kèm)",
        "m": 30
       },
       {
@@ -1721,7 +1721,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 55 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 42 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1752,7 +1752,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 56 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 43 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1783,7 +1783,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 57 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 44 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -1802,7 +1802,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 58 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 45 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1833,7 +1833,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 59 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 46 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1860,7 +1860,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 60–61 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 47–48 (xem video, làm bài tập đi kèm)",
        "m": 30
       },
       {
@@ -1932,7 +1932,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 62 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 49 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1963,7 +1963,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 63 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 50 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -1994,7 +1994,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 64 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 51 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -2013,7 +2013,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 65 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 52 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2044,7 +2044,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 66 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 53 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2071,7 +2071,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 67–68 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 54–55 (xem video, làm bài tập đi kèm)",
        "m": 30
       },
       {
@@ -2143,7 +2143,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 69 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 56 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2174,7 +2174,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 70 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 57 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2205,7 +2205,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 71 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 58 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -2224,7 +2224,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 72 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 59 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2255,7 +2255,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nicos Weg A1: tập 73 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 60 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2282,7 +2282,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 74–75 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 61–62 (xem video, làm bài tập đi kèm)",
        "m": 30
       },
       {
@@ -2353,7 +2353,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nicos Weg A1: tập 76 (xem video, làm bài tập đi kèm)",
+       "t": "Nicos Weg A1: tập 63 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2384,7 +2384,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nghe lại 1 tập Nicos Weg A1 bạn thấy khó nhất, lần này không phụ đề",
+       "t": "Nicos Weg A1: tập 64 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2415,7 +2415,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nghe lại 1 tập Nicos Weg A1 bạn thấy khó nhất, lần này không phụ đề",
+       "t": "Nicos Weg A1: tập 65 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
@@ -2434,7 +2434,7 @@ window.SCHEDULE = {
        "m": 30
       },
       {
-       "t": "Nghe lại 1 tập Nicos Weg A1 bạn thấy khó nhất, lần này không phụ đề",
+       "t": "Nicos Weg A1: tập 66 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2457,7 +2457,7 @@ window.SCHEDULE = {
        "m": 30
       },
       {
-       "t": "Nghe lại 1 tập Nicos Weg A1 bạn thấy khó nhất, lần này không phụ đề",
+       "t": "Nicos Weg A1: tập 67 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2484,8 +2484,8 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nghe lại 1 tập Nicos Weg A1 bạn thấy khó nhất, lần này không phụ đề",
-       "m": 15
+       "t": "Nicos Weg A1: tập 68–69 (xem video, làm bài tập đi kèm)",
+       "m": 30
       },
       {
        "t": "Đọc to lại tất cả hội thoại trong tuần, bấm giờ xem đọc trôi chảy chưa",
@@ -2559,7 +2559,7 @@ window.SCHEDULE = {
        "m": 25
       },
       {
-       "t": "Nghe lại 1 tập Nicos Weg A1 bạn thấy khó nhất, lần này không phụ đề",
+       "t": "Nicos Weg A1: tập 70 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2590,7 +2590,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nghe lại 1 tập Nicos Weg A1 bạn thấy khó nhất, lần này không phụ đề",
+       "t": "Nicos Weg A1: tập 71 (xem video, làm bài tập đi kèm)",
        "m": 15
       },
       {
@@ -2621,7 +2621,7 @@ window.SCHEDULE = {
        "m": 15
       },
       {
-       "t": "Nghe lại 1 tập Nicos Weg A1 bạn thấy khó nhất, lần này không phụ đề",
+       "t": "Nicos Weg A1: tập 72 (xem video, làm bài tập đi kèm)",
        "m": 15
       }
      ]
