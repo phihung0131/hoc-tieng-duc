@@ -257,6 +257,7 @@
       </div>
       <div class="quick">
         <a class="qcard" href="lich-hoc-a1.html"><b>📅 Lịch học A1</b><span>91 ngày · checklist từng ngày</span></a>
+        <a class="qcard" href="games.html"><b>🎮 Sân chơi</b><span>5 trò chơi, XP, cấp độ, chuỗi ngày</span></a>
         <a class="qcard" href="https://phihung0131.github.io/hoc-tieng-duc/anki/tieng-duc-a1.apkg"><b>🃏 Bộ thẻ Anki A1</b><span>Tải file .apkg · hướng dẫn trong Lịch học</span></a>
       </div>
       ${[1, 2, 3].map(m => {
