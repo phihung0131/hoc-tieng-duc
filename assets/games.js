@@ -40,6 +40,7 @@ function home(){
    <button class="gc" data-g="listen"><b>🎧 Nghe & chọn nghĩa</b><span>Nghe từ tiếng Đức, chọn nghĩa tiếng Việt.</span><em>${P.stats.listen?'Kỷ lục: '+P.stats.listen+' XP':''}</em></button>
    <button class="gc" data-g="trans"><b>⚡ Dịch nhanh</b><span>Thấy nghĩa tiếng Việt, chọn từ tiếng Đức.</span><em>${P.stats.trans?'Kỷ lục: '+P.stats.trans+' XP':''}</em></button>
    <button class="gc" data-g="match"><b>🧩 Ghép cặp</b><span>Ghép 6 từ Đức với nghĩa. Nhanh hơn thì nhiều XP hơn.</span><em>${P.stats.match?'Kỷ lục: '+P.stats.match+' XP':''}</em></button>
+   <button class="gc" data-g="write"><b>✍️ Viết từ</b><span>Nhìn nghĩa, tự gõ tiếng Đức, có nút ä ö ü ß. Luyện chính tả.</span><em>${P.stats.write?'Kỷ lục: '+P.stats.write+' XP':''}</em></button>
    <button class="gc" data-g="order"><b>🧱 Xếp câu</b><span>Sắp các từ thành câu đúng, luyện vị trí động từ.</span><em>${P.stats.order?'Kỷ lục: '+P.stats.order+' XP':''}</em></button>
   </div>
   <h3>🏅 Huy hiệu (${P.badges.length}/${BADGES.length})</h3>
@@ -79,6 +80,17 @@ function next(){
       +`<div class="opts">${opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(clean(L?o[3]:o[1]))}</button>`).join('')}</div><div class="fb"></div>`);
     if(L){$('#pl').onclick=()=>speak(clean(w[1]));setTimeout(()=>speak(clean(w[1])),250)}
     app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(S.lock)return;S.lock=1;const ok=opts[+b.dataset.i]===w;b.classList.add(ok?'ok':'bad');if(!ok)app.querySelectorAll('.opt').forEach((x,i)=>{if(opts[i]===w)x.classList.add('ok')});if(!L||ok||1)speak(clean(w[1]));answered(ok,`<b>${esc(w[1])}</b> = ${esc(w[3])}`);setTimeout(()=>S.lock=0,900)});
+  } else if(S.g==='write'){
+    const w=shuf(pool())[0],ans=DTWrite.clean(w[1]).trim();let hint=0;
+    frame(`<div class="sub">Viết bằng tiếng Đức</div><div class="q" style="font-size:26px">${esc(w[3])}</div><div class="sub">${esc(w[2])}</div>
+      <div class="wr-mask" id="mk">${esc(DTWrite.mask(ans,0))}</div><div id="wi-box"></div><div id="wb-box"></div>
+      <div class="wr-btns"><button type="button" class="btn sec" id="sy">🔊 Nghe</button><button type="button" class="btn sec" id="ht">💡 Gợi ý</button><button type="button" class="btn" id="ck">Kiểm tra</button></div><div class="fb"></div>`);
+    const inp=DTWrite.field();$('#wi-box').appendChild(inp);$('#wb-box').appendChild(DTWrite.bar(inp));inp.focus();
+    $('#sy').onclick=()=>{speak(ans);inp.focus()};
+    $('#ht').onclick=()=>{hint=Math.min(hint+1,Math.max(1,ans.replace(/ /g,'').length-1));$('#mk').textContent=DTWrite.mask(ans,hint);inp.focus()};
+    const go=()=>{if(S.lock)return;const r=DTWrite.check(inp.value,ans);if(r.kind==='empty'){$('.fb').textContent='Bạn chưa viết gì.';return}
+      S.lock=1;inp.readOnly=true;speak(ans);answered(r.ok,r.ok?(r.msg||''):`<b>${esc(ans)}</b> ${r.msg||''}`);setTimeout(()=>S.lock=0,900)};
+    $('#ck').onclick=go;inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go()}});
   } else if(S.g==='order'){
     const s=shuf(GS.filter(x=>x[0]<=P.upto))[0],words=s[1].replace(/[.!?]$/,'').split(/\s+/),sol=words.join(' ');
     let bank=shuf(words.map((w,i)=>({w,i}))),built=[];

@@ -123,9 +123,10 @@
       <h1>${esc(L.title.vi)}</h1>
       <p class="tri"><span class="de">🇩🇪 ${esc(L.title.de)}</span> · <span class="en noflag">🇬🇧 ${esc(L.title.en)}</span></p>
       <div class="goals"><b>🎯 Sau bài này bạn sẽ:</b><ul>${L.goals.map(g => `<li>${g}</li>`).join("")}</ul>
-        <div class="toc">${L.sections.map((s, i) => `<a href="#s${i}">${i + 1}. ${esc(s.short || s.title)}</a>`).join("")}<a href="#quiz">🎯 Luyện tập</a></div></div>
+        <div class="toc">${L.sections.map((s, i) => `<a href="#s${i}">${i + 1}. ${esc(s.short || s.title)}</a>`).join("")}<a href="#quiz">🎯 Luyện tập</a><a href="#write" id="tocw">✍️ Luyện viết</a></div></div>
       ${secs}
       <section class="sec" id="quiz"><h2><span class="n">✓</span>Luyện tập · Übung · Practice</h2><div id="qbox"></div></section>
+      <section class="sec" id="write"><h2><span class="n">✍️</span>Luyện viết · Schreiben</h2><p class="intro">Nhìn nghĩa, tự gõ từ tiếng Đức. Dùng các nút <b>ä ö ü ß</b> để gõ ký tự đặc biệt.</p><div id="wbox"></div></section>
       <nav class="pn">${prev ? `<a href="${prev.file}"><small>← Bài trước</small>${esc(prev.vi)}</a>` : `<a href="../index.html"><small>←</small>Mục lục</a>`}
         ${next ? `<a class="nx" href="${next.file}"><small>Bài tiếp →</small>${esc(next.vi)}</a>` : `<a class="nx" href="../index.html"><small>→</small>Mục lục</a>`}</nav>
       <footer>Chạm vào chữ tiếng Đức để nghe · chạm vào dòng 🇬🇧 để nghe tiếng Anh · nút EN/VI để ẩn bản dịch và tự kiểm tra</footer>
@@ -153,6 +154,11 @@
       });
     });
     renderQuizStart();
+    const wb = $("#wbox");
+    if (wb && window.DTWrite) {
+      const all = []; L.sections.forEach(s => { if (s.type === "vocab") s.items.forEach(i => all.push(toItem(i))); });
+      if (!DTWrite.trainer(wb, all, { key: L.num, store, speak: t => { stop(); speak(t); } })) { $("#write").remove(); const t = $("#tocw"); if (t) t.remove(); }
+    } else { const w = $("#write"); if (w) w.remove(); const t = $("#tocw"); if (t) t.remove(); }
   }
 
   /* ---------- luyện tập ---------- */
