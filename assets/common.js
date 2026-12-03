@@ -45,11 +45,29 @@
     if (strip(i) === strip(a)) return { ok: false, kind: "accent", msg: "Gần đúng rồi! Kiểm tra lại dấu <b>ä ö ü ß</b>." };
     return { ok: false, kind: "wrong", msg: "" };
   }
+  function insertAt(input, c) {
+    var s = input.selectionStart == null ? input.value.length : input.selectionStart, e2 = input.selectionEnd == null ? s : input.selectionEnd;
+    input.value = input.value.slice(0, s) + c + input.value.slice(e2);
+    var p = s + c.length; try { input.setSelectionRange(p, p); } catch (x) {}
+  }
+  var ALT = { KeyA: "ä", KeyO: "ö", KeyU: "ü", KeyS: "ß" };
+  var COLON = { a: "ä", o: "ö", u: "ü", A: "Ä", O: "Ö", U: "Ü", s: "ß", S: "ß" };
   function field() {
     var i = document.createElement("input");
     i.type = "text"; i.className = "wi"; i.lang = "de";
     ["autocomplete", "autocorrect", "autocapitalize", "spellcheck"].forEach(function (k) { i.setAttribute(k, k === "spellcheck" ? "false" : k === "autocomplete" ? "off" : "off"); });
-    i.setAttribute("enterkeyhint", "done"); i.setAttribute("placeholder", "Gõ tiếng Đức…");
+    i.setAttribute("enterkeyhint", "done"); i.setAttribute("placeholder", "Gõ tiếng Đức… (a: o: u: s: hoặc Alt+a/o/u/s)");
+    /* gõ nhanh không cần chuột: Alt+a/o/u/s, hoặc gõ a: o: u: s: */
+    i.addEventListener("keydown", function (e) {
+      if (e.altKey && !e.ctrlKey && !e.metaKey && ALT[e.code]) {
+        e.preventDefault(); var c = ALT[e.code]; insertAt(i, e.shiftKey && c !== "ß" ? c.toUpperCase() : c);
+      }
+    });
+    i.addEventListener("input", function (e) {
+      if (e.data !== ":") return;
+      var pos = i.selectionStart, prev = i.value.charAt(pos - 2);
+      if (pos >= 2 && COLON[prev]) { i.value = i.value.slice(0, pos - 2) + COLON[prev] + i.value.slice(pos); try { i.setSelectionRange(pos - 1, pos - 1); } catch (x) {} }
+    });
     return i;
   }
   function bar(input) {
@@ -57,11 +75,7 @@
     SPECIAL.forEach(function (c) {
       var b = document.createElement("button"); b.type = "button"; b.textContent = c; b.setAttribute("aria-label", "chèn " + c);
       b.addEventListener("mousedown", function (e) { e.preventDefault(); });
-      b.addEventListener("click", function () {
-        var s = input.selectionStart == null ? input.value.length : input.selectionStart, e2 = input.selectionEnd == null ? s : input.selectionEnd;
-        input.value = input.value.slice(0, s) + c + input.value.slice(e2);
-        var p = s + c.length; input.focus(); try { input.setSelectionRange(p, p); } catch (x) {}
-      });
+      b.addEventListener("click", function () { input.focus(); insertAt(input, c); });
       d.appendChild(b);
     });
     return d;
@@ -108,7 +122,7 @@
         '<div class="wr-mask" aria-hidden="true">' + esc(mask(ans, S.hint)) + '</div><div id="wr-in"></div><div id="wr-bar"></div>' +
         '<div class="wr-btns"><button type="button" class="btn sm" id="wr-say">🔊 Nghe</button><button type="button" class="btn sm" id="wr-hint">💡 Gợi ý</button><button type="button" class="btn sm" id="wr-skip">Bỏ qua</button><button type="button" class="btn" id="wr-ok">Kiểm tra</button></div>' +
         '<div class="wr-fb" id="wr-fb" role="status"></div></div>' +
-        '<p class="wr-tip">Gõ ä ö ü ß bằng các nút trên. Điện thoại: giữ phím a / o / u / s để hiện ä ö ü ß. Danh từ viết hoa, kèm der / die / das.</p></div>';
+        '<p class="wr-tip"><b>Gõ nhanh không cần chuột:</b> <kbd>Alt</kbd>+<kbd>a</kbd>/<kbd>o</kbd>/<kbd>u</kbd>/<kbd>s</kbd> hoặc gõ <b>a:</b> <b>o:</b> <b>u:</b> <b>s:</b> để ra ä ö ü ß (ví dụ <b>Mu:tter</b> → Mütter). <kbd>Enter</kbd> để kiểm tra rồi sang câu tiếp. Điện thoại: giữ phím a / o / u / s. Danh từ viết hoa, kèm der / die / das.</p></div>';
       var inp = field(); root.querySelector("#wr-in").appendChild(inp); root.querySelector("#wr-bar").appendChild(bar(inp));
       var locked = false;
       function finish(ok, msg) {

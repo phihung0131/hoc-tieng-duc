@@ -201,3 +201,4 @@ details.sec[open]>summary{margin-bottom:10px}
 .wr-btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:6px}
 .wr-fb{min-height:26px;margin-top:12px;font-size:15px}.wr-fb .ok{color:var(--ok);font-weight:700}.wr-fb .bad{color:var(--bad);font-weight:700}
 .wr-tip,.wr-note{font-size:13px;color:var(--muted);margin:10px 2px 0}.wr-big{font-size:48px}
+kbd{font:inherit;font-size:12px;padding:1px 6px;border-radius:5px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}

@@ -84,7 +84,7 @@ function next(){
     const w=shuf(pool())[0],ans=DTWrite.clean(w[1]).trim();let hint=0;
     frame(`<div class="sub">Viết bằng tiếng Đức</div><div class="q" style="font-size:26px">${esc(w[3])}</div><div class="sub">${esc(w[2])}</div>
       <div class="wr-mask" id="mk">${esc(DTWrite.mask(ans,0))}</div><div id="wi-box"></div><div id="wb-box"></div>
-      <div class="wr-btns"><button type="button" class="btn sec" id="sy">🔊 Nghe</button><button type="button" class="btn sec" id="ht">💡 Gợi ý</button><button type="button" class="btn" id="ck">Kiểm tra</button></div><div class="fb"></div>`);
+      <div class="wr-btns"><button type="button" class="btn sec" id="sy">🔊 Nghe</button><button type="button" class="btn sec" id="ht">💡 Gợi ý</button><button type="button" class="btn" id="ck">Kiểm tra</button></div><div class="fb"></div><p class="wr-tip">Gõ nhanh: <kbd>Alt</kbd>+<kbd>a</kbd>/<kbd>o</kbd>/<kbd>u</kbd>/<kbd>s</kbd> hoặc gõ <b>a:</b> <b>o:</b> <b>u:</b> <b>s:</b> ra ä ö ü ß · <kbd>Enter</kbd> kiểm tra</p>`);
     const inp=DTWrite.field();$('#wi-box').appendChild(inp);$('#wb-box').appendChild(DTWrite.bar(inp));inp.focus();
     $('#sy').onclick=()=>{speak(ans);inp.focus()};
     $('#ht').onclick=()=>{hint=Math.min(hint+1,Math.max(1,ans.replace(/ /g,'').length-1));$('#mk').textContent=DTWrite.mask(ans,hint);inp.focus()};
